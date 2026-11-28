@@ -1,25 +1,7 @@
-آخرین آپدیت: 2026-11-28 04:21:12 UTC
+آخرین آپدیت: 2026-11-28 13:19:01 UTC
 کانال: @iP_CF
 ========================================
 
-[2026-11-26T14:31:46+00:00] (id:11700)
-V2RayNG 2.4.2 Android
-(Pre-Release)
-آپدیت نسخه جدید کلاینت V2rayNg اندروید (پیش انتشار)
-https://github.com/2dust/v2rayNG/releases/tag/2.4.2
-----------------------------------------
-[2026-11-26T14:31:46+00:00] (id:11705)
-v2rayNG_2.4.2_x86_64.apk
-----------------------------------------
-[2026-11-26T14:31:46+00:00] (id:11706)
-v2rayNG_2.4.2_x86_64.apk
-----------------------------------------
-[2026-11-26T14:31:46+00:00] (id:11707)
-Cloudflare MASQUE H2.txt
-----------------------------------------
-[2026-11-27T21:33:55+00:00] (id:11708)
-(بدون متن)
-----------------------------------------
 [2026-11-27T21:33:55+00:00] (id:11709)
 🔴Defyx VPN v5.16.4
 ⚙نسخه جدید فیلترشکن دیفیکس
@@ -56,4 +38,235 @@ https://github.com/Vauth/FoxyVPN/releases/tag/v2.0.5
 
 🔻اگه وصل نشد چکار باید بکنیم
 #FoxyVPN #Firefox
+----------------------------------------
+[2026-11-28T04:25:01+00:00] (id:11720)
+(بدون متن)
+----------------------------------------
+[2026-11-28T04:45:02+00:00] (id:11721)
+🚀 Throne v1.4.5 و Throne for Android v2.1.0 منتشر شدند
+
+بروزرسانی جدید کلاینت Throne برای دسکتاپ و اندروید منتشر شده که روی بهبود رابط کاربری (UI/UX)، افزایش عملکرد و بهینه‌سازی قابلیت‌های فعلی تمرکز داره.
+
+🔹 مهم‌ترین تغییرات:
+
+🔸 ادغام Warp Scanner با پروفایل‌ها
+
+اسکنر Warp حالا مستقیماً داخل پروفایل‌ها قرار گرفته و امکانات زیر رو در اختیار کاربران می‌ذاره:
+
+- ساخت پروفایل‌های Masque و WireGuard
+- تولید کانفیگ اختصاصی Warp
+- اسکن شبکه برای پیدا کردن کانفیگ‌های فعال و قابل اتصال
+- اتصال به کانفیگ‌های پیدا شده در شبکه خودتون
+
+با این قابلیت می‌تونید بدون نیاز به سرور اختصاصی و با استفاده از کانفیگ‌های فعال شبکه خودتون، از Throne برای عبور از سانسور اینترنت استفاده کنید.
+
+🔹 بهبود Speedtest داخلی
+
+دقت تست سرعت داخلی برنامه افزایش پیدا کرده تا نتایج دقیق‌تری از وضعیت اتصال ارائه بده.
+
+🔹 پشتیبانی نسخه اندروید از اسکنرها
+
+قبلاً قابلیت اسکنرها فقط در نسخه دسکتاپ وجود داشت، اما حالا نسخه اندروید هم از این قابلیت‌ها پشتیبانی می‌کنه و تجربه کاربری دو نسخه به هم نزدیک‌تر شده.
+
+📥 دانلود و مشاهده تغییرات:
+
+💻 نسخه دسکتاپ:
+https://github.com/throneproj/Throne/releases/tag/1.4.5
+
+📱 نسخه اندروید:
+https://github.com/throneproj/ThroneForAndroid/releases/tag/v2.1.0
+----------------------------------------
+[2026-11-28T08:33:16+00:00] (id:11722)
+(بدون متن)
+----------------------------------------
+[2026-11-28T08:35:01+00:00] (id:11723)
+📩 چرا باید از ایمیل یکبار مصرف استفاده کنیم؟
+
+این روزها خیلی از سایت‌ها و برنامه‌ها برای ثبت‌نام، دانلود یا استفاده از امکاناتشون از شما یک آدرس ایمیل می‌خوان.
+
+مشکل اینجاست که بعضی سرویس‌ها ممکنه از ایمیل شما برای ارسال تبلیغات، اسپم، تحلیل رفتار کاربر یا اهداف بازاریابی استفاده کنن.
+
+ایمیل شما یکی از اطلاعات مهمیه که می‌تونه برای ردیابی آنلاین، حملات فیشینگ یا تلاش برای نفوذ به حساب‌ها مورد استفاده قرار بگیره.
+
+اگر نمی‌خواید ایمیل اصلی‌تون پر از پیام‌های تبلیغاتی بشه، بهتره برای سایت‌های ناشناس، تست سرویس‌ها، دانلودها و اکانت‌های کم‌اهمیت از ایمیل موقت استفاده کنید.
+
+⚠️ توجه:
+از ایمیل‌های موقت برای حساب‌های مهم مثل بانک، صرافی، ایمیل اصلی، شبکه‌های اجتماعی و سرویس‌هایی که بازیابی حساب براشون مهمه استفاده نکنید.
+
+━━━━━━━━━━━━
+
+📮 مجموعه ۸۹ سرویس ایمیل موقت و مستعار  (بروزرسانی جدید)
+
+1. https://mail.tm
+2. https://atomicmail.io
+3. https://temp-mail.org
+4. https://www.guerrillamail.com
+5. https://10minutemail.com
+6. https://smailpro.com
+7. https://www.emailondeck.com
+8. https://yopmail.com
+9. https://mailsac.com
+10. https://tempr.email
+11. https://tempail.com
+12. https://www.mohmal.com
+13. https://www.mailinator.com
+14. https://dropmail.me
+15. https://generator.email
+16. https://temp-mail.io
+17. https://tempmail.plus
+18. https://burnermail.io
+19. https://mailnesia.com
+20. https://www.dispostable.com
+21. https://emailfake.com
+22. https://www.fakemail.net
+23. https://emaildrop.io
+24. https://temporarymail.com
+25. https://one-off.email
+26. https://getnada.com
+27. https://inboxkitten.com
+28. https://mailpoof.com
+29. https://adguard.com/en/adguard-temp-mail/overview.html
+30. https://www.tempinbox.xyz
+31. https://www.trash-mail.com
+32. https://www.crazymailing.com
+33. https://www.temp-mails.com
+34. https://www.mytrashmail.com
+35. https://www.33mail.com
+36. https://www.emailnator.com
+37. https://erine.email
+38. https://privatlab.com
+39. https://mailspeed.co
+40. https://mail.td
+41. https://internxt.com/temporary-email
+42. https://tempmailo.com
+43. https://incognitomail.com
+44. https://tempmail100.com
+45. https://tempmail365.com
+46. https://mail7.io
+47. https://spamgourmet.com
+48. https://byom.de/trashmails
+49. https://altmails.com
+50. https://tempmail.dev
+51. https://tempfastmail.com/
+52. https://beeinbox.com/
+53. https://temporarymail.app/
+54. https://tempmailbox.net/
+55. https://tempmail.ing/
+56. https://tempmail.rip/
+57. https://tempmailg.com/
+58. https://mailgw.com/
+59. https://simplelogin.io/
+60. https://trashmail.com/
+61. https://tememail.org/
+62. https://temporaryemail.in/
+63. https://tempmailmaster.io/
+64. https://boomlify.com/
+65. https://firetempmail.com/
+66. https://tmpinbox.com/
+67. https://www.tempmail.sbs/
+68. https://www.securetempmail.com/
+69. https://tempmailo.me/
+70. https://mail.cx/
+71. https://emptyinbox.me/
+72. https://meowmail.in/
+73. https://mytempmail.pro/
+74. https://tempmaily.co/
+75. https://harakirimail.com/
+76. https://bananainbox.com/
+77. https://tenmin.app/
+78. https://tmpkit.com/
+79. https://tempmailportal.com/
+80. https://tempinbox.dev/
+81. https://www.1secmail.cc/
+82. https://temppostal.com/
+83. https://tempmail.cn/
+84. https://etempmail.com/
+85. https://mytemp-mail.com/
+86. https://tempmail.ninja/
+87. https://www.eyepaste.com/
+88. https://haribu.net/
+89. https://spamdecoy.net/
+90. https://throwaway.io/
+
+━━━━━━━━━━━━
+
+✉️ ربات‌های ایمیل موقت تلگرام
+
+اگر نمی‌خواید ایمیل اصلی‌تون پر از اسپم و پیام‌های تبلیغاتی بشه، می‌تونید از این ربات‌ها برای ساخت ایمیل موقت استفاده کنید.
+
+✅ مناسب برای ثبت‌نام‌های یک‌باره
+✅ دریافت کد تأیید
+✅ تست سرویس‌ها
+✅ ساخت اکانت آزمایشی
+✅ بدون نیاز به شماره تلفن
+✅ سریع و ساده
+
+🤖 ربات‌ها:
+
+@e2tgPM_bot
+@mailtemprobot
+@hidemail_bot
+@TapMailBBot
+@botmail_io_bot
+@temp_mail_bot
+@fakemailbot
+@etlgr_bot
+@DropmailBot
+@tmpmailbot
+@TempMail_org_bot
+@TempMailer_bot
+@smtpbot
+@SenthyBot
+@TempMailBot
+@telegaemail_bot
+
+━━━━━━━━━
+----------------------------------------
+[2026-11-28T09:08:33+00:00] (id:11724)
+(بدون متن)
+----------------------------------------
+[2026-11-28T09:08:57+00:00] (id:11725)
+🔴 آموزش ورود به ExpressVPN با ایمیل و پسورد برای دوستانی که مشکل لاگین دارند  برای ورود مثل سابق، کافیه توی صفحه‌ای که در تصویر می‌بینید:  ۱️⃣ روی آیکون قرمز اکسپرس در گوشه بالا سمت راست بزنید.  ۲️⃣ گزینه ورود با ایمیل و پسورد نمایش داده می‌شه؛ انتخابش کنید…
+----------------------------------------
+[2026-11-28T09:09:05+00:00] (id:11726)
+📱 آموزش ورود به ExpressVPN با نسخه قدیمی در اندروید
+
+اگه توی نسخه جدید، گزینه ورود با ایمیل و پسورد رو پیدا نمی‌کنید، نسخه 12.88.0 هنوز از این روش پشتیبانی می‌کنه. طبق راهنمای رسمی اکسپرس، ورود با پسورد از نسخه 13.0.0 به بعد حذف شده. 
+
+⬇️ دریافت نسخه 12.88.0 از APKMirror:
+https://www.apkmirror.com/apk/expressvpn/expressvpn-best-android-vpn/expressvpn-vpn-fast-secure-12-88-0-release/
+
+دانلود و انتخاب نسخه سازگار با گوشی
+
+🛠 مراحل نصب و ورود:
+
+۱️⃣ از لینک بالا، در بخش دانلودها فایل سازگار با نسخه اندروید و معماری گوشی‌تون رو انتخاب کنید.
+
+۲️⃣ فایل‌های این نسخه در APKMirror به‌صورت Bundle با پسوند ‎.apkm هستند؛ برای نصبشون از APKMirror Installer استفاده کنید. 
+
+۳️⃣ اگر نسخه جدیدتر نصب دارید و نصب نسخه قدیمی انجام نشد، ممکنه لازم باشه ابتدا نسخه جدید رو حذف کنید؛ با این کار تنظیمات و ورود فعلی برنامه پاک می‌شه.
+
+۴️⃣ برنامه رو باز کنید، روی Sign In بزنید و گزینه ورود با ایمیل و پسورد رو انتخاب کنید؛ سپس اطلاعات حسابتون رو وارد کنید.
+(اگه این گزینه رو نمیبینید روی ایکون اکسپرس در گوشه ی بالا سمت راست کلیک کنید) 
+
+📌 توجه: پشتیبانی از این روش در مستندات رسمی ذکر شده، اما ورود موفق برای همه حساب‌ها تضمین‌شده نیست. نسخه قدیمی هم اصلاحات نسخه‌های جدیدتر رو نداره.
+
+#ExpressVPN #اندروید #آموزش #IPCF
+----------------------------------------
+[2026-11-28T11:45:04+00:00] (id:11729)
+(بدون متن)
+----------------------------------------
+[2026-11-28T11:50:08+00:00] (id:11730)
+🛠 معرفی MASQUE Config Generator
+
+یه ابزار تحت وب برای ساخت و تنظیم کانفیگ‌های WARP با پروتکل MASQUE.
+
+🔹 ساخت کانفیگ با H2 و H3
+🔹 تنظیم Endpoint، پورت و DNS
+🔹 پشتیبانی از خروجی JSON و لینک "masque://"
+🔹 امکان ساخت چند کانفیگ به‌صورت هم‌زمان
+
+🔗 https://darknessshade.github.io/Masque-Generator/
+
+کلید جدید رو بزنید بعد اسکرول کنید پایین کانفیگ رو کپی کنید توی کلاینتهایی در مرحله 2 ذکر شده کنید
 ----------------------------------------
