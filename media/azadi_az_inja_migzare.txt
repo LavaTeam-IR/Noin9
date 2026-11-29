@@ -1,10 +1,7 @@
-آخرین آپدیت: 2026-11-29 09:58:14 UTC
+آخرین آپدیت: 2026-11-29 18:34:47 UTC
 کانال: @azadi_az_inja_migzare
 ========================================
 
-[2026-10-27T10:24:11+00:00] (id:10450)
-این واقعا عالیه الان میتونید ایکون اپ رو عوض کنید که تو ایست بازرسیها اپتون معلوم نشه
-----------------------------------------
 [2026-10-29T16:54:48+00:00] (id:10451)
 ‏⚠️ هشدار فوری: مراقب بات‌های جعلی منتسب به کارزار رضا پهلوی باشید!
 
@@ -253,4 +250,51 @@ If your iOS is even slightly outdated, all your data is at risk.
 Just opening a website can be enough to get you hacked.
 
 We're sending this warning to all our users on older iOS versions:
+----------------------------------------
+[2026-11-29T15:46:25+00:00] (id:10470)
+‏آپدیت جدید CoreForge — بیلد ۱۸۱ تا ۱۹۵ 🚀
+
+‏سایفون 🛡
+‏• ‏Psiphon Chain از همهٔ پورت‌ها استفاده می‌کنه، محدودیت لیست پورت‌ها برداشته شد
+‏• چند سرور هم‌زمان تست می‌شن؛ قطع یا Timeout بشه، خودش می‌ره سرور بعدی
+‏• ‏CoreForge خودش رو مثل اپ رسمی Psiphon iOS معرفی می‌کنه تا سرورها تقریباً همهٔ پورت‌ها رو Forward کنن
+‏• بیش از ۹۸٪ کانفیگ‌هایی که تنها کار می‌کنن، با Psiphon First هم کار می‌کنن
+‏• ‏VLESS Vision با REALITY/TLS و XHTTP حالا با Psiphon Last کار می‌کنه و Upload سریع‌تر شده
+‏• ترافیک دیگه اشتباهی از IP اصلی گوشی بیرون نمی‌ره و Home فقط با ترافیک واقعی Connected می‌شه
+‏• ‏CDN Fronting دیگه روی یه سرور گیر نمی‌کنه
+
+‏ایمپورت و OpenVPN 🌐
+‏• مشکل فایل‌های PureVPN و OpenVPN Access Server حل شد
+‏• لینک‌های aether:// به‌عنوان WARP Config میان، با MASQUE، WARP-in-WARP، WireGuard و IPv6
+‏• لینک‌های soldier://، فایل‌های .SLDR و masque:// (v2rayNG و PattNG) پشتیبانی می‌شن
+‏• لینک‌های Locked و Password-Protected درست ایمپورت می‌شن، Expired‌ها رد می‌شن
+‏• برای Hysteria2 دکمهٔ Fetch Certificate Pin اضافه شد
+
+‏SlipNet 🧩
+‏• ویرایشگر کامل Profile + پشتیبانی از ۱۰ نوع Profile
+‏• ‏Profile‌های Locked با Unlock، Expiry و Device Binding
+‏• ‏SSH over TLS و WebSocket، HTTP Proxy، DoH، VLESS Fragment و WebSocket، Auto-Tune برای DNS Tunnel
+‏• گزینهٔ Scan for Working Resolvers
+
+‏Tailscale 🟦
+‏• مثل یه Subscription مدیریت می‌شه، با انتخاب Node، Check Country، Rename و تا ۱۰ اکانت
+
+‏Mozilla IP Protection — آزمایشی 🦊
+‏• ‏Sign in با Firefox Account و نمایش Exit‌های رایگان Mozilla به‌صورت Config
+‏• ‏Region‌ها به سرور واقعی همون منطقه وصل می‌شن (مثلاً Munich برای Germany)
+‏• رفته به Settings › Layers کنار WARP و سایفون، Exit‌ها داخل Folder خودشون
+‏• حتی روی شبکه‌هایی که Mozilla رو Block می‌کنن، Folder و کانفیگ‌ها فوری ظاهر می‌شن
+
+‏بقیه ⚡
+‏• تست جدید ForgePing Strict برای بررسی سخت‌گیرانه‌تر اتصال‌ها
+‏• ‏Password برای LAN Sharing، تنظیمات Cipher و Compression برای SSH Tunnel، آپدیت‌های امنیتی TLS
+
+‏لینک‌های نصب — TestFlight 📲
+‏• اپ CoreForge نسخهٔ iOS 🍎 — نصب
+‏• اپ ForgeCore نسخهٔ iOS ⚡ — نصب
+‏• اپ CoreForge نسخهٔ macOS 💻 — نصب
+
+‏اگه مشکلی دیدید 🐞 نوع کانفیگ، شبکه، اپراتور و Log رو بفرستید
+
+‏@coreforgeios
 ----------------------------------------
