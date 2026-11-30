@@ -1,14 +1,7 @@
-آخرین آپدیت: 2026-11-29 18:34:23 UTC
+آخرین آپدیت: 2026-11-30 00:42:33 UTC
 کانال: @ShadowsocksM
 ========================================
 
-[2026-11-22T12:48:36+00:00] (id:15292)
-لینک ساب کانفیگ‌ V2ray:
-
-https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt
-سورس پروژه:
-https://github.com/Danialsamadi/v2go
-----------------------------------------
 [2026-11-22T16:29:31+00:00] (id:15293)
 🚀 نسخه جدید ۵.۹ هیدیفای منتشر شد
 
@@ -164,4 +157,15 @@ https://great-mihomo-converter.leo-dream.workers.dev/mix-free-sub
 ----------------------------------------
 [2026-11-27T07:59:01+00:00] (id:15311)
 https://github.com/2dust/v2rayN/releases/tag/8.0.2
+----------------------------------------
+[2026-11-29T19:44:25+00:00] (id:15312)
+🔗لینک  گیت هاب پروژه ها 
+
+📥https://github.com/warpgen/varvara/releases
+
+📥https://github.com/moorvye/Soldier-Client/releases
+
+📣این دوتا وی پی ان هم بروز رسانی دادند 
+🎯اگر نصب دارید 
+دانلود و سپس نصب کنید
 ----------------------------------------
