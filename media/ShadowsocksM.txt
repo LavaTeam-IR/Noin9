@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-04 15:59:30 UTC
+آخرین آپدیت: 2026-12-04 23:05:14 UTC
 کانال: @ShadowsocksM
 ========================================
 
@@ -190,4 +190,86 @@ https://play.google.com/store/apps/details?id=com.filtershekanha.argovpn
 ‏🤖 ربات رسمی : @ArgoVPNBot
 
 ‏
+----------------------------------------
+[2026-12-04T21:16:57+00:00] (id:15316)
+🚀 آپدیت بزرگ Narcic Getway منتشر شد
+
+در این آپدیت، بخش موتورهای برنامه به‌طور کامل بازطراحی شده و مجموعه‌ای کامل از موتورهای مستقل و ضدفیلتر با مدیریت یکجا در اختیار شما قرار گرفته است.
+
+⚙️ بخش جدید موتورها (Engines)
+• حالت Auto (پیشنهادی): موتورهای فعال را به ترتیب اولویت امتحان کرده و بهترین مسیر را به‌صورت خودکار انتخاب و به خاطر می‌سپارد (با امکان تغییر ترتیب و روشن/خاموش کردن هر موتور).
+• انتخاب دستی تک‌لمسی + تنظیمات اختصاصی و لیست سرور برای هر موتور.
+• هوشمندی و ابزارها: اسکنر آی‌پی تمیز کلودفلر برای شبکه فعلی + تست پینگ هم‌زمان موتورهای آماده برای انتخاب سریع‌ترین مسیر.
+
+⚡️ معرفی تک‌تک موتورهای برنامه:
+
+🦊 Firefox VPN
+اتصال بر پایه پروتکل MASQUE با حساب فایرفاکس، همراه با مدیریت مستقیم حساب‌ها، لیست سرورها و تنظیمات هسته و رله داخل برنامه.
+
+🌎 URnetwork
+شبکه توزیع‌شده همتابه‌همتا با ۳۰ گیگابایت ترافیک رایگان روزانه، امکان مدیریت حساب و انتخاب لوکیشن‌های مختلف به‌صورت مستقیم.
+
+ Windscribe 👑
+اتصال از طریق WireGuard با API به‌روز و حساب رایگان Windscribe؛ دارای بخش ورود مستقیم، نمایش میزان حجم مصرفی و باقی‌مانده حساب و تست پینگ واقعی سرورها.
+
+ 🕷️Geph
+ساخت و استفاده از حساب رایگان و ناشناس مستقیم در داخل برنامه بدون نیاز به ایمیل، همراه با انتخاب سرورهای مختلف و تست پینگ.
+
+🌧 Cloudflare WARP
+هسته جدید و به‌روز روی شبکه کلودفلر با پشتیبانی از WireGuard و MASQUE (HTTP/2 و HTTP/3)، قابلیت WARP-in-WARP و Psiphon روی WARP، دریافت خودکار کلید و بهینه‌سازی فایروال اپراتورها.
+
+🐝 TunnelBear
+اتصال پایدار با تونل ضدفیلتر OpenVPN TCP Split همراه با پنل ورود، مدیریت حساب و انتخاب سرورهای اختصاصی.
+
+✈️ Xray
+پشتیبانی کامل از اشتراک‌ها و کانفیگ‌های شخصی شما شامل VLESS، VMess، Trojan و Reality.
+
+☁️ Psiphon
+اتصال خودکار و بدون نیاز به کانفیگ، مناسب و مقاوم در شرایط فیلترینگ سنگین.
+
+🤩 Tor
+بیشترین سطح ناشناسی با مسیریابی از طریق شبکه Tor و پشتیبانی از پل‌ها (Bridges).
+
+✨ سایر بهبودهای برنامه:
+• بازطراحی کامل رابط کاربری در تم روشن، تیره و مشکی AMOLED
+• تنظیمات سطح انیمیشن (عادی، متوسط و خاموش) برای روان‌تر شدن اجرا روی همه دستگاه‌ها
+• دسترسی سریع به لاگ اتصال از صفحه خانه، بهبود نمایش راست‌به‌چپ Live Monitor و بهینه‌سازی مصرف حافظه
+
+📥 لینک دانلود مستقیم تمام نسخه‌ها :
+
+🐱 اندروید (Android):
+• arm64-v8a (پیشنهادی برای اکثر گوشی‌های جدید):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-arm64-v8a-clean.apk
+• armeabi-v7a (گوشی‌های قدیمی‌تر ۳۲ بیتی):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-armeabi-v7a-clean.apk
+• Universal (همه پردازنده‌های ARM):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-universal-clean.apk
+
+• x86_64 (شبیه‌سازها و دستگاه‌های اینتل):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-x86_64-clean.apk
+
+🪟 ویندوز (Windows x64):
+• فایل نصبی (MSI):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-x86_64-clean.msi
+• نسخه پورتابل (ZIP):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-windows-x86_64-clean.zip
+
+👩‍💻 لینوکس (Linux x64):
+• دبیان / اوبونتو (.deb):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-amd64-clean.deb
+• فدورا / RHEL (.rpm):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-x86_64-clean.rpm
+• نسخه AppImage:
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-x86_64-clean.AppImage
+• آرشیو Tar.gz:
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-linux-x86_64-clean.tar.gz
+
+🍎 مک‌اواس (macOS):
+• Apple Silicon (سری M1 تا M4):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-macos-arm64-clean.dmg
+• مک‌های Intel (x86_64):
+https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway-4.3.5-macos-x86_64-clean.dmg
+
+🔗 صفحه ریلیز در گیت‌هاب:
+https://github.com/valid7996/Narcic-Getway/releases/latest
 ----------------------------------------
