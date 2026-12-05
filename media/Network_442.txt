@@ -1,109 +1,7 @@
-آخرین آپدیت: 2026-12-05 04:14:33 UTC
+آخرین آپدیت: 2026-12-05 13:24:53 UTC
 کانال: @Network_442
 ========================================
 
-[2026-11-29T11:59:46+00:00] (id:18517)
-(بدون متن)
-----------------------------------------
-[2026-11-29T12:03:12+00:00] (id:18518)
-اینم کلی ساب لینک برای اکس کلاو و نکوباکس هیدفای
-
- App active 👇 
-
-Exclave 
-
-Neko box 
-
-Hiddify
-
-Karing
-
-https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
-
-https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt
-
-https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt
-
-https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt
-
-https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri
-
-https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt
-
-https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes
-
-https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt
-
-https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt
-
-https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
-
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt
-
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt
-
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-1.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-2.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-3.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-4.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-5.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-6.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-7.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-8.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-9.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-10.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-11.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-12.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-13.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-14.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-15.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-16.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-17.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-18.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-19.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-20.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-21.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-22.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-23.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-24.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-25.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-26.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-27.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-28.txt
-
-https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/mini/m1n1-5ub-29.txt
-
-@Network_442
-----------------------------------------
 [2026-11-29T12:10:05+00:00] (id:18519)
 Active subscription 
 
@@ -196,6 +94,18 @@ Ai  کاملا واقعی
 فقط مشکلی که هستش فقط یه زبان انگلیسی صحبت می‌کنه ، اعصاب هم نداره 😂
 
   این سبک دستورالعمل ها و برنامه ریزی انسان هارو واقعا داره دور می‌کنه ، البته بستگی به سلیقه و استفاده شما داره شما چه کاری انجام می‌دین، تحقیقات و پیشرفت در کار خود . یا جهت تفریح و وقت گذرانی 
+
+@Network_442
+----------------------------------------
+[2026-12-05T06:43:11+00:00] (id:18539)
+(بدون متن)
+----------------------------------------
+[2026-12-05T06:44:22+00:00] (id:18540)
+چیزی به  500 ساب نمونده 😁
+
+333 subscription  ماتریکسی 🤦‍♂
+
+هیچ وقت ناامید نشو
 
 @Network_442
 ----------------------------------------
