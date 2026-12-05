@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-05 13:25:24 UTC
+آخرین آپدیت: 2026-12-05 21:23:44 UTC
 کانال: @V2ray_Collector
 ========================================
 
@@ -27,4 +27,14 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.
 ----------------------------------------
 [2026-12-03T10:46:55+00:00] (id:1768)
 (بدون متن)
+----------------------------------------
+[2026-12-05T16:30:38+00:00] (id:1776)
+🇨🇭 Switzerland | Hysteria2
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
+
+💡 Save a backup before you need it. Follow @OutlineReleasedKey for newly checked configs.
+
+🔸 Official source: @V2ray_Collector
+
+#FreeVPN #Proxy #V2Ray
 ----------------------------------------
