@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-07 00:49:26 UTC
+آخرین آپدیت: 2026-12-07 09:04:55 UTC
 کانال: @ShadowsocksM
 ========================================
 
@@ -272,4 +272,11 @@ https://github.com/valid7996/Narcic-Getway/releases/download/v4.3.5/NarcicGetway
 
 🔗 صفحه ریلیز در گیت‌هاب:
 https://github.com/valid7996/Narcic-Getway/releases/latest
+----------------------------------------
+[2026-12-07T08:33:00+00:00] (id:15317)
+🔵 سا‌ب هی‍‌دیفای 
+
+https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify.txt
+.
+https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify1.txt
 ----------------------------------------
