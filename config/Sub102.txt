@@ -594,3 +594,7 @@ vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?security=reality&e
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&encryption=none&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#%40i10VPN%E2%81%B8
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#%40i10VPN%E2%81%B9
 vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@144.31.119.115:4443?security=reality&encryption=none&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=bobaibiba.site&sid=b6e0c5d0f2d5f45d#%40i10VPN%C2%B9%E2%81%B0
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.36.95.135:22223?encryption=none&security=none&type=tcp#OurChannel : @DirectVPN
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.230.137:22223?encryption=none&security=none&type=tcp#OurChannel : @DirectVPN
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.179.198.146:22223?encryption=none&security=none&type=tcp#OurChannel : @DirectVPN
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.39.90:22223?encryption=none&security=none&type=tcp#OurChannel : @DirectVPN
