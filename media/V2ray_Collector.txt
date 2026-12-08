@@ -1,10 +1,7 @@
-آخرین آپدیت: 2026-12-07 22:45:57 UTC
+آخرین آپدیت: 2026-12-08 07:55:09 UTC
 کانال: @V2ray_Collector
 ========================================
 
-[2026-12-03T10:46:55+00:00] (id:1768)
-(بدون متن)
-----------------------------------------
 [2026-12-05T16:30:38+00:00] (id:1776)
 🇨🇭 Switzerland | Hysteria2
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector

@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-07 22:45:33 UTC
+آخرین آپدیت: 2026-12-08 07:54:30 UTC
 کانال: @ShadowsocksM
 ========================================
 
@@ -279,4 +279,52 @@ https://github.com/valid7996/Narcic-Getway/releases/latest
 https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify.txt
 .
 https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify1.txt
+----------------------------------------
+[2026-12-08T03:03:36+00:00] (id:15318)
+🔗لیست sni های متصل:(روی تک تک کلید کنید کپی میشه)
+
+chatgpt.com
+www.chatgpt.com
+chat.openai.com
+ws.chatgpt.com
+android.chat.openai.com
+tcr9i.chat.openai.com
+chess.com
+
+https://github.com/GeorgeXie2333/usque-app/releases
+----------------------------------------
+[2026-12-08T03:03:36+00:00] (id:15319)
+دوستانی که از این اپ استفاده میکنند
+همون پروفایل رو ادیت کنید و speed.cloudflare.com رو تغییر بدین 
+
+یا یک پروفایل جدید ایجاد کنید و Sni رو تغییر بدین
+ظاهرا speed.cloudflare.com بستن دوباره
+
+لیست sni های متصل:(روی تک تک کلید کنید کپی میشه)
+
+chatgpt.com
+www.chatgpt.com
+chat.openai.com
+ws.chatgpt.com
+android.chat.openai.com
+tcr9i.chat.openai.com
+chess.com
+----------------------------------------
+[2026-12-08T03:51:00+00:00] (id:15321)
+🔵 ساب (به‌روزرسانی خودکار هر ۶ ساعت)
+
+🔗 https://sub.telegram-vpnbaz.workers.dev/vpnbaz
+
+🔗 https://raw.githubusercontent.com/vpnmarket/sub/main/vpnbaz
+
+قابل استفاده در Hiddify, V2rayNG, Happ و ...
+----------------------------------------
+[2026-12-08T04:15:47+00:00] (id:15322)
+ساب لینک
+
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt
+
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
+
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
 ----------------------------------------
