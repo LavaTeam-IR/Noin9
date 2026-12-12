@@ -1,9 +1,7 @@
-آخرین آپدیت: 2026-12-11 15:49:42 UTC
+آخرین آپدیت: 2026-12-12 07:53:43 UTC
 کانال: @configV2rayNG
 ========================================
 
-[2026-12-11T04:10:28+00:00] (id:22670)
-masque://MHcCAQEEIInuoCHAQNolgMLvhwX2YjWEadg2bNsqTJWBLSjApvb1oAoGCCqGSM49AwEHoUQDQgAE%2BbUm1SvvQFkn%2BQwqBnPyLraX3AZXQ6LL8AxW%2BJSlpZpP5KL9JrIG%2Fvd4Q0AvwC3GXJJgiTyLJg0dtfwDQSn85g%3D%3D@162.159.198.92:8095?path=%2F&security=tls&address=172.16.0.2%2F32%2C2606%3A4700%3A110%3A80ed%3A6e73%3A1de%3A7c83%3A640%2F128&alpn=h2&insecure=0&host=tgju.org&publickey=MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r%2B%2Fh4mcG7SxI8tsW8OR1A5tv%2FzCzVbCRRh2t87%2FkxnP6lAy0lkr7qYwu%2Box%2Bk3dr6w%3D%3D&dns=1.1.1.1%2C8.8.8.8&fp=chrome&type=masque&allowInsecure=0&sni=tgju.org#ConfigV2RayNG%20
-masque://MHcCAQEEIDYjA3rkv7DKDMCGkus%2BV4%2FJJ93%2FMYvTEPcx8JijrTZAoAoGCCqGSM49AwEHoUQDQgAE8LFtEtsH8%2FZPhyNmao6%2BVpjL9i3ytv8KPSVQKAKVF5JGKEbTQVPeYRtlIzc1D6Ys1I4Y26hl2khBuiy4l%2FgaTg%3D%3D@162.159.198.105:500?path=%2F&security=tls&address=172.16.0.2%2F32%2C2606%3A4700%3A110%3A8512%3A21f5%3A9521%3A8806%3Ad87f%2F128&alpn=h2&insecure=0&host=tgju.org&publickey=MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r%2B%2Fh4mcG7SxI8tsW8OR1A5tv%2FzCzVbCRRh2t87%2FkxnP6lAy0lkr7qYwu%2Box%2Bk3dr6w%3D%3D&dns=1.1.1.1%2C8.8.8.8&fp=chrome&type=masque&allowInsecure=0&sni=tgju.org#ConfigV2RayNG%20
-﻿
+[2026-12-12T03:31:26+00:00] (id:22732)
+کانفیگ های تست شده با ایرانسل 👇👇👇
 ----------------------------------------

@@ -1,59 +1,7 @@
-آخرین آپدیت: 2026-12-11 15:50:52 UTC
+آخرین آپدیت: 2026-12-12 07:54:43 UTC
 کانال: @oneclickvpnkeys
 ========================================
 
-[2026-12-10T04:59:21+00:00] (id:28017)
-⭐️2️⃣ more configs here:
- ➡️ SUB 🇷🇺🇮🇷🇹🇲🇨🇳
-
-added to ->Subscription
-🙂@oneclickvpnkeys
-----------------------------------------
-[2026-12-10T08:37:17+00:00] (id:28019)
-⭐️4️⃣ more configs here:
- ➡️ SUB 🇷🇺🇮🇷🇹🇲🇨🇳
-
-added to->Subscription
-👩‍💻@oneclickvpnkeys
-----------------------------------------
-[2026-12-10T09:22:26+00:00] (id:28020)
-🇮🇷 File for app:
-
-➡️Npv Tunnel (Android)
-
-➡️Npv Tunnel (iOS)
-
-🐎@oneclickvpnkeys
-----------------------------------------
-[2026-12-10T10:22:40+00:00] (id:28023)
-🇺🇸
-
-anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443/?insecure=1#%F0%9F%87%BA%F0%9F%87%B810%40exclavevpn
-
-@exclavevpn
-----------------------------------------
-[2026-12-10T10:56:10+00:00] (id:28024)
-‼️Following updates are done to the bak-file:
-- inactive servers/groups are removed
-- new group #💠@vcpbak with 112 servers is created
-➖➖➖➖➖➖➖➖
-⭐️112 servers⭐️
-➖➖➖➖➖➖➖➖
-🟢To be able to use it just restore bak-file from below
-
-🇷🇺 Обновление бэкапа
--нерабочие удалены и добавлены 112 новых серверов
-/восстанавливаем бэкап файлом снизу
-➖➖➖➖➖➖➖➖
-Password/Пароль:  
-🔥 @vcpbak 
-➖➖➖➖➖➖➖➖
-‼️if password doesn't match?🎃
--check typing
--install latest original version from play store
-➖➖➖➖➖➖➖➖ 
-💚@vcpbak
-----------------------------------------
 [2026-12-10T14:28:48+00:00] (id:28026)
 ⭐️6️⃣ more configs here:
  ➡️ SUB 🇷🇺🇮🇷🇹🇲🇨🇳
@@ -77,6 +25,45 @@ added to->Subscription
 ----------------------------------------
 [2026-12-11T10:01:29+00:00] (id:28033)
 🇮🇷 File for app:
+
+➡️Npv Tunnel (Android)
+
+➡️Npv Tunnel (iOS)
+
+🐎@oneclickvpnkeys
+----------------------------------------
+[2026-12-11T16:44:36+00:00] (id:28034)
+🇹🇼
+
+anytls://2902c46c8493@122.118.148.11:443/?insecure=1&sni=docs.microsoft.com#%F0%9F%87%B9%F0%9F%87%BC11%40exclavevpn
+
+@exclavevpn
+----------------------------------------
+[2026-12-11T21:14:55+00:00] (id:28036)
+⭐️6️⃣ more configs here:
+ ➡️ SUB 🇷🇺🇮🇷🇹🇲🇨🇳
+
+added to ->Subscription
+😃@oneclickvpnkeys
+----------------------------------------
+[2026-12-12T06:07:35+00:00] (id:28040)
+⭐️2️⃣ more configs here:
+ ➡️ SUB 🇷🇺🇮🇷🇹🇲🇨🇳
+
+added to ->Subscription
+🙂@oneclickvpnkeys
+----------------------------------------
+[2026-12-12T06:17:42+00:00] (id:28041)
+🇮🇷 Files for app:
+
+➡️ Singbox (Android)
+➡️ Singbox (iOS)
+➡️ Singbox (Windows)
+
+🐎@oneclickvpnkeys
+----------------------------------------
+[2026-12-12T06:43:00+00:00] (id:28043)
+🇮🇷 Files for app:
 
 ➡️Npv Tunnel (Android)
 
