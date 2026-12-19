@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-19 09:38:33 UTC
+آخرین آپدیت: 2026-12-19 15:12:16 UTC
 کانال: @singbox1
 ========================================
 
@@ -95,4 +95,21 @@ https://bin.mudfish.net/r/422-6069-3427
 #singbox
 
 همه اپراتورها
+----------------------------------------
+[2026-12-19T13:44:50+00:00] (id:7684)
+✅ سرور های جدید اختصاصی Obsf4 برای Invizible Pro
+قابلیت اتصال در شرایط سخت اینترنتی
+
+🔹 آدرس پل های جدید:
+obfs4 195.201.1.0:32875 D5AD7929E2FB96675E6AB4013F438FC987D32763 cert=yt9zIS/Ny88k3xzKbP/LBWiUwFBkaIMA1MW0cWpodw8QEIw7FKl5RAwYNlmp+DieXJAYCg iat-mode=0
+obfs4 185.177.207.222:11222 12E3984C990EB63EE5268A32385FA57D9CFCB778 cert=6exDi38qI/BFHOgWNO7frIltJRRR+6zToYEEhZ2vneVjSt4U/IZ9ySGAKlsbi59FULCoQQ iat-mode=1
+obfs4 185.177.207.192:12192 FC1A024DBB5537E2E61EA58BE4C1424050B81AE1 cert=vW2P/pi2eQVFDFDclESTrwoJQPsMGR/ccOAgXRoZE47E/AuML12ia6IO0L0Y+ec6LKzKTQ iat-mode=0
+obfs4 92.5.238.91:9030 F5B73268940918FE9E55AB7862697C2535B21F18 cert=vXfqWzvFK1vklHu0GsVXMup/FWi1vHElxYnezv4cwkuI1UGP0UaIMUtN48oU8Iuqnp+9aA iat-mode=0
+🔗 لینک دانلود Invizible Pro اندروید
+🔗  فیلم آموزش نحوه اتصال
+
+🔗 لینک دانلود Invizible Pro اندروید
+🔗  فیلم آموزش نحوه اتصال
+
+🍫@proxy_kafee☕
 ----------------------------------------
