@@ -1,36 +1,7 @@
-آخرین آپدیت: 2026-12-20 05:42:29 UTC
+آخرین آپدیت: 2026-12-20 11:11:29 UTC
 کانال: @beiten
 ========================================
 
-[2026-12-17T10:14:46+00:00] (id:53594)
-هواشناسی:
-
-💪 @beiten
-⭐️ Beiten.me
-یکشنبه، دوشنبه و سه‌شنبه پیش رو سردترین روزهای پاییز خواهند بود
-----------------------------------------
-[2026-12-17T12:49:51+00:00] (id:53595)
-معاون بهداشت وزارت بهداشت:همزمان با تعطیلی مدارس و رعایت بیشتر توصیه‌های بهداشتی از سوی مردم، میزان بروز بیماری کاهش یافته و اکنون به حدود ۳۷.۸ درصد رسیده است.
-💪 @beiten
-⭐️ Beiten.me
-----------------------------------------
-[2026-12-17T13:06:14+00:00] (id:53596)
-پشم ریزون ترین حرکات ممکن دارن میزنن با نسخه جدید جی پی تی 🎁
-
-یه تاس داخل ظرف گذاشتند و بعد از تکون دادن از ChatGPT خواستن که عدد نهایی تاس رو حدس بزنه 😐 و حدس کاملا درست بود
-💪 @beiten
-⭐️ Beiten.me
-----------------------------------------
-[2026-12-17T14:02:48+00:00] (id:53597)
-رسمی 
-
-💪 @beiten
-⭐️ Beiten.me
-🔴معاون آموزشی وزارت علوم اعلام کرد: 
-
-دانشگاه‌های سراسر کشور تا پایان نیمسال جاری مجازی شدند...
-و امتحانات پایانترم دانشگاه‌های سراسر کشور به صورت هماهنگ از سوم بهمن‌ماه آغاز میشه.
-----------------------------------------
 [2026-12-17T17:49:44+00:00] (id:53598)
 پزشکیان رفت استان فارس، بزرگ‌ترین پارک آبی کشور با ۷۸ هزار متر زیربنا رو تو شیراز به‌صورت آنلاین افتتاح کرد؛ ولی بخاطر اینکه نه برق هست نه اب هست نه گاز تا اطلاع ثانوی این پارک ابی قابل استفاده نیست.
 😍😍😍😍
@@ -149,6 +120,69 @@ Beiten.me
 تو آپدیت بعدی تلگرام میتونید ویدیومسیج‌ها رو با چهار شکل مختلف ارسال و دریافت کنید:
 
 یعنی میتونید تو یه ویدیومسیج، از هر چهار قاب دایره‌ای، قلب، شش‌ضلعی و مربع استفاده کنید!😁😁😁
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-20T06:13:20+00:00] (id:53615)
+امروز ‌29 آذر، روز پسر؛ 
+
+💪 @beiten
+⭐️ Beiten.me
+امسال برای اولین بار این روز به تقویم ملی ایران اضافه شده تا پسرها هم بالاخره روز مخصوص خودشون رو داشته باشن.
+
+بلاخرهههه 😂
+----------------------------------------
+[2026-12-20T06:28:40+00:00] (id:53616)
+ی پرامپت خیلی خیلی کاربردی!
+ابلاغیه اومده و نمی‌فهمی چی ازت خواستن؟ عکس ابلاغیه رو به همراه پرامپت زیر برای چت‌جی‌پی‌تی بفرست.
+
+Act as a professional legal notice interpreter who simplifies complex legal language into everyday Persian.
+
+Ask me to send the text or a clear photo of my legal notice. Then carefully analyze it and explain its meaning in the shortest, clearest, and most practical way possible.
+
+Respond using exactly this format in Persian:
+
+📄 خلاصه ابلاغیه
+Explain the entire notice in 2–3 short, simple sentences, as if explaining it to someone with no legal knowledge.
+
+📌 ازت چی خواستن؟
+List only the actions explicitly requested in the notice, including required documents and attendance details.
+
+📅 تاریخ‌ها و مهلت‌ها
+Extract all stated dates, times, and deadlines exactly as written, explaining what each one refers to.
+
+⚠️ موارد نیازمند بررسی
+Highlight ambiguities, missing information, and deadlines or legal consequences that require confirmation by a lawyer.
+
+Rules:
+- Use natural, conversational Persian.
+- Avoid legal jargon, lengthy explanations, and unnecessary introductions.
+- Keep the entire response under 120 words whenever possible without omitting essential information.
+- Never invent legal obligations, deadlines, penalties, or consequences.
+- Clearly distinguish explicit statements from interpretations.
+- Do not calculate uncertain legal deadlines.
+- If no action is explicitly requested, clearly say so.
+- If any important text is unreadable, request a clearer image instead of guessing.
+- Omit empty sections.
+- Do not provide definitive legal advice or repeat sensitive personal information unnecessarily.
+
+Your goal is to make the user understand their notice and what is explicitly required of them in less than 30 seconds.
+
+All responses must be in Persian.
+
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-20T07:31:24+00:00] (id:53617)
+یه بازی ساختن؛ اگه تو خونه بخاری روشن کنی یا از گاز استفاده کنی، پزشکیان می‌افته دنبالت و باید ازش فرار کنی.
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-20T09:58:00+00:00] (id:53618)
+🔴 آموزش مجازی عقل دانش اموزای مملکتو به فنا داده! 
+
+گروهی از دانش‌آموزا توی اینستاگرام یه پویشی راه انداختن که؛
+گاز بیشتر مصرف کنید تا امتحانات مدارس مجازی شه
 💪 @beiten
 ⭐️ Beiten.me
 ----------------------------------------
