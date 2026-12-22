@@ -1,58 +1,7 @@
-آخرین آپدیت: 2026-12-22 07:30:03 UTC
+آخرین آپدیت: 2026-12-22 15:17:06 UTC
 کانال: @shadowproxy66
 ========================================
 
-[2026-12-20T10:53:05+00:00] (id:18248)
-‏🆕 آپدیت ArgoVPN | نسخه 3.4.0
-
-‏کلاینت رایگان فیلترشکن‌ آرگو روی گوگل‌پلی آپدیت شد.
-
-تغییرات این نسخه:
-‏🔹 پشتیبانی IPv6: مسیر جایگزین (Alternate Routing) حالا اول از IPv6 وصل می‌شه و پروکسی‌های خودتون هم روی IPv6 کار می‌کنن.
-‏🔹 لیست پروکسی جدید: تا ۱۰۰ پروکسی SOCKS5، HTTP، Shadowsocks و Outline؛ چند لینک رو یکجا بچسبونید، با QR اضافه کنید یا کلیدی که ارائه‌دهنده به‌روزش می‌کنه. تست همه سرعت واقعی رو نشون می‌ده و حالت خودکار سریع‌ترین رو اول می‌ذاره.
-‏🔹 مسیر جایگزین خودش آدرس‌های جدید پیدا می‌کنه.
-‏🔹 افزودن بریج از عکس QR اون.
-‏🔹 رفع رایج‌ترین کرش نسخه 3.3.0 و چند مشکل دیگه.
-‏⚠️ حداقل اندروید ۷ لازمه.
-
-‏📅 آپدیت: 18 دسامبر 2026
-
-‏🌐 سایت رسمی
-‏📥 دانلود از گوگل‌پلی
-‏🤖 ربات رسمی: @ArgoVPNBot
-📍فایل و پل و آموزش پست بعدی
-#ArgoVPN #آرگو
-🫆@ShadowProxy66
-----------------------------------------
-[2026-12-20T10:55:15+00:00] (id:18249)
-ArgoVPN
-Version 3.4.1 (Build 6970)
-📍 نسخه جدید فیلترشکن آرگو
-♻️ لینک دانلود از گوگل پلی
-🔴 آموزش دریافت پل از ربات
-🔵 آموزش دریافت پل از وبسایت
-🟢آموزش استفاده از پروکسی http
-
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eNoVzcuKwjAAQNF/yVowVhQiuIhpKIk2BWWwipu8Zkxj+rCtpR3m30fXF879BS/7
-bF1Vgs1iBmo5PippwAbYkQ86IKgi8VKErZmn7kD4dM15dM2ZyxxvVC6gTepOkVWh
-Ivjpg1pyyIoKilggMAOt+yll1z/tm0zpF2HxeheEM+77fJsTnywOWHs7xiYLIb34
-0evmvpKmqfCxYNhRPCUaZ7QPR7efUFl3tzkyfbpTRYYEbt+zU6JlfB4up5xuwd8/
-uVtEew==
------END ARGO VPN BRIDGE BLOCK-----
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eJwNzM2OgjAUQOF36VYX2FERExYOU2dakZEYENkhoN7wI7ZX
-m2J8d1me5Mt5kWcpFdxaspyMSZeZ+pYVZElKI3TeONaJBs+T
-x+e8YuB7ok8TQdOEwz+ISf7r1ClVjyN1kIOGoU0x2OAn7M+h
-65IxUXBpM3zIclhuWeTxbzzkXVGvZ9zeGfu+/UOZXBXscB1U
-8QixM1/hiEf3qWIrYCuKtu/Vm6vWYjaNWi2ruOkv0g8Uyw+4
-0MfGcug87vah5ZL3B11ORDw=
------END ARGO VPN BRIDGE BLOCK-----
-(اگر وصل نشد کلیردیتا کنید بعد از پل استفاده کنید و اگه پل از کار افتاد یا وصل نشد طبق آموزش پل بگیرید)
-حالت شبکه عمومی هم متصله
-
-🫆@ShadowProxy66
-----------------------------------------
 [2026-12-20T21:16:24+00:00] (id:18250)
 (بدون متن)
 ----------------------------------------
@@ -203,4 +152,34 @@ argovpn-universal.apk
 🔁 بقیه اپراتورها خودشون تست کنند
 🪧(فایل رو باز کنید محتویات رو کپی کنید و در هر کلاینتی که مدنظر دارید پیست کنید تست پینگ بگیرید تایموت‌هارو حذف کنید و مابقی رو مرتب‌سازی کنید و به بهترین پینگ متصل شید اگه وصل نشد کلاینتهای دیگه تست کنید)
 🔅@ShadowProxy66
+----------------------------------------
+[2026-12-22T13:39:46+00:00] (id:18268)
+(بدون متن)
+----------------------------------------
+[2026-12-22T13:40:17+00:00] (id:18269)
+1. PROXY 🇮🇷  2. PROXY 🇩🇪
+3. PROXY 🇩🇪  4. PROXY 🇮🇷
+5. PROXY 🇮🇷  6. PROXY 🇫🇷
+7. PROXY 🇮🇷  8. PROXY 🇩🇪
+9. PROXY 🇩🇪 10.PROXY 🇮🇷
+11.PROXY 🇩🇪 12.PROXY 🇮🇷
+13.PROXY 🇮🇷 14.PROXY 🇮🇷
+15.PROXY 🇮🇷 16.PROXY 🇳🇱
+17.PROXY 🇮🇷 18.PROXY 🇮🇷
+19.PROXY 🇮🇷 20.PROXY 🇩🇪
+21.PROXY 🇮🇷 22.PROXY 🇮🇷
+23.PROXY 🇩🇪 24.PROXY 🇩🇪
+25.PROXY 🇮🇷 26.PROXY 🇮🇷
+27.PROXY 🇮🇷 28.PROXY 🇮🇷
+29.PROXY 🇮🇷 30.PROXY 🇮🇷
+31.PROXY 🇳🇱 32.PROXY 🇮🇷
+33.PROXY 🇮🇷 34.PROXY 🇮🇷
+35.PROXY 🇮🇷 36.PROXY 🇳🇱
+37.PROXY 🇮🇷 38.PROXY 🇮🇷
+39.PROXY 🇮🇷 40.PROXY 🇮🇷
+41.PROXY 🇮🇷 42.PROXY 🇩🇪
+43.PROXY 🇮🇷 44.PROXY 🇮🇷
+45.PROXY 🇳🇱 46.PROXY 🇮🇷
+47.PROXY 🇮🇷 48.PROXY 🇮🇷
+49.PROXY 🇩🇪 50.PROXY 🇮🇷
 ----------------------------------------
