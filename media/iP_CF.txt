@@ -1,46 +1,7 @@
-آخرین آپدیت: 2026-12-22 15:16:22 UTC
+آخرین آپدیت: 2026-12-22 20:53:21 UTC
 کانال: @iP_CF
 ========================================
 
-[2026-12-17T11:32:12+00:00] (id:11826)
-پایان دوران امنیت کاغذخردکن‌ها با هوش مصنوعی
-
-مدل GPT Astra 6.3 تونست ۴ سند مختلف رو که با کاغذخردکن امنیتی (Cross-Cut) ریزریز و قاطی شده بودن، فقط با یه اسکن از نمای بالا و بدون هیچ اطلاعات قبلی از تعداد یا محتواشون، توی ۲۰ دقیقه به‌طور کامل بازسازی کنه.
-----------------------------------------
-[2026-12-17T11:32:12+00:00] (id:11827)
-مدل جدید GPT-6.3 Astra می‌تواند رمز عبور گوشی شما را از روی یک ویدئو حدس بزند، در ۴ مورد از هر ۵ ویدئویی که در آن‌ها صفحه‌نمایش گوشی کاملاً پوشانده شده بود، مدل GPT-6.3 Astra توانست رمز عبور صحیح را در همان ۱۰ تلاش نخست حدس بزند
-
-#AI #Chatgpt
-
-🔰 چنل : @IP_CF
-💠 گروه : @IP_CF_GROUP
-🤖 ربات فروش چنل : @IPCF_Store_bot
-----------------------------------------
-[2026-12-17T13:34:19+00:00] (id:11828)
-(بدون متن)
-----------------------------------------
-[2026-12-17T13:35:11+00:00] (id:11829)
-🌐 چند منبع برای دریافت کانفیگ رایگان V2Ray
-
-کافیه لینک‌ها رو کپی کنی و داخل v2rayNG یا Hiddify به‌عنوان Subscription اضافه کنی.
-
-1️⃣ ShellShift — داشبورد زنده کانفیگ‌های عمومی VLESS Reality، VMess، Trojan، Shadowsocks و Hysteria2 که به‌صورت خودکار جمع‌آوری و تست می‌شن.
-
-🔗 https://tuftytech.github.io/ShellShift
-
-2️⃣ Splate VPN — کانفیگ‌های تست‌شده از نظر سرعت و پایداری (۱۵۸ سرور):
-https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt
-
-3️⃣ MyAppVPN — بات به‌صورت خودکار کانفیگ‌ها رو پیدا و پاک‌سازی می‌کنه (۵۰۰ سرور):
-https://cdn.jsdelivr.net/gh/indelingDanil/MyAppVPN-subs@output/vless.txt
-
-4️⃣ SabkiVPN — ساب بزرگ با به‌روزرسانی هر چند دقیقه (بیش از ۱۴۰۰ کانفیگ):
-https://raw.githubusercontent.com/kilib1k/Sabkivpnfree/main/subscription.txt
-
-⚠️ نکته امنیتی: کانفیگ‌های رایگان روی سرورهای افراد ناشناس قرار دارن؛ پس برای کارهای بانکی، حساب‌های شخصی و اطلاعات حساس ازشون استفاده نکن.
-
-#معرفی_منابع_کانفیگ
-----------------------------------------
 [2026-12-18T10:49:50+00:00] (id:11830)
 (بدون متن)
 ----------------------------------------
@@ -210,4 +171,111 @@ https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installe
 از طرف تیم IPCF، براتون زمستونی پر از سلامتی، دل‌گرمی و خبرهای خوب آرزو می‌کنیم. ✨
 
 🧡 @IP_CF
+----------------------------------------
+[2026-12-22T15:56:26+00:00] (id:11847)
+(بدون متن)
+----------------------------------------
+[2026-12-22T15:56:32+00:00] (id:11848)
+📦 بهترین منابع کانفیگ رایگان + لینک اشتراک مستقیم
+
+لینک اشتراک رو کپی کنید و مستقیم توی کلاینت اضافه کنید.
+
+🏆 ۱. barry-far/V2ray-Config — به‌روزرسانی هر ۱۵ دقیقه
+https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt
+https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt
+
+🏆 ۲. Pawdroid/Free-servers — بزرگ‌ترین منبع، هر ۶ ساعت
+https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub
+
+🏆 ۳. Surfboardv2ray/TGParse — جمع‌آوری از تلگرام، دسته‌بندی پروتکل
+https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vless
+https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/ss
+
+🏆 ۴. HosseinKoofi/GO_V2rayCollector — کانفیگ‌های مخصوص ایران
+https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt
+
+🏆 ۵. 10ium — چند منبع دسته‌بندی‌شده
+https://raw.githubusercontent.com/10ium/V2Hub3/main/merged_base64
+https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt
+
+🥈 ۶. Argh94/V2RayAutoConfig
+https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Hysteria2.txt
+https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Germany.txt
+
+🥈 ۷. liketolivefree/kobabi
+https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt
+
+🥈 ۸. roosterkid/openproxylist — لیست ساعتی
+https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt
+
+🥈 ۹. MhdiTaheri/V2rayCollector
+https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector_Py/refs/heads/main/sub/Mix/mix.txt
+
+🥈 ۱۰. ndsphonemy/proxy-sub — نودهای سریع
+https://raw.githubusercontent.com/ndsphonemy/proxy-sub/refs/heads/main/speed.txt
+
+📱 آموزش اضافه کردن ساب‌لینک
+v2rayNG: منوی سه‌خط ← Subscription group settings ← + ← لینک در URL ← ذخیره ← Update subscriptions
+Hiddify: New Profile ← Add from URL ← چسباندن لینک
+FlClash: Profiles ← New Profile ← URL ← وارد کردن لینک
+Streisand / Shadowrocket: دکمه + ← Type: Subscribe ← چسباندن لینک
+
+💡 دو سه لینک کافی است؛ همه را یکجا اضافه نکنید.
+
+⚠️ کانفیگ رایگان برای کار حساس نیست؛ ترافیک شما از سرور شخص ناشناس رد می‌شود.
+
+#معرفی_منابع_کانفیگ #ساب_لینک
+----------------------------------------
+[2026-12-22T16:02:39+00:00] (id:11849)
+(بدون متن)
+----------------------------------------
+[2026-12-22T16:02:51+00:00] (id:11850)
+معرفی محصولات پروتون (Proton)؛ اکوسیستمی برای حفظ حریم خصوصی و جایگزینی امن و مطمئن برای گوگل 🔐
+
+پروتون مجموعه‌ای از سرویس‌های متمرکز بر امنیت و حریم خصوصی ارائه می‌دهد:
+
+📧 ایمیل و ارتباطات
+
+- Proton Mail – ایمیل امن
+  
+- Proton Calendar – تقویم
+  
+- Proton Meet – تماس تصویری
+  
+🛡️ امنیت و حریم خصوصی
+
+- Proton VPN – وی‌پی‌ان
+  
+- Proton Pass – مدیریت رمز عبور
+  
+- Proton Authenticator – احراز هویت دومرحله‌ای
+  
+- Proton Sentinel – محافظت پیشرفته از حساب
+  
+☁️ فضای ابری و فایل‌ها
+
+- Proton Drive – فضای ذخیره‌سازی امن
+  
+- Proton Docs – ویرایش اسناد
+  
+- Proton Sheets – صفحه‌گسترده
+  
+🤖 هوش مصنوعی و ترجمه
+
+- Lumo AI – دستیار هوش مصنوعی
+  
+- Proton Translate – ترجمه امن و خصوصی
+  
+💳 امور مالی
+
+- Proton Wallet – کیف پول بیت‌کوین
+  
+🔧 ابزارهای توسعه‌دهندگان
+
+- Proton Mail Bridge – اتصال ایمیل پروتون به نرم‌افزارهای ایمیل
+  
+- Proton VPN CLI – مدیریت VPN از خط فرمان
+  
+🌐 وب‌سایت رسمی پروتون:
+https://proton.me/
 ----------------------------------------
