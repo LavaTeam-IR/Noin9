@@ -1,70 +1,7 @@
-آخرین آپدیت: 2026-12-23 06:38:57 UTC
+آخرین آپدیت: 2026-12-23 14:20:15 UTC
 کانال: @beiten
 ========================================
 
-[2026-12-20T06:13:20+00:00] (id:53615)
-امروز ‌29 آذر، روز پسر؛ 
-
-💪 @beiten
-⭐️ Beiten.me
-امسال برای اولین بار این روز به تقویم ملی ایران اضافه شده تا پسرها هم بالاخره روز مخصوص خودشون رو داشته باشن.
-
-بلاخرهههه 😂
-----------------------------------------
-[2026-12-20T06:28:40+00:00] (id:53616)
-ی پرامپت خیلی خیلی کاربردی!
-ابلاغیه اومده و نمی‌فهمی چی ازت خواستن؟ عکس ابلاغیه رو به همراه پرامپت زیر برای چت‌جی‌پی‌تی بفرست.
-
-Act as a professional legal notice interpreter who simplifies complex legal language into everyday Persian.
-
-Ask me to send the text or a clear photo of my legal notice. Then carefully analyze it and explain its meaning in the shortest, clearest, and most practical way possible.
-
-Respond using exactly this format in Persian:
-
-📄 خلاصه ابلاغیه
-Explain the entire notice in 2–3 short, simple sentences, as if explaining it to someone with no legal knowledge.
-
-📌 ازت چی خواستن؟
-List only the actions explicitly requested in the notice, including required documents and attendance details.
-
-📅 تاریخ‌ها و مهلت‌ها
-Extract all stated dates, times, and deadlines exactly as written, explaining what each one refers to.
-
-⚠️ موارد نیازمند بررسی
-Highlight ambiguities, missing information, and deadlines or legal consequences that require confirmation by a lawyer.
-
-Rules:
-- Use natural, conversational Persian.
-- Avoid legal jargon, lengthy explanations, and unnecessary introductions.
-- Keep the entire response under 120 words whenever possible without omitting essential information.
-- Never invent legal obligations, deadlines, penalties, or consequences.
-- Clearly distinguish explicit statements from interpretations.
-- Do not calculate uncertain legal deadlines.
-- If no action is explicitly requested, clearly say so.
-- If any important text is unreadable, request a clearer image instead of guessing.
-- Omit empty sections.
-- Do not provide definitive legal advice or repeat sensitive personal information unnecessarily.
-
-Your goal is to make the user understand their notice and what is explicitly required of them in less than 30 seconds.
-
-All responses must be in Persian.
-
-💪 @beiten
-⭐️ Beiten.me
-----------------------------------------
-[2026-12-20T07:31:24+00:00] (id:53617)
-یه بازی ساختن؛ اگه تو خونه بخاری روشن کنی یا از گاز استفاده کنی، پزشکیان می‌افته دنبالت و باید ازش فرار کنی.
-💪 @beiten
-⭐️ Beiten.me
-----------------------------------------
-[2026-12-20T09:58:00+00:00] (id:53618)
-🔴 آموزش مجازی عقل دانش اموزای مملکتو به فنا داده! 
-
-گروهی از دانش‌آموزا توی اینستاگرام یه پویشی راه انداختن که؛
-گاز بیشتر مصرف کنید تا امتحانات مدارس مجازی شه
-💪 @beiten
-⭐️ Beiten.me
-----------------------------------------
 [2026-12-20T12:19:04+00:00] (id:53619)
 ایران عرضه و توزیع بازی    GTA VI را ممنوع کرد.
 
@@ -171,6 +108,31 @@ Beiten.me
 
 + یاسمین انصاری، نماینده ایرانی‌الاصل کنگره آمریکا هم در واکنش به این گزارش خواستار قانون گذاری فوری برای کنترل صنعت هوش مصنوعی شده.
 
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-23T08:10:52+00:00] (id:53635)
+😳 حالا ربات های چینی ، به ربات های چینی آموزش میدن! 
+
+▪️شرکت Figure از مرکز تحقیقاتی جدیدی به نام The Loop رونمایی کرده؛ جایی که ۴۰۰ ربات انسان نما به صورت شبانه روزی مشغول انجام کارهای واقعی مثل شستن ظرف ها هستن.
+
+▪️این ربات ها تجربه ها و نتیجه عملکردشون رو به یک سیستم مشترک منتقل میکنن. طبق توضیحات منتشرشده، چرخه جمع آوری داده، بهبود مدل هوش مصنوعی و ارسال نسخه جدید به ربات ها حدود ۵ دقیقه طول میکشه!
+
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-23T09:03:54+00:00] (id:53636)
+💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-23T09:21:33+00:00] (id:53637)
+ملاقات دیشب آیزنکوت با ترامپ،؛
+
+آیزنکوت به سوال خبرنگارها جواب نداد چون انگلیسی در سطح B2 هم بلد نیست، ترامپ هم به خبرنگارها گفت فقط از من سوال بپرسید:💪 @beiten
+⭐️ Beiten.me
+----------------------------------------
+[2026-12-23T13:12:34+00:00] (id:53638)
+🔴 معاون وزیر ارتباطات : بزودی پینگ رو واسه گیمر ها میاریم پایین برن عشق و حال کن ...
 💪 @beiten
 ⭐️ Beiten.me
 ----------------------------------------

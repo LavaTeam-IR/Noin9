@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-23 06:40:03 UTC
+آخرین آپدیت: 2026-12-23 14:22:52 UTC
 کانال: @vmesskhodam
 ========================================
 
@@ -63,4 +63,14 @@ tg://proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c
 ----------------------------------------
 [2026-12-21T11:19:38+00:00] (id:11083)
 یلداتون مبارک رفقا🤍
+----------------------------------------
+[2026-12-23T12:17:07+00:00] (id:11088)
+tg://proxy?server=5.222.51.192&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
+
+tg://proxy?server=5.222.51.192&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
+
+tg://proxy?server=5.222.51.192&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw
+
+https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+@vmesskhodam
 ----------------------------------------
