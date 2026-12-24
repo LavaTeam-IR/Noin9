@@ -1,21 +1,7 @@
-آخرین آپدیت: 2026-12-24 05:58:09 UTC
+آخرین آپدیت: 2026-12-24 13:25:01 UTC
 کانال: @iP_CF
 ========================================
 
-[2026-12-19T12:04:14+00:00] (id:11839)
-(بدون متن)
-----------------------------------------
-[2026-12-19T12:04:31+00:00] (id:11840)
-🛡Lantern 11.0.1
-لنترن نسخه جدید (پایدار)
-https://github.com/getlantern/lantern/releases/tag/v11.0.1
-لینک دانلود مستقیم
-https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.apk
-
-https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer-armv7.apk
-
-https://github.com/getlantern/lantern/releases/download/v11.0.1/lantern-installer.exe
-----------------------------------------
 [2026-12-19T12:05:12+00:00] (id:11841)
 (بدون متن)
 ----------------------------------------
@@ -280,4 +266,14 @@ https://github.com/AhmedNefzaoui/MisterDownloadManager/releases/latest
 ‏• rpm — 115.7 MiB
 ‏• Arch — 141.4 MiB
 ‏• deb ARM — 94.6 MiB
+----------------------------------------
+[2026-12-24T10:59:21+00:00] (id:11859)
+(بدون متن)
+----------------------------------------
+[2026-12-24T10:59:21+00:00] (id:11860)
+❤️ تلگرام احتمال داره بخشی اضافه کنه بنام clips که مثل Reels های اینستاس
+
+🔰 چنل : @IP_CF
+💠 گروه : @IP_CF_GROUP
+🤖 ربات فروش چنل : @IPCF_Store_bot
 ----------------------------------------
