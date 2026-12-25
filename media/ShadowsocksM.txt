@@ -1,26 +1,7 @@
-آخرین آپدیت: 2026-12-25 10:56:04 UTC
+آخرین آپدیت: 2026-12-25 17:29:14 UTC
 کانال: @ShadowsocksM
 ========================================
 
-[2026-12-11T13:23:42+00:00] (id:15333)
-🧅 آموزش اتصال با Orbot اندروید و آیفون مولتی لوکیشن آیپی بسیار تمیز و مخفی
-
-1️⃣ از طریق لینک های زیر اقدام به نصب فیلترشکن Orbot کنید:
-🔗لینک دانلود: اندروید  |  آیفون
-
-2️⃣ بعد از ورود مانند آموزش تصویری گزینه ی Set Transport را روی Custom Bridge قرار بدید و پل های زیر را در کادر مربوطه وارد کنید و Connect بزنید
-
-obfs4 82.66.39.66:4433 8C1F3FF740C34B620FA921DC3CABBB7AE77BED23 cert=T3mO+DiHzZllWtlQnsTNqjC+jUFdnmuT290BRLqun6V/mEAzO2yT3GTF3jUgw/MPos9GEA iat-mode=0
-obfs4 207.148.97.18:58695 0821AFE967E04DFDF1439CD169A741AA0A4FA03B cert=PBgy+/93spbOm/CIPatIQ24BudPknAG66WIroti+5tj2UWmxcsEwZZNdMv7+y8nLRPMfIA iat-mode=0
-obfs4 217.91.59.93:512 4509DC29B97740DF2A4565EE69A806B9CEA7EB8A cert=BwT934l07A78BBdSnF3Werb8LzC66jtop8gEM+8I5xUB1vPKmHdp3hXhswcycxLocNFKLw iat-mode=0
-obfs4 185.177.207.192:11192 3F355FE351CC4F23348ED99EDBFC81FA46497CE2 cert=TwnT4IVWJhrWMlz4tZNteQ36C8g27EsIIjhosZ0BV6C/a+gDBlOk3ivPEVYD0Gu1gChGfQ iat-mode=1
-obfs4 198.55.102.118:2022 43EDCEF73F298C917E94A2A1FC77BCF910BD0CFF cert=3FqOXdydp1U/HNF1yDKF8x7M65ZqGY/U6QMC9tK2XXAbNeO8UfNdfq3AU6wNnvLxAAeeFQ iat-mode=0
-obfs4 31.207.4.67:8443 70CE1DD0255D067FE467E9850096F88292011D29 cert=4DItkbTM/6XJO/ziI7y9GYw3tkd+oGlkq5HpoyE+AYmOfHA6CYZ99CuNDBBwpCxQDfYkZA iat-mode=0
-● اگر به هر دلیلی سرعت ضعیف بود یا نیاز به پل اختصاصی داشتید از ربات زیر رایگان میتونید پل های Obsf4 دریافت کنید و هر روز آپدیت میشه:
-🆔 @ForBridgesBot
-
-⚠️ اگر وصل نشد لوکیشن تغییر بدید، اکثر کشورها با اینترنت های مختلف تست شد و قابل اتصاله.
-----------------------------------------
 [2026-12-14T13:06:46+00:00] (id:15334)
 🆓 sub free
 
@@ -316,4 +297,10 @@ https://github.com/justVisiting992/WayOut/releases
 @Sushidownloadersuportbot
 💙 طراحی و توسعه توسط تیم Sushi
 Sushi Downloader — Download Smarter
+----------------------------------------
+[2026-12-25T11:51:39+00:00] (id:15358)
+اپ متن‌باز و رایگان TunnelForge یه کلاینت VPN برای اندروید هست، که امکان اتصال به سرورهای PPTP و L2TP رو فراهم می‌کنه. این پروتکل‌ها از اندروید ۱۲ به بعد از تنظیمات پیشفرض حذف شدن، اما هنوز توی خیلی از شبکه‌های شرکتی و دانشگاهی استفاده میشن.
+با تانل‌فورج می‌تونین به این سرورها وصل بشین و در کنارش از قابلیت‌هایی مثل پروکسی HTTP و SOCKS5، اسپلیت تانلینگ، تنظیم DNS اختصاصی و مدیریت چند پروفایل استفاده کنین.
+
+👉 github.com/evokelektrique/tunnel-forge/releases
 ----------------------------------------
