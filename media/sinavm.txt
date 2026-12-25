@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-25 03:26:06 UTC
+آخرین آپدیت: 2026-12-25 10:56:43 UTC
 کانال: @sinavm
 ========================================
 
@@ -198,4 +198,7 @@ sinavm.github.io/sing-box
 ----------------------------------------
 [2026-12-12T12:55:30+00:00] (id:5332)
 پایان تست اشتراک اختصاصی V2ray vless://24cdf6c8-2f6d-4736-9c27-4b4e6c6ad0fe@87.248.154.9:443?encryption=none&type=xhttp&mode=stream-up&host=sinavm.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM-SiNAVM…
+----------------------------------------
+[2026-12-25T10:11:11+00:00] (id:5333)
+دلم واستون هفتا تنگ شده 🏩
 ----------------------------------------
