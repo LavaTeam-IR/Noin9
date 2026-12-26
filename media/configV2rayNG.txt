@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-26 02:15:19 UTC
+آخرین آپدیت: 2026-12-26 08:44:30 UTC
 کانال: @configV2rayNG
 ========================================
 
@@ -21,23 +21,26 @@
 [2026-11-17T13:43:15+00:00] (id:21641)
 ✍️اپدیت جدید 
 
-V2RayNG 2.4.8
+V2RayNG 2.4.9
 
 بروزرسانی کلاینت V2RayNG اندروید هم اکنون در دسترس است
 
-https://github.com/2dust/v2rayNG/releases/tag/2.4.8
+https://github.com/2dust/v2rayNG/releases/tag/2.4.9
 
 نسخه مخصوص گوشی های جدید
 👇👇👇👇👇👇
-https://github.com/2dust/v2rayNG/releases/download/2.4.8/v2rayNG_2.4.8_arm64-v8a.apk
+https://github.com/2dust/v2rayNG/releases/download/2.4.9/v2rayNG_2.4.9_arm64-v8a.apk
 
 نسخه مخصوص گوشی های قدیمی
 👇👇👇👇👇👇
-https://github.com/2dust/v2rayNG/releases/download/2.4.8/v2rayNG_2.4.8_armeabi-v7a.apk
+https://github.com/2dust/v2rayNG/releases/download/2.4.9/v2rayNG_2.4.9_armeabi-v7a.apk
 ----------------------------------------
 [2026-12-06T12:21:03+00:00] (id:22321)
 VPN Client Pro v2.20.02 Mod.apk
 ----------------------------------------
 [2026-12-18T15:19:40+00:00] (id:23039)
 https://play.google.com/store/apps/details?id=it.colucciweb.vpnclientpro
+----------------------------------------
+[2026-12-26T04:03:39+00:00] (id:23182)
+VPN Client Pro v2.20.02 Mod.apk
 ----------------------------------------
