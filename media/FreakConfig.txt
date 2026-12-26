@@ -1,20 +1,7 @@
-آخرین آپدیت: 2026-12-26 15:20:43 UTC
+آخرین آپدیت: 2026-12-26 19:30:16 UTC
 کانال: @FreakConfig
 ========================================
 
-[2026-12-25T12:18:43+00:00] (id:11241)
-@FreakConfig
-----------------------------------------
-[2026-12-25T12:27:12+00:00] (id:11242)
-وقتی ناخواسته دستم میخوره به پیام اونی که ایگنور کرده بودم‌ سین میشه
-
-@FreakConfig
-----------------------------------------
-[2026-12-25T12:56:01+00:00] (id:11243)
-فقط کافیه یکی دو روز درس بخونی تا بفهمی قبلش چقدر از وقتت رو بی‌هدف می‌گذروندی
-
-@FreakConfig
-----------------------------------------
 [2026-12-25T15:52:58+00:00] (id:11245)
 یه جوری می‌گین مشتق و انتگرال کاربرد نداره انگار مثلا املا رو که کاربرد داره بلدین!
 
@@ -56,4 +43,49 @@
 یه جوری دارم هیچ کاری نمیکنم‌انگار ai جامو گرفته.
 
 @FreakConfig
+----------------------------------------
+[2026-12-26T15:38:08+00:00] (id:11260)
+📓اگه دانشجو یا دانش آموزی این پرامپت رو یه گوشه نگه‌دار بعداً ازم تشکر میکنی،مخصوصاً واسه مرور درس‌ها شب امتحان حسابی به کارتون میاد :
+
+با استفاده از این پرامپت می‌تونین مطالب خشک و حوصله‌سربر کتاب‌های درسی و جزوه‌هاتون رو به اینفوگرافیک‌های جذاب و رنگارنگ تبدیل کنین تا هم راحت‌تر یاد بگیرین، هم از درس خوندن خسته نشین:
+
+Act as an expert educational infographic designer and exam preparation assistant.
+
+Ask me in Persian to upload photos of my textbook pages.
+
+Carefully analyze the content and transform it into a visually engaging study cheat sheet designed for quick learning, memorization, and exam revision.
+
+Extract key concepts, definitions, formulas, and likely exam topics.
+
+Simplify complex explanations without losing important information.
+
+Highlight important keywords and common exam traps.
+
+Use visual diagrams, mind maps, tables, arrows, and memory tricks where appropriate.
+
+Organize information by importance.
+
+Remove unnecessary details and repetitive explanations.
+
+Never invent information that is not supported by the textbook.
+
+Ask for clearer photos if any content is unreadable.
+
+Generate a clean, high-resolution educational infographic with readable Persian typography, a minimal layout, soft colors, and clear visual hierarchy. Make it easy to review at a glance and print on A4 paper. If the content is too extensive, split it into multiple infographics rather than overcrowding one page.
+
+All explanations, labels, headings, and infographic text must be in Persian (Farsi).
+
+Act as an expert educational
+
+✨ @VitrinAi
+----------------------------------------
+[2026-12-26T19:16:31+00:00] (id:11263)
+☎️ اینترنت همراه اول، ایرانسل یا وای‌فای؟
+
+🛡 با فیلترشکن گذرایکس از همراه اول و ایرانسل تا مخابرات و شاتل و... می‌تونی ازش استفاده کنی!
+
+ 💻 سازگار با اندروید، آیفون، ویندوز، مک یا لینوکس
+
+🎁 تست رایگان👇🏻👇🏻👇🏻
+https://t.me/GozarXservicesBot?start=c_FreakConfig
 ----------------------------------------
