@@ -1,114 +1,7 @@
-آخرین آپدیت: 2026-12-26 08:45:18 UTC
+آخرین آپدیت: 2026-12-26 15:20:10 UTC
 کانال: @iP_CF
 ========================================
 
-[2026-12-22T15:56:26+00:00] (id:11847)
-(بدون متن)
-----------------------------------------
-[2026-12-22T15:56:32+00:00] (id:11848)
-📦 بهترین منابع کانفیگ رایگان + لینک اشتراک مستقیم
-
-لینک اشتراک رو کپی کنید و مستقیم توی کلاینت اضافه کنید.
-
-🏆 ۱. barry-far/V2ray-Config — به‌روزرسانی هر ۱۵ دقیقه
-https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt
-https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub2.txt
-
-🏆 ۲. Pawdroid/Free-servers — بزرگ‌ترین منبع، هر ۶ ساعت
-https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub
-
-🏆 ۳. Surfboardv2ray/TGParse — جمع‌آوری از تلگرام، دسته‌بندی پروتکل
-https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vless
-https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/ss
-
-🏆 ۴. HosseinKoofi/GO_V2rayCollector — کانفیگ‌های مخصوص ایران
-https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt
-
-🏆 ۵. 10ium — چند منبع دسته‌بندی‌شده
-https://raw.githubusercontent.com/10ium/V2Hub3/main/merged_base64
-https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt
-
-🥈 ۶. Argh94/V2RayAutoConfig
-https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Hysteria2.txt
-https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Germany.txt
-
-🥈 ۷. liketolivefree/kobabi
-https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub.txt
-
-🥈 ۸. roosterkid/openproxylist — لیست ساعتی
-https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_BASE64.txt
-
-🥈 ۹. MhdiTaheri/V2rayCollector
-https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector_Py/refs/heads/main/sub/Mix/mix.txt
-
-🥈 ۱۰. ndsphonemy/proxy-sub — نودهای سریع
-https://raw.githubusercontent.com/ndsphonemy/proxy-sub/refs/heads/main/speed.txt
-
-📱 آموزش اضافه کردن ساب‌لینک
-v2rayNG: منوی سه‌خط ← Subscription group settings ← + ← لینک در URL ← ذخیره ← Update subscriptions
-Hiddify: New Profile ← Add from URL ← چسباندن لینک
-FlClash: Profiles ← New Profile ← URL ← وارد کردن لینک
-Streisand / Shadowrocket: دکمه + ← Type: Subscribe ← چسباندن لینک
-
-💡 دو سه لینک کافی است؛ همه را یکجا اضافه نکنید.
-
-⚠️ کانفیگ رایگان برای کار حساس نیست؛ ترافیک شما از سرور شخص ناشناس رد می‌شود.
-
-#معرفی_منابع_کانفیگ #ساب_لینک
-----------------------------------------
-[2026-12-22T16:02:39+00:00] (id:11849)
-(بدون متن)
-----------------------------------------
-[2026-12-22T16:02:51+00:00] (id:11850)
-معرفی محصولات پروتون (Proton)؛ اکوسیستمی برای حفظ حریم خصوصی و جایگزینی امن و مطمئن برای گوگل 🔐
-
-پروتون مجموعه‌ای از سرویس‌های متمرکز بر امنیت و حریم خصوصی ارائه می‌دهد:
-
-📧 ایمیل و ارتباطات
-
-- Proton Mail – ایمیل امن
-  
-- Proton Calendar – تقویم
-  
-- Proton Meet – تماس تصویری
-  
-🛡️ امنیت و حریم خصوصی
-
-- Proton VPN – وی‌پی‌ان
-  
-- Proton Pass – مدیریت رمز عبور
-  
-- Proton Authenticator – احراز هویت دومرحله‌ای
-  
-- Proton Sentinel – محافظت پیشرفته از حساب
-  
-☁️ فضای ابری و فایل‌ها
-
-- Proton Drive – فضای ذخیره‌سازی امن
-  
-- Proton Docs – ویرایش اسناد
-  
-- Proton Sheets – صفحه‌گسترده
-  
-🤖 هوش مصنوعی و ترجمه
-
-- Lumo AI – دستیار هوش مصنوعی
-  
-- Proton Translate – ترجمه امن و خصوصی
-  
-💳 امور مالی
-
-- Proton Wallet – کیف پول بیت‌کوین
-  
-🔧 ابزارهای توسعه‌دهندگان
-
-- Proton Mail Bridge – اتصال ایمیل پروتون به نرم‌افزارهای ایمیل
-  
-- Proton VPN CLI – مدیریت VPN از خط فرمان
-  
-🌐 وب‌سایت رسمی پروتون:
-https://proton.me/
-----------------------------------------
 [2026-12-23T12:09:38+00:00] (id:11851)
 اپ WG Tunnel Aether یه فورک متن‌باز و رایگان از پروژه WG Tunnel برای اندروید هست، که علاوه بر پشتیبانی از WireGuard و AmneziaWG، متد وارپ هسته Aether رو بهش اضافه کرده.
 با این اپ می‌تونید از قابلیت‌هایی مثل اتصال خودکار، Kill Switch، مالتی‌هاپ، اسپلیت‌تانلینگ، DNS رمزنگاری‌شده و مبهم‌سازی ترافیک برای مقابله با DPI استفاده کنین.
@@ -332,4 +225,21 @@ https://t.me/DefyxVPN_bot
 https://t.me/defyxvpn_fa
 
 امیدواریم این همراهی و اشتراک رایگان، گره‌ای هرچند کوچک در این شرایط سخت باز کند.
+----------------------------------------
+[2026-12-26T13:11:45+00:00] (id:11869)
+(بدون متن)
+----------------------------------------
+[2026-12-26T13:12:32+00:00] (id:11870)
+🚀 معرفی Usque؛ کلاینت پیشرفته Cloudflare WARP برای اندروید، ویندوز و لینوکس  Usque  یک کلاینت غیررسمی و متن‌باز برای استفاده از سرویس Cloudflare WARP بر پایه پروتکل MASQUE هست که با موتور Rust و رابط کاربری Flutter توسعه داده شده.  این پروژه از VPN سراسری…
+----------------------------------------
+[2026-12-26T14:01:02+00:00] (id:11871)
+😂
+----------------------------------------
+[2026-12-26T14:02:57+00:00] (id:11872)
+🛠 اطلاعیه مهم | IPCF
+همراهان عزیز، ربات فروش مجموعه به دلیل انجام تعمیرات و بهبود عملکرد، موقتاً از دسترس خارج شده است.
+⌛️ لطفاً برای ثبت سفارش‌های خود چند ساعت دیگر اقدام کنید.
+از بابت وقفه پیش‌آمده عذرخواهی می‌کنیم و از صبوری و همراهی شما سپاسگزاریم. 🧡
+😀 @IPCF_Store_bot
+😆 @IP_CF
 ----------------------------------------
