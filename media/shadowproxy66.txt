@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-27 09:00:06 UTC
+آخرین آپدیت: 2026-12-27 15:58:44 UTC
 کانال: @shadowproxy66
 ========================================
 
@@ -138,4 +138,37 @@ https://github.com/2dust/v2rayNG/releases/tag/2.4.9
 ----------------------------------------
 [2026-12-27T05:23:10+00:00] (id:18312)
 📲 PattNG 2.4.9-P87 🖥 PattN 8.0.6-P56  ‏کلاینت‌های v2ray بر پایهٔ v2rayNG و v2rayN، بهینه‌شده برای اینترنت ایران.  ‏⚙️ هر دو برنامه با هستهٔ Xray نسخهٔ v26.12.25 به‌روز شدند (نسخهٔ خود Patt بر پایهٔ Xray رسمی v26.12.22). با توجه به تغییرات سریع فیلترینگ، همیشه…
+----------------------------------------
+[2026-12-27T10:59:28+00:00] (id:18313)
+ipv6 aether://?protocol=masque&scan=balanced&ip=v6&transport=h2#ipv6 Ipv4 aether://?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=openai.com&fingerprint=firefox#ipv4
+----------------------------------------
+[2026-12-27T12:55:44+00:00] (id:18314)
+(بدون متن)
+----------------------------------------
+[2026-12-27T12:56:03+00:00] (id:18315)
+1. PROXY 🇮🇷  2. PROXY 🇮🇷
+3. PROXY 🇳🇱  4. PROXY 🇩🇪
+5. PROXY 🇩🇪  6. PROXY 🇮🇷
+7. PROXY 🇳🇱  8. PROXY 🇮🇷
+9. PROXY 🇮🇷 10.PROXY 🇮🇷
+11.PROXY 🇩🇪 12.PROXY 🇩🇪
+13.PROXY 🇩🇪 14.PROXY 🇮🇷
+15.PROXY 🇮🇷 16.PROXY 🇮🇷
+17.PROXY 🇮🇷 18.PROXY 🇮🇷
+19.PROXY 🇩🇪 20.PROXY 🇩🇪
+21.PROXY 🇩🇪 22.PROXY 🇮🇷
+23.PROXY 🇮🇷 24.PROXY 🇮🇷
+25.PROXY 🇩🇪 26.PROXY 🇮🇷
+27.PROXY 🇮🇷 28.PROXY 🇮🇷
+29.PROXY 🇮🇷 30.PROXY 🇮🇷
+31.PROXY 🇮🇷 32.PROXY 🇮🇷
+33.PROXY 🇮🇷 34.PROXY 🇮🇷
+35.PROXY 🇮🇷 36.PROXY 🇮🇷
+37.PROXY 🇮🇷 38.PROXY 🇮🇷
+39.PROXY 🇮🇷 40.PROXY 🇮🇷
+41.PROXY 🇮🇷 42.PROXY 🇮🇷
+43.PROXY 🇮🇷 44.PROXY 🇮🇷
+45.PROXY 🇮🇷 46.PROXY 🇮🇷
+47.PROXY 🇮🇷 48.PROXY 🇮🇷
+49.PROXY 🇮🇷 50.PROXY 🇮🇷
 ----------------------------------------
