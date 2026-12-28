@@ -1,71 +1,7 @@
-آخرین آپدیت: 2026-12-28 06:12:07 UTC
+آخرین آپدیت: 2026-12-28 16:34:25 UTC
 کانال: @FreakConfig
 ========================================
 
-[2026-12-26T14:51:19+00:00] (id:11259)
-یه جوری دارم هیچ کاری نمیکنم‌انگار ai جامو گرفته.
-
-@FreakConfig
-----------------------------------------
-[2026-12-26T15:38:08+00:00] (id:11260)
-📓اگه دانشجو یا دانش آموزی این پرامپت رو یه گوشه نگه‌دار بعداً ازم تشکر میکنی،مخصوصاً واسه مرور درس‌ها شب امتحان حسابی به کارتون میاد :
-
-با استفاده از این پرامپت می‌تونین مطالب خشک و حوصله‌سربر کتاب‌های درسی و جزوه‌هاتون رو به اینفوگرافیک‌های جذاب و رنگارنگ تبدیل کنین تا هم راحت‌تر یاد بگیرین، هم از درس خوندن خسته نشین:
-
-Act as an expert educational infographic designer and exam preparation assistant.
-
-Ask me in Persian to upload photos of my textbook pages.
-
-Carefully analyze the content and transform it into a visually engaging study cheat sheet designed for quick learning, memorization, and exam revision.
-
-Extract key concepts, definitions, formulas, and likely exam topics.
-
-Simplify complex explanations without losing important information.
-
-Highlight important keywords and common exam traps.
-
-Use visual diagrams, mind maps, tables, arrows, and memory tricks where appropriate.
-
-Organize information by importance.
-
-Remove unnecessary details and repetitive explanations.
-
-Never invent information that is not supported by the textbook.
-
-Ask for clearer photos if any content is unreadable.
-
-Generate a clean, high-resolution educational infographic with readable Persian typography, a minimal layout, soft colors, and clear visual hierarchy. Make it easy to review at a glance and print on A4 paper. If the content is too extensive, split it into multiple infographics rather than overcrowding one page.
-
-All explanations, labels, headings, and infographic text must be in Persian (Farsi).
-
-Act as an expert educational
-
-✨ @VitrinAi
-----------------------------------------
-[2026-12-26T19:16:31+00:00] (id:11263)
-☎️ اینترنت همراه اول، ایرانسل یا وای‌فای؟
-
-🛡 با فیلترشکن گذرایکس از همراه اول و ایرانسل تا مخابرات و شاتل و... می‌تونی ازش استفاده کنی!
-
- 💻 سازگار با اندروید، آیفون، ویندوز، مک یا لینوکس
-
-🎁 تست رایگان👇🏻👇🏻👇🏻
-https://t.me/GozarXservicesBot?start=c_FreakConfig
-----------------------------------------
-[2026-12-26T20:08:49+00:00] (id:11264)
-☎️ اینترنت همراه اول، ایرانسل یا وای‌فای؟  🛡 با فیلترشکن گذرایکس از همراه اول و ایرانسل تا مخابرات و شاتل و... می‌تونی ازش استفاده کنی!   💻 سازگار با اندروید، آیفون، ویندوز، مک یا لینوکس  🎁 تست رایگان👇🏻👇🏻👇🏻 https://t.me/GozarXservicesBot?start=c_FreakConfig
-----------------------------------------
-[2026-12-27T06:51:02+00:00] (id:11266)
-@FreakConfig
-----------------------------------------
-[2026-12-27T07:20:07+00:00] (id:11267)
-منتظرم دیرم شه، بعد عجله کنم.
-
-@FreakConfig
-----------------------------------------
-[2026-12-27T09:18:04+00:00] (id:11269)
-@FreakConfig
-----------------------------------------
 [2026-12-27T12:05:05+00:00] (id:11271)
 دیگه بازیچه کسی نمیشم
 
@@ -83,6 +19,38 @@ https://t.me/GozarXservicesBot?start=c_FreakConfig
 ----------------------------------------
 [2026-12-27T17:07:17+00:00] (id:11276)
 تلگرام و توییتر و اینستاگرام رو مثل در یخچال هی باز و بسته میکنم.
+
+@FreakConfig
+----------------------------------------
+[2026-12-28T07:16:42+00:00] (id:11280)
+🗣با اعلام دونالد ترامپ رییس جمهور آمریکا حملات به کوبا آغاز شد
+
+@FreakConfig
+----------------------------------------
+[2026-12-28T09:36:32+00:00] (id:11282)
+طبق محاسبات همراه اول هر ماه ۸ روزه و هر ۱۰۰ گیگ ۵گیگ.
+
+@FreakConfig
+----------------------------------------
+[2026-12-28T10:08:16+00:00] (id:11283)
+@FreakConfig
+----------------------------------------
+[2026-12-28T13:51:11+00:00] (id:11286)
+تو سیو مسیج تلگرام درمورد اتفاقات طول روزت ویس بگیر و صحبت کن، بعد بذار روی 2x.
+تبریک میگم شما تبدیل شدید به سینا ساعی.
+
+@FreakConfig
+----------------------------------------
+[2026-12-28T14:02:01+00:00] (id:11287)
+Only امتحانات مجازی can fix me.
+
+@FreakConfig
+----------------------------------------
+[2026-12-28T14:39:44+00:00] (id:11288)
+@FreakConfig
+----------------------------------------
+[2026-12-28T16:31:29+00:00] (id:11290)
+ورود به دارک وب به مراتب آسون تر از ورود به ایرانسل منه
 
 @FreakConfig
 ----------------------------------------
