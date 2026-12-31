@@ -1,12 +1,7 @@
-آخرین آپدیت: 2026-12-31 10:44:15 UTC
+آخرین آپدیت: 2026-12-31 18:14:51 UTC
 کانال: @ShadowsocksM
 ========================================
 
-[2026-12-14T13:06:46+00:00] (id:15336)
-ساب لینک 
-
-https://mifa.world/mariot
-----------------------------------------
 [2026-12-17T07:08:31+00:00] (id:15337)
 👑 ‏Throne Client (Android & Desktop)‏
 
@@ -264,4 +259,7 @@ https://github.com/justVisiting992/WayOut/releases/tag/v0.9.20-beta
 مخزن پترنیها با آپدیت ۲۴ ساعته: 
 
 https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+----------------------------------------
+[2026-12-31T17:16:43+00:00] (id:15366)
+Happy New Year, everyone. Here's to a blissful 2027.🥂✨
 ----------------------------------------
