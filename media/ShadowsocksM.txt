@@ -1,144 +1,7 @@
-آخرین آپدیت: 2027-01-01 04:01:53 UTC
+آخرین آپدیت: 2027-01-01 12:34:02 UTC
 کانال: @ShadowsocksM
 ========================================
 
-[2026-12-17T07:08:31+00:00] (id:15337)
-👑 ‏Throne Client (Android & Desktop)‏
-
-‏Throne‏ ادامه‌دهنده پروژه‌های ‏Nekoray‏ و ‏NekoBox‏ هست. نسخه دسکتاپ و اندرویدش هسته مشترکی به اسم ‏ThroneCore‏ دارن که بر پایه ‏sing-box‏ ساخته شده.
-
-📲 تغییرات نسخه اندروید 2.1.2:
-• اضافه شدن پروفایل‌های IKEv2
-• اضافه شدن Kill Switch؛ در حالت VPN همه ترافیک خارج از Throne را می‌بندد
-• اضافه شدن تست ترکیبی (تست سرعت و بررسی سرویس پشت سر هم)
-• بازطراحی منوی برنامه
-• پشتیبانی از وارد کردن لینک‌های AmneziaWG، WARP، MASQUE و Mieru
-• رفع مشکل فریز شدن VPN هنگام خاموش شدن صفحه در گوشی‌های هواوی
-• به‌روزرسانی هسته‌های sing-box و Xray
-🔗 گیت‌هاب نسخه اندروید | صفحه دانلود اندروید 2.1.2
-
-📥 دانلود مستقیم اندروید 2.1.2:
-‏• arm64-v8a — 41.5 مگابایت
-‏• armeabi-v7a — 41.7 مگابایت
-‏• x86_64 — 43.8 مگابایت
-▪️آموزش استفاده
-
-💻 تغییرات نسخه دسکتاپ 1.4.7:
-• اضافه شدن پروفایل‌های IKEv2 و MASQUE
-• اضافه شدن تست ترکیبی و ترجمه عربی
-• بهبود پشتیبانی از پروتکل‌ها و وارد کردن کانفیگ Clash
-• بهبود AdBlock و آمار ترافیک هر برنامه
-• به‌روزرسانی هسته‌های sing-box و Xray
-🔗 گیت‌هاب نسخه دسکتاپ | صفحه دانلود دسکتاپ 1.4.7
-
-📥 دانلود مستقیم دسکتاپ 1.4.7:
-‏• ویندوز: نسخه 64 بیتی — 56 مگابایت
-‏• ویندوز: اینستالر — 148.7 مگابایت
-‏• لینوکس: نسخه amd64 — 71.6 مگابایت
-‏• مک: نسخه arm64 — 54.5 مگابایت
-▪️آموزش استفاده
-
-🔗 لینکهای ساب
-#Throne #Client
-----------------------------------------
-[2026-12-17T16:55:16+00:00] (id:15338)
-🌐 چند منبع برای دریافت کانفیگ رایگان V2Ray
-
-کافیه لینک‌ها رو کپی کنی و داخل v2rayNG یا Hiddify به‌عنوان Subscription اضافه کنی.
-
-1️⃣ ShellShift — داشبورد زنده کانفیگ‌های عمومی VLESS Reality، VMess، Trojan، Shadowsocks و Hysteria2 که به‌صورت خودکار جمع‌آوری و تست می‌شن.
-
-🧩https://tuftytech.github.io/ShellShift
-
-2️⃣ Splate VPN — کانفیگ‌های تست‌شده از نظر سرعت و پایداری (۱۵۸ سرور):
-
-🧩https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/refs/heads/main/subscriptions/vless.txt
-
-3️⃣ MyAppVPN — بات به‌صورت خودکار کانفیگ‌ها رو پیدا و پاک‌سازی می‌کنه (۵۰۰ سرور):
-
-🧩https://cdn.jsdelivr.net/gh/indelingDanil/MyAppVPN-subs@output/vless.txt
-
-4️⃣ SabkiVPN — ساب بزرگ با به‌روزرسانی هر چند دقیقه (بیش از ۱۴۰۰ کانفیگ):
-
-🧩https://raw.githubusercontent.com/kilib1k/Sabkivpnfree/main/subscription.txt
-
-⚠️ نکته امنیتی: کانفیگ‌های رایگان روی سرورهای افراد ناشناس قرار دارن؛ پس برای کارهای بانکی، حساب‌های شخصی و اطلاعات حساس ازشون استفاده نکن.
-----------------------------------------
-[2026-12-19T14:59:20+00:00] (id:15339)
-🟢 آپدیت کلاینت Hiddify ورژن 6.1.0
-
-ورژن جدید کلاینت Hiddify به‌صورت Pre-release منتشر شد؛ یعنی ورژن آزمایشی قبل از انتشار نهایی و ممکن است هنوز باگ داشته باشد، پس اگر اتصال پایدار برایتان مهم‌تر است، می‌توانید منتظر نسخه‌ی نهایی بمانید.
-
-🔘 مهم‌ترین تغییرات این ورژن:
-
-- اضافه شدن SNI spoof با روش fake-ttl که روت لازم ندارد، به‌همراه گزینه‌ی آزمایشی SNI spoof در بخش TLS tricks؛ برای شبکه‌های ایران این مهم‌ترین تغییر این ورژن است.
-- هدف تازه‌ی «Highest speed» برای انتخاب خودکار سرور بر اساس سرعت واقعی انتقال، نه فقط پینگ.
-- امکان فیلتر کردن لیست پراکسی‌ها بر اساس پینگ و پروتکل.
-- گزینه‌ی نگه داشتن همان IP خروجی Psiphon بعد از اتصال مجدد.
-- اضافه شدن کلاینت SSTP و گزینه‌ی IKEv2 در ویرایشگر کانفیگ و آپدیت شدن هسته‌ی sing-box.
-- امکان استفاده از یک اشتراک دیگر به‌عنوان مسیر Extra Security / Unblocker.
-- صفحه‌ی اتصالات زنده و تست مسیر، به‌همراه گزارش FilterNet برای فهمیدن اینکه شبکه بدون VPN چه چیزهایی را عبور می‌دهد.
-- خواندن QR پروفایل از کلیپ‌بورد، فایل تصویر و صفحه‌ی نمایش و اضافه کردن چند فایل کانفیگ به‌صورت هم‌زمان.
-- برگشتن پشتیبانی Tailscale و کلی اصلاح باگ، از جمله راه‌اندازی دوباره‌ی VPN در اندروید وقتی سیستم پردازش برنامه را می‌بندد.
-
-برای دانلود، از لینک زیر وارد صفحه‌ی Release شوید و بر اساس سیستم‌عامل و نوع پردازنده‌ی خودتان فایل مناسب را بگیرید؛ برای اندروید نسخه‌های Universal و ARMv8 و ARMv7 و x64 هست و برای ویندوز، مک، لینوکس و iOS هم فایل جدا گذاشته شده است:
-
-https://github.com/hiddify/hiddify-app/releases/tag/v6.1.0
-
-Anonymous
-----------------------------------------
-[2026-12-20T23:07:16+00:00] (id:15340)
-‏🆕 آپدیت ArgoVPN | نسخه 3.4.0
-
-‏کلاینت رایگان فیلترشکن‌ آرگو روی گوگل‌پلی آپدیت شد.
-
-تغییرات این نسخه:
-‏🔹 پشتیبانی IPv6: مسیر جایگزین (Alternate Routing) حالا اول از IPv6 وصل می‌شه و پروکسی‌های خودتون هم روی IPv6 کار می‌کنن.
-‏🔹 لیست پروکسی جدید: تا ۱۰۰ پروکسی SOCKS5، HTTP، Shadowsocks و Outline؛ چند لینک رو یکجا بچسبونید، با QR اضافه کنید یا کلیدی که ارائه‌دهنده به‌روزش می‌کنه. تست همه سرعت واقعی رو نشون می‌ده و حالت خودکار سریع‌ترین رو اول می‌ذاره.
-‏🔹 مسیر جایگزین خودش آدرس‌های جدید پیدا می‌کنه.
-‏🔹 افزودن بریج از عکس QR اون.
-‏🔹 رفع رایج‌ترین کرش نسخه 3.3.0 و چند مشکل دیگه.
-
-‏⚠️ حداقل اندروید ۷ لازمه.
-
-‏📅 آپدیت: 18 دسامبر 2026
-
-‏🌐 سایت رسمی
-‏📥 دانلود از گوگل‌پلی
-‏
-----------------------------------------
-[2026-12-24T08:24:04+00:00] (id:15341)
-🧅 OnionHop برای اندروید 3.13.0 Preview 2 منتشر شد
-
-‏نسخهٔ جدید اپ متن‌باز و رایگان OnionHop برای اندروید، ویندوز، لینوکس و مک؛ از روش‌های مختلف دور زدن سانسور مثل obfs4، snowflake، webtunnel، conjure، meek و dnstt پشتیبانی می‌کند و اسکنر داخلی دارد که Bridgeهای سالم و قابل دسترس را پیدا می‌کند.
-
-‏اولین نسخهٔ بتای عمومی OnionHop برای اندروید؛ ترافیک گوشی یا فقط برنامه‌هایی که خودتان انتخاب می‌کنید را از شبکهٔ Tor رد می‌کند.
-روش‌های اتصال: اتصال مستقیم به Tor و پل‌های obfs4، WebTunnel، Snowflake و meek برای شبکه‌های سانسورشده؛ پل شخصی هم می‌شود اضافه کرد.
-‏اتصال هوشمند خودش بهترین روش را برای شبکهٔ شما پیدا می‌کند، کشور خروجی قابل انتخاب است و هویت تازه با یک کلیک گرفته می‌شود.
-‏بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ زبان فارسی هم دارد.
-
-‏
-‏🔗 سایت رسمی OnionHop
-‏🔗 صفحهٔ انتشار در GitHub
-
-‏لینک‌های مستقیم نسخهٔ جدید اندروید (پیش‌انتشار):
-‏• arm64-v8a — ۱۵.۴ مگابایت
-‏• armeabi-v7a — ۱۵.۵ مگابایت
-‏• universal — ۳۵.۴ مگابایت
-‏• x86_64 — ۱۶.۲ مگابایت
-
-‏💻 نسخهٔ دسکتاپ 3.12.2 — ویندوز، لینوکس و مک
-ترافیک را از Tor رد می‌کند؛ حالت پروکسی، حالت TUN/VPN برای کل سیستم، انتخاب برنامه‌ها، پل‌های obfs4 و snowflake و webtunnel و conjure و meek و dnstt، کلید قطع اضطراری و کنترل DNS دارد.
-‏این نسخه به‌روزرسانی امنیتی است: Tor و Arti و sing-box به‌روز شده‌اند.
-‏🔗 صفحهٔ دانلود نسخهٔ دسکتاپ در GitHub
-‏📥 دانلود مستقیم دسکتاپ:
-‏• ویندوز نصبی: OnionHop-Setup-v3.exe — 135.5 MiB
-‏• ویندوز بدون نیاز به نصب: Portable 3.12.2 — 160.2 MiB
-‏• لینوکس 64بیتی: AppImage x86_64 — 114.6 MiB
-‏• لینوکس ARM64: AppImage aarch64 — 106.4 MiB
-‏• مک Apple Silicon: DMG arm64 — 178.9 MiB
-‏• مک Intel: DMG x64 — 180.9 MiB
-----------------------------------------
 [2026-12-25T10:33:14+00:00] (id:15349)
 Sushi Shadowsocks pinned Deleted message
 ----------------------------------------
@@ -262,4 +125,123 @@ https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
 ----------------------------------------
 [2026-12-31T17:16:43+00:00] (id:15366)
 Happy New Year, everyone. Here's to a blissful 2027.🥂✨
+----------------------------------------
+[2027-01-01T09:09:51+00:00] (id:15367)
+🔗ساب لینک خودم:(فورک از پترنیها اما منابع بیشتر قرار گرفته و میگیره)
+
+https://raw.githubusercontent.com/xsparvin/xsparvin-config/main/configs.txt
+
+🔗ساب لینک دوم:(یکی از بچها اینترنت آزاد)
+
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/iran/configs.txt
+----------------------------------------
+[2027-01-01T10:27:00+00:00] (id:15368)
+https://t.me/proxy?server=46.245.89.60&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972
+https://t.me/proxy?server=85.133.196.105&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.196.190&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.223.95&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.84&port=2096&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.38&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.85&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.173&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.71&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.175&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.133&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.170&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.70&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=dpi.esantion.info&port=443&secret=00000000000000000000000000000000
+https://t.me/proxy?server=62.60.184.50&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.167&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.241&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.134&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.223.120&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=sshkey.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.111.207&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=91.98.101.142&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.103.106&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=pintrest-cool.browncolor.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=91.234.147.235&port=2021&secret=ee00000000000000000000000000000000626973636f7474692e79656b74616e65742e636f6d
+https://t.me/proxy?server=85.133.200.132&port=2096&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.48&port=8880&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=nor-bala.flashspder.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=62.60.184.226&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=api.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09
+----------------------------------------
+[2027-01-01T10:30:32+00:00] (id:15369)
+https://t.me/proxy?server=46.245.89.60&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972
+https://t.me/proxy?server=85.133.196.105&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.196.190&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.223.95&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.84&port=2096&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.38&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.85&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.173&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.71&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.175&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.133&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.170&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.70&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=dpi.esantion.info&port=443&secret=00000000000000000000000000000000
+https://t.me/proxy?server=62.60.184.50&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.167&port=2053&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.241&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.134&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.223.120&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=sshkey.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.111.207&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=91.98.101.142&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.103.106&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=pintrest-cool.browncolor.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=91.234.147.235&port=2021&secret=ee00000000000000000000000000000000626973636f7474692e79656b74616e65742e636f6d
+https://t.me/proxy?server=85.133.200.132&port=2096&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.48&port=8880&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=nor-bala.flashspder.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=62.60.184.226&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=api.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09
+
+به کانال بپیوندین
+https://t.me/Sushiproxy
+----------------------------------------
+[2027-01-01T12:17:12+00:00] (id:15370)
+https://t.me/proxy?server=baroz.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=85.133.196.190&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=87.248.144.152&port=8880&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=91.98.101.142&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=62.60.223.30&port=8080&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=pintrest-cool.browncolor.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=moatar.golabkashan.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=nor-bala.flashspder.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=94.184.47.127&port=30410&secret=ee9fc3c74ba1cc40825c85ff78dc2013bf7777772e646967696b616c612e636f6d
+https://t.me/proxy?server=mizban-p.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.103.106&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=mizban-dade.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=5.222.111.207&port=8443&secret=dd104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=91.234.147.235&port=2021&secret=ee00000000000000000000000000000000626973636f7474692e79656b74616e65742e636f6d
+https://t.me/proxy?server=felan-by.lolauth.info&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=62.60.184.50&port=2083&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=web.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=harry-butter.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=46.245.89.60&port=443&secret=ee37b4bdaa6b81324d07aa4ac9ec7ab431646c2e736f667439382e6972
+https://t.me/proxy?server=87.248.144.157&port=8880&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=yastatic.co.uk&port=443&secret=ee4d529b445ca1cfa716b340ef99877570727a796d68702e79617374617469632e6e6574
+https://t.me/proxy?server=62.60.184.175&port=8880&secret=104462821249bd7ac519130220c25d09
+
+به کانال بپیوندین
+https://t.me/Sushiproxy
+----------------------------------------
+[2027-01-01T12:28:20+00:00] (id:15371)
+دوستان اندرویدی 
+تا قطع نشدیم، هیدیفای رو آپدیت کنید که تمام پروتکل هاش در زمان قطعی سراسری به کمکتون میاد
+
+ورژن های IOS به زودی در اپ استور منتشر میشه
+
+https://github.com/hiddify/hiddify-app/releases
 ----------------------------------------
