@@ -1,4 +1,4 @@
-آخرین آپدیت: 2026-12-31 23:41:20 UTC
+آخرین آپدیت: 2027-01-01 04:03:00 UTC
 کانال: @singbox1
 ========================================
 
@@ -84,4 +84,10 @@ https://t.me/proxy?server=85.133.200.81&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.35&port=8080&secret=104462821249bd7ac519130220c25d09
 
 🍫@proxy_kafee☕
+----------------------------------------
+[2027-01-01T00:15:58+00:00] (id:8072)
+cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiMTZhMDhhZDYwODVhN2VmMzU4NmU5MjZkMDk3MmM2ZWU6YTY4ZWQyNzU1ZmEzOmNvdHRlbiIsIm5hbWUiOiJBcmV0c2hLb3Jvc2ggwrcgdi5zZnJpLmNjd3UuY2MgwrcgQ290dGVuIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjb3QuYzJxaXZ2cWlsajdwZ3dkb3Nqd3FzNHdnNXkudi5zZnJpLmNjd3UuY2MiLCJlbmNyeXB0aW9uX2tleSI6IjdkNmExNzRlZDdiMDBmYzg4MzZmM2VhOTE2NjUzODJhMjhlOGU3NjM0YmUxNGI3YzAwMjliMzBjODE1MDFlYWMiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
+نصب برنامه وایت 👉👉👉
+برای شرایط سخت فیلترینگ 
+@proxy_kafee
 ----------------------------------------
