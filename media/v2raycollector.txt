@@ -1,150 +1,112 @@
-آخرین آپدیت: 2027-01-01 12:34:20 UTC
+آخرین آپدیت: 2027-01-01 20:25:09 UTC
 کانال: @v2raycollector
 ========================================
 
-[2027-01-01T06:00:24+00:00] (id:7447)
+[2027-01-01T16:50:19+00:00] (id:7484)
+آموزش قدم‌به‌قدم ساخت کانفیگ وارپ بر پایه اتر 🛠️
+این تست روی همراه اول انجام شده است؛ برای اپراتورهای دیگر مثل ایرانسل می‌توانید با پروتکل‌های دیگری که در پست‌های قبلی به آن‌ها اشاره شده، استفاده کنید. 📱
+----------------------------------------
+[2027-01-01T17:00:38+00:00] (id:7485)
+این CoreForge برای ios هستش برا اتصال وارپ
+
+https://t.me/coreforgeios/206
+----------------------------------------
+[2027-01-01T17:24:20+00:00] (id:7486)
+نگران نباشید کصکشا قطع کنن خودم سوار بر خر میام نجاتتون میدم
+----------------------------------------
+[2027-01-01T17:24:23+00:00] (id:7487)
+(بدون متن)
+----------------------------------------
+[2027-01-01T17:33:23+00:00] (id:7488)
+دولت بریتانیا: از تمامی شهروندان بریتانیایی می‌خواهیم ایران را ترک کنند. کارکنان سفارت بریتانیا در تهران نیز به دلایل امنیتی از ایران خارج شده‌اند.
+ 🚨🚨🚨🚨
+----------------------------------------
+[2027-01-01T17:34:36+00:00] (id:7489)
+این بیناموسن به این راحتی اخطار نمیده احتمال زیاد خبریه 
+
+چندتا کلاینت پیاما بالا رو داشته باشید
+----------------------------------------
+[2027-01-01T17:36:26+00:00] (id:7490)
+.
+----------------------------------------
+[2027-01-01T17:36:36+00:00] (id:7491)
+.
+----------------------------------------
+[2027-01-01T17:36:44+00:00] (id:7492)
+.
+----------------------------------------
+[2027-01-01T17:37:04+00:00] (id:7493)
+.
+----------------------------------------
+[2027-01-01T17:37:09+00:00] (id:7494)
+.
+----------------------------------------
+[2027-01-01T18:00:24+00:00] (id:7495)
 🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
 ❏❏❏❏❏❏❏❏❏❏❏❏❏❏
 🇮🇷 1405/10/11
 🇬🇧 2027/01/01
-🕒 09:30:17
+🕒 21:30:17
 
-🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇳🇱 ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ
+🇫🇷 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ
+🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ | 🇳🇱 ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🇧🇬 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
 
 🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
 ----------------------------------------
-[2027-01-01T07:41:02+00:00] (id:7448)
-🚀 نسخه جدید #TheFeed (v.0.45.0)
+[2027-01-01T18:52:03+00:00] (id:7496)
+آپدیت Mewser v0.3.2 منتشر شد
 
-🔹 پشتیبانی از ورود به تلگرام با کد ایمیل (اگر تلگرام کد رو به ایمیل بفرسته یا ثبت ایمیل بخواد)
-🔹 رفع مشکل کار نکردن دکمه خروج از اکانت تلگرام در نسخه ios
-🔹 رفع باگ
+تغییرات مهم این نسخه:
+• بازطراحی کامل رابط کاربری (Home، Search، Settings و Reader) با ظاهر یکدست و خواناتر
+• پشتیبانی کامل از حالت Fixed-TCP به‌عنوان پیش‌فرض و بهبود پایداری اتصال روی لیست‌های شلوغ ریزالور
+• اشتراک‌گذاری و ایمپورت سریع کانفیگ با لینک‌های mewser://v1/...
 
-برای تست قابلیت لاگین به تلگرام، کانفیگ توی این پست رو به نسخه جدید برنامه اضافه کنید:
-https://t.me/networkti/613
+راهنمای اتصال سریع (اندروید):
+1. فایل APK رو از لینک گیت‌هاب نصب و باز کن.
+2. برو به Settings → تب Connection.
+3. روی Import mewser://v1/... link بزن، لینک زیر رو پیست کن و Import رو بزن.
+4. برگرد بالا و Connect رو بزن.
+(اگه روی اینترنتت اتصال کند بود، از تب DNS Scanner یه اسکن بگیر و ریزالورهای سالم رو روی پروفایل اعمال کن.)
 
-نصب:
-🔽 نصب از طریق گوگل‌ پلی
-🔽 نصب از طریق تست‌فلایت برای ios
-دانلود برای همه سیستم عامل ها 👇
-🔽 دانلود از طریق گیتهاب 
-🔽 دانلود از طریق تلگرام
-﻿
-آموزش:
-📹 آموزش کار با برنامه
-🎞 آموزش ساخت کانفیگ شخصی دفید
+لینک کانفیگ آماده:
+mewser://v1/eyJuYW1lIjoiTWV3c2VyLWFjcCIsImJhY2tlbmQiOnsidHlwZSI6Im1hc3Rlcl9kbnMiLCJkb21haW4iOiJ6OC5ibHVlLWJveS5zYnMiLCJyZXNvbHZlcnMiOlsiMTA5LjEyNS4xNjkuMjA6NTMiLCIxMDkuMjMwLjkxLjIyNzo1MyIsIjEwOS4yMzIuMS4xNTM6NTMiLCIxMDkuMjMyLjEuMTU0OjUzIiwiMTA5LjIzMi4xLjE1NTo1MyIsIjEwOS4yMzIuNC41ODo1MyIsIjE4OC4yMTMuNjUuNTQiLCI0Ni4yNDUuOTAuOTA6NTMiLCI3OC4xNTcuNDEuNjA6NTMiLCI4NS4xODUuMTU3LjE4MTo1MyIsIjk0LjE4Mi4xNTQuMTA1OjUzIiwiOTUuMzguMTAyLjg2OjUzIiwiOC44LjguOCIsIjEuMS4xLjEiLCIyLjE4OC4yMS4xMzAiLCIyMTIuODYuNzIuNzIiLCIxODUuNDkuODQuMiIsIjEwMi4yMi44My4xNDIiLCI5MS45Mi4yMDkuNiIsIjE4NS4yMDguNzcuMTc4IiwiOTQuMTgyLjE1NC4xMDUiLCIxODUuMjUyLjMwLjEzMCIsIjEwMi4yMi4yNTQuMjMyIiwiMTAyLjIyLjIwNy44NiIsIjEwMi4yMi43Mi45MCIsIjEwMi4yMi43Mi4yNCIsIjEwMi4yMi4xMjQuMjMzIiwiMTk1LjI0NS43MC4yMTAiLCIxODUuMjEzLjExLjg1IiwiMTg1LjI1Mi4zMC4xMzAiLCI0Ni4zOC4xNDMuMjM2IiwiMi4xODguMjEwLjEzIiwiMzEuMjQuMjM0LjM3IiwiNDUuODEuMTguMTQxIiwiNDUuODEuMTkuMTMiLCI0Ni4yNDUuOTAuOTAiLCI4MS4xMi4zMS40OCIsIjg3LjEwNy4xMzcuMjUwIiwiOTQuMTAxLjEzMC4yMzkiLCI5NC4xODMuMTI2LjQ2IiwiMjEyLjg2LjcyLjcyIiwiMjEyLjg2Ljc2LjY5IiwiMjE3LjE0NC4xMDcuMTYyIiwiMi4xODguMjEwLjEzIiwiMzEuMjQuMjM0LjM3IiwiNDUuODEuMTguMTQxIiwiNDUuODEuMTkuMTMiLCI0Ni4yNDUuOTAuOTAiLCI4MS4xMi4zMS40OCIsIjg3LjEwNy4xMzcuMjUwIiwiOTQuMTAxLjEzMC4yMzkiLCI5NC4xODMuMTI2LjQ2IiwiMjEyLjg2LjcyLjcyIiwiMjEyLjg2Ljc2LjY5IiwiMjE3LjE0NC4xMDcuMTYyIiwiMjE3LjE3MC4yNTEuMjYiLCIxMC4xMDUuMjU0LjIiLCIxMDkuMjMwLjkyLjUwIiwiMTc4LjIyLjEyMi4yNDYiLCIxNzguMjUyLjE3OC4yMTAiLCIxODUuMTA1LjE4Ny4yNDMiLCIxODUuMTI5LjExOC4xMjEiLCIxODUuMTQuODAuMjM4IiwiMTg1LjE0MS4xMDQuMTg1IiwiMTg1LjIxMy4xMS44NSIsIjE4OC4yMTEuNTEuNTkiLCIxOTMuNTYuMTE4LjEiLCIxOTMuNTYuMTE4LjMzIiwiMTk0LjIyNS4xMDEuMzIiLCIxOTQuMjI1LjEwMS4zMyIsIjE5NC4yMjUuNjIuNjYiLCIxOTQuMjI1LjYyLjgwIiwiMTk1LjIxMS40Ni42NSIsIjIuMTc3LjMxLjI0NSIsIjIuMTgwLjI5LjMwIiwiMi4xODEuMjIyLjIyNiIsIjIxMi44Ni43Ni42OSIsIjIxMy4yMDcuMjAzLjIxMSJdLCJlbmNyeXB0aW9uX21ldGhvZCI6MSwiZW5jcnlwdGlvbl9rZXkiOiJiMjE3YTlkZDJkZGU5MDBiYmJjY2U0ZmY3MDdjOGRhOSIsInRyYW5zcG9ydCI6eyJ0eXBlIjoiZml4ZWRfdGNwIiwiZW5kcG9pbnQiOiIxMjcuMC4wLjE6NDA0MCJ9LCJleHRyYV9hcmdzIjpbXX0sImdhdGV3YXlfYXV0aF90b2tlbiI6IjI3YmE2MWMzMmY3Zjc5MDJiNDg1YTFhZDQ1NzVlZWQ1N2IzMjBiYmUwYmUwMTJjNDRjYjE5MTkxNzlkMzA3MjcifQ
 
-اطلاع رسانی:
-📢 کانال اصلی اخبار پروژه
-⚙ کانال کانفیگ‌های پروژه
+دانلود از GitHub Releases:
+https://github.com/arshiacomplus/mewser/releases/tag/v0.3.2
 
-#دفید #تلگرام #نت‌ملی
+@uracp
+@acplus_channel
 ----------------------------------------
-[2027-01-01T07:42:02+00:00] (id:7449)
-اگر سرور شخصی دارید سه روش زیر برای مواقع قطعی سراسری پیشنهاد میشه مخصوصا masterdns
-
-https://github.com/getlantern/soar
-
-https://github.com/nullroute1970/StormDNS
-
-https://github.com/masterking32/MasterDnsVPN
-
-الان هم که همتون هوش مصنوعی دارید بهش بگید راهنماییتون میکنه
-
-برای کلاینت هم حتما حتما Thefeed رو داشته باشید
-لینک دانلود
-
-و کلاینت Slipnet رو
-لینک دانلود
-
-علاوه بر اینا شیرو خورشید هم داشته باشید حتماً
-لینک دانلود
-----------------------------------------
-[2027-01-01T07:42:03+00:00] (id:7450)
-در کلاینت Thefeed سرور داخلی وجود داره برید بخش
- تنظیمات -> کانفیگ ها -> کانفیگ پیشفرض 
-
-اضافه کنید برای بانک ریزالور هم اسکن پیشفرضش رو انجام بدین فایل هاش هم گذاشتم چندین پارته ایمپورت کنین و اسکن انجام بدین الان که وصله تقریبا فیلترنت تست کنید ببینید چی به چیه
-----------------------------------------
-[2027-01-01T07:42:03+00:00] (id:7451)
+[2027-01-01T18:52:03+00:00] (id:7497)
 (بدون متن)
 ----------------------------------------
-[2027-01-01T07:42:03+00:00] (id:7452)
+[2027-01-01T18:52:04+00:00] (id:7498)
 (بدون متن)
 ----------------------------------------
-[2027-01-01T07:42:04+00:00] (id:7453)
+[2027-01-01T18:52:05+00:00] (id:7499)
 (بدون متن)
 ----------------------------------------
-[2027-01-01T07:42:10+00:00] (id:7454)
+[2027-01-01T18:52:05+00:00] (id:7500)
 (بدون متن)
 ----------------------------------------
-[2027-01-01T07:42:10+00:00] (id:7455)
-(بدون متن)
-----------------------------------------
-[2027-01-01T07:42:11+00:00] (id:7456)
-(بدون متن)
-----------------------------------------
-[2027-01-01T08:00:27+00:00] (id:7457)
+[2027-01-01T20:00:23+00:00] (id:7501)
 🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
 ❏❏❏❏❏❏❏❏❏❏❏❏❏❏
 🇮🇷 1405/10/11
 🇬🇧 2027/01/01
-🕒 11:30:17
+🕒 23:30:17
 
-🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🇹🇷 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🇵🇱 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ
 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ
-🇷🇴 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
-🇵🇱 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
 
 🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
 ----------------------------------------
-[2027-01-01T08:00:27+00:00] (id:7459)
-(بدون متن)
-----------------------------------------
-[2027-01-01T09:21:58+00:00] (id:7460)
-(بدون متن)
-----------------------------------------
-[2027-01-01T09:43:45+00:00] (id:7461)
-(بدون متن)
-----------------------------------------
-[2027-01-01T10:00:24+00:00] (id:7462)
-🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
-❏❏❏❏❏❏❏❏❏❏❏❏❏❏
-🇮🇷 1405/10/11
-🇬🇧 2027/01/01
-🕒 13:30:17
-
-🇫🇮 ᴘʀᴏxʏ | 🇳🇱 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ
-🇮🇩 ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ
-🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
-🇮🇩 ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ
-🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
-
-🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
-----------------------------------------
-[2027-01-01T11:45:06+00:00] (id:7463)
-(بدون متن)
-----------------------------------------
-[2027-01-01T12:00:24+00:00] (id:7464)
-🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
-❏❏❏❏❏❏❏❏❏❏❏❏❏❏
-🇮🇷 1405/10/11
-🇬🇧 2027/01/01
-🕒 15:30:17
-
-🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ | 🇦🇺 ᴘʀᴏxʏ
-🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ
-🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇳🇱 ᴘʀᴏxʏ
-🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
-🇫🇷 ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🇦🇪 ᴘʀᴏxʏ
-
-🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
-----------------------------------------
-[2027-01-01T12:00:28+00:00] (id:7466)
+[2027-01-01T20:00:28+00:00] (id:7503)
 (بدون متن)
 ----------------------------------------

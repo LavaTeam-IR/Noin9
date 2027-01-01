@@ -1,117 +1,7 @@
-آخرین آپدیت: 2027-01-01 12:34:02 UTC
+آخرین آپدیت: 2027-01-01 20:24:49 UTC
 کانال: @ShadowsocksM
 ========================================
 
-[2026-12-25T10:33:14+00:00] (id:15349)
-Sushi Shadowsocks pinned Deleted message
-----------------------------------------
-[2026-12-25T10:42:00+00:00] (id:15351)
-پل آرگو
-
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eJwNzM1ugjAAAOB36dlELOLAhENXCLa4KhE37a3WYrrxF2pl
-xezd5/3L9wQPNRjdtWC9mIFeuLoTV7AGytFRNpF3gexxwWRF
-flK9xXTiJwr5ieidpo2E3HC/sGcY3Yketcwid31ZlhRTVcQx
-mAGjb62420G9yo/0iElmy2TTq2G5ONNVE1Y0r4ckN9Li+a0U
-zEZH2P/6eFm1JdIp8hzLpLcP3vz3rxHNcxYkyIRbUUwo2B24
-68Pmu1Of9R4WMfj7BxEiQow=
------END ARGO VPN BRIDGE BLOCK-----
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eNoNzNtugjAAANB/6bMJF6MbJjxstWMFJiPKioSXtjDWcStCUWr27/P95NzBXF5G
-0XdgZ62ApEvT0wLsQLn4V946JrMPM4N4i2skQujrLPXtLMUiEv5P5k0jI46mNlas
-/TKxuAruOUvx8Id9rL9j1wUrMIqqo5O6lI/2AyUQx/CUG5FFEoU0FWvyrhCvXpOh
-2+RGkQ77WYWBtLzzOHjk8/SCKzY7Uta/x+qZanm83YKItCo3NqgO+rdwgkGzfvIH
-niWNyV3w9w95gUck
------END ARGO VPN BRIDGE BLOCK-----
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eNoNzNsOgiAAgOF34botNavV5oUYNkgz1mHmujGlhikUHpJa7573//d/QcdUzaUA
-S3MEnqkuZZqDJWCavLNqYVytbXf18Aw/EA888kliYiUx5hEndi62PauSNqiGZo9r
-LGCXCcqjghrhxHDACNT8LtKmVWxYhoh6GFaf4oRW2eMyDlILbUzqqh63c/+m35dx
-aJFm3ZxVvtjd/R11OeyjTdyeSg2RZF5B4PGGpGGjF5mWQjNzIJ1aS+3DycF1HPD7
-A13LRRM=
------END ARGO VPN BRIDGE BLOCK-----
-🔹 قابل اتصال با همه اپراتورها
-----------------------------------------
-[2026-12-25T10:42:09+00:00] (id:15352)
-‏🧅 OnionHop برای اندروید 3.13.0-beta.1 منتشر شد
-
-‏نسخهٔ جدید اپ متن‌باز و رایگان OnionHop برای اندروید، ویندوز، لینوکس و مک؛ از روش‌های مختلف دور زدن سانسور مثل obfs4، snowflake، webtunnel، conjure، meek و dnstt پشتیبانی می‌کند و اسکنر داخلی دارد که Bridgeهای سالم و قابل دسترس را پیدا می‌کند.
-
-‏اولین نسخهٔ بتای عمومی OnionHop برای اندروید؛ ترافیک گوشی یا فقط برنامه‌هایی که خودتان انتخاب می‌کنید را از شبکهٔ Tor رد می‌کند.
-روش‌های اتصال: اتصال مستقیم به Tor و پل‌های obfs4، WebTunnel، Snowflake و meek برای شبکه‌های سانسورشده؛ پل شخصی هم می‌شود اضافه کرد.
-‏اتصال هوشمند خودش بهترین روش را برای شبکهٔ شما پیدا می‌کند، کشور خروجی قابل انتخاب است و هویت تازه با یک کلیک گرفته می‌شود.
-‏بدون حساب کاربری، بدون تبلیغ و بدون ردیابی؛ زبان فارسی هم دارد.
-
-‏
-‏🔗 سایت رسمی OnionHop
-‏🔗 صفحهٔ دانلود همین نسخه در GitHub
-
-‏📥 دانلود مستقیم اندروید:
-‏• arm64-v8a — بیشتر گوشی‌های امروزی — 15.3 MiB
-‏• armeabi-v7a — گوشی‌های قدیمی‌تر ۳۲بیتی — 15.4 MiB
-‏• universal — اگر نوع پردازنده را نمی‌دانید — 35.3 MiB
-‏• x86_64 — شبیه‌ساز و بعضی کروم‌بوک‌ها — 16.1 MiB
-
-‏💻 نسخهٔ دسکتاپ 3.12.2 — ویندوز، لینوکس و مک
-ترافیک را از Tor رد می‌کند؛ حالت پروکسی، حالت TUN/VPN برای کل سیستم، انتخاب برنامه‌ها، پل‌های obfs4 و snowflake و webtunnel و conjure و meek و dnstt، کلید قطع اضطراری و کنترل DNS دارد.
-‏این نسخه به‌روزرسانی امنیتی است: Tor و Arti و sing-box به‌روز شده‌اند.
-‏🔗 صفحهٔ دانلود نسخهٔ دسکتاپ در GitHub
-‏📥 دانلود مستقیم دسکتاپ:
-‏• ویندوز نصبی: OnionHop-Setup-v3.exe — 135.5 MiB
-‏• ویندوز بدون نیاز به نصب: Portable 3.12.2 — 160.2 MiB
-‏• لینوکس 64بیتی: AppImage x86_64 — 114.6 MiB
-‏• لینوکس ARM64: AppImage aarch64 — 106.4 MiB
-‏• مک Apple Silicon: DMG arm64 — 178.9 MiB
-‏• مک Intel: DMG x64 — 180.9 MiB
-----------------------------------------
-[2026-12-25T10:42:10+00:00] (id:15353)
-پل آرگو
-
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eJwNzM1ugjAAAOB36dlELOLAhENXCLa4KhE37a3WYrrxF2pl
-xezd5/3L9wQPNRjdtWC9mIFeuLoTV7AGytFRNpF3gexxwWRF
-flK9xXTiJwr5ieidpo2E3HC/sGcY3Yketcwid31ZlhRTVcQx
-mAGjb62420G9yo/0iElmy2TTq2G5ONNVE1Y0r4ckN9Li+a0U
-zEZH2P/6eFm1JdIp8hzLpLcP3vz3rxHNcxYkyIRbUUwo2B24
-68Pmu1Of9R4WMfj7BxEiQow=
------END ARGO VPN BRIDGE BLOCK-----
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eNoNzNtugjAAANB/6bMJF6MbJjxstWMFJiPKioSXtjDWcStCUWr27/P95NzBXF5G
-0XdgZ62ApEvT0wLsQLn4V946JrMPM4N4i2skQujrLPXtLMUiEv5P5k0jI46mNlas
-/TKxuAruOUvx8Id9rL9j1wUrMIqqo5O6lI/2AyUQx/CUG5FFEoU0FWvyrhCvXpOh
-2+RGkQ77WYWBtLzzOHjk8/SCKzY7Uta/x+qZanm83YKItCo3NqgO+rdwgkGzfvIH
-niWNyV3w9w95gUck
------END ARGO VPN BRIDGE BLOCK-----
------BEGIN ARGO VPN BRIDGE BLOCK-----
-eNoNzNsOgiAAgOF34botNavV5oUYNkgz1mHmujGlhikUHpJa7573//d/QcdUzaUA
-S3MEnqkuZZqDJWCavLNqYVytbXf18Aw/EA888kliYiUx5hEndi62PauSNqiGZo9r
-LGCXCcqjghrhxHDACNT8LtKmVWxYhoh6GFaf4oRW2eMyDlILbUzqqh63c/+m35dx
-aJFm3ZxVvtjd/R11OeyjTdyeSg2RZF5B4PGGpGGjF5mWQjNzIJ1aS+3DycF1HPD7
-A13LRRM=
------END ARGO VPN BRIDGE BLOCK-----
-🔹 قابل اتصال با همه اپراتورها
-----------------------------------------
-[2026-12-25T10:42:30+00:00] (id:15354)
-Vpn WayOut v0.9.18
-
-متن باز و سورس پروژه در گیت هاب 
-
-https://github.com/justVisiting992/WayOut/releases
-
-این روش می‌تونه آدرس سرور خروجی رو از دید اپراتور اینترنت پنهان کنه؛ اما به معنی ناشناس بودن کامل یا تضمین حریم خصوصی نیست. ضمن اینکه باز بودن پیش‌فرض پورت اشتراک‌گذاری محلی و بتا بودن پروژه رو نباید نادیده گرفت.
-یک پروژه جالب و قابل بررسی، مخصوصاً برای تست روش‌های زنجیره‌ای اتصال در شبکه‌های فیلترشده.
-
-برای بار اول صبر کنید اسکنش تموم بشه
-----------------------------------------
-[2026-12-25T11:51:39+00:00] (id:15358)
-اپ متن‌باز و رایگان TunnelForge یه کلاینت VPN برای اندروید هست، که امکان اتصال به سرورهای PPTP و L2TP رو فراهم می‌کنه. این پروتکل‌ها از اندروید ۱۲ به بعد از تنظیمات پیشفرض حذف شدن، اما هنوز توی خیلی از شبکه‌های شرکتی و دانشگاهی استفاده میشن.
-با تانل‌فورج می‌تونین به این سرورها وصل بشین و در کنارش از قابلیت‌هایی مثل پروکسی HTTP و SOCKS5، اسپلیت تانلینگ، تنظیم DNS اختصاصی و مدیریت چند پروفایل استفاده کنین.
-
-👉 github.com/evokelektrique/tunnel-forge/releases
-----------------------------------------
-[2026-12-25T22:00:46+00:00] (id:15359)
-https://github.com/justVisiting992/WayOut/releases/tag/v0.9.20-beta
-----------------------------------------
 [2026-12-26T12:46:54+00:00] (id:15362)
 (بدون متن)
 ----------------------------------------
@@ -244,4 +134,119 @@ https://t.me/Sushiproxy
 ورژن های IOS به زودی در اپ استور منتشر میشه
 
 https://github.com/hiddify/hiddify-app/releases
+----------------------------------------
+[2027-01-01T12:40:56+00:00] (id:15372)
+هیدیفای روی کلید فری بزنید و این سایفون رو فعال کنید و متصل می شوید
+----------------------------------------
+[2027-01-01T13:18:25+00:00] (id:15373)
+‏🌀 WhiteDNS نسخهٔ 1.6.18 اندروید و 1.4.11 دسکتاپ ‏کلاینت تونل DNS
+
+‏🔌 موتورهای اتصال: Soar و CottenDNS و MasterDNS و StormDNS ( CottenMax آزمایشی )
+
+‏
+‏🌐 سایت رسمی پروژه و راهنمای دانلود
+‏📦 صفحهٔ نسخهٔ اندروید 1.6.18 در گیت‌هاب
+‏📦 صفحهٔ نسخهٔ دسکتاپ 1.4.11 در گیت‌هاب
+‏📦 مخزن رسمی F-Droid پروژه
+
+‏📥 دانلود اندروید (اندروید 7 به بالا):
+‏• نسخهٔ arm64-v8a — 12.4 مگابایت (بیشتر گوشی‌های امروزی)
+‏• نسخهٔ armeabi-v7a — 12.6 مگابایت (گوشی‌های قدیمی‌تر 32 بیتی)
+‏• نسخهٔ Universal — 45.4 مگابایت (اگر مطمئن نیستید)
+
+‏📥 دانلود ویندوز:
+‏• نسخهٔ x64 — 35.7 مگابایت (Intel و AMD)
+‏• نسخهٔ ARM64 — 32.5 مگابایت (فقط Windows on ARM)
+
+‏📥 دانلود مک:
+‏• نسخهٔ Apple Silicon — 33.4 مگابایت (M1 تا M4)
+‏• نسخهٔ Intel — 35 مگابایت
+
+‏📥 دانلود لینوکس (x64):
+‏• نسخهٔ deb — 26.9 مگابایت (دبیان و اوبونتو)
+‏• نسخهٔ rpm — 35.2 مگابایت (فدورا)
+
+#WhiteDNS #DNS
+----------------------------------------
+[2027-01-01T15:56:52+00:00] (id:15374)
+https://t.me/proxy?server=91.234.147.11&port=2020&secret=00000000000000000000000000000000
+https://t.me/proxy?server=62.60.223.120&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.112&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=212.108.98.10&port=443&secret=dd1603010200010001fc030386e24c3add
+https://t.me/proxy?server=62.60.223.45&port=8080&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.196.150&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.194.17&port=443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=62.60.190.6&port=2020&secret=00000000000000000000000000000000
+https://t.me/proxy?server=85.133.196.165&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add
+https://t.me/proxy?server=91.98.101.142&port=8443&secret=104462821249bd7ac519130220c8dd09
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.200.132&port=2096&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=91.234.147.235&port=2021&secret=ee00000000000000000000000000000000626973636f7474692e79656b74616e65742e636f6d
+https://t.me/proxy?server=85.133.196.190&port=8443&secret=104462821249bd7ac519130220c25d09
+https://t.me/proxy?server=62.60.184.98&port=8880&secret=104462821249bd7ac519130220c25d09
+
+به کانال بپیوندین
+https://t.me/Sushiproxy
+----------------------------------------
+[2027-01-01T16:21:29+00:00] (id:15375)
+🚀 Sushi Proxy | MTProto Verified
+✅ پروکسی‌های بررسی‌شده با تست عمیق MTProto
+
+🔹 Proxy 01 — 285 ms
+https://t.me/proxy?server=85.133.199.16&port=8443&secret=104462821249bd7ac519130220c25d09
+
+🔹 Proxy 02 — 309 ms
+https://t.me/proxy?server=85.133.194.11&port=2020&secret=00000000000000000000000000000000
+
+🔹 Proxy 03 — 313 ms
+https://t.me/proxy?server=91.234.147.45&port=2020&secret=00000000000000000000000000000000
+
+🔹 Proxy 04 — 316 ms
+https://t.me/proxy?server=85.133.199.17&port=8443&secret=104462821249bd7ac519130220c25d09
+
+🔹 Proxy 05 — 322 ms
+https://t.me/proxy?server=85.133.199.12&port=8443&secret=104462821249bd7ac519130220c25d09
+
+🔹 Proxy 06 — 327 ms
+https://t.me/proxy?server=109.107.166.49&port=443&secret=a4bc6821c58eee9b48038b104950504a
+
+🔹 Proxy 07 — 337 ms
+https://t.me/proxy?server=85.133.199.131&port=8443&secret=104462821249bd7ac519130220c25d09
+
+🔹 Proxy 08 — 337 ms
+https://t.me/proxy?server=212.108.98.200&port=2020&secret=1603010200010001fc030386e24c3add
+
+📢 @Sushiproxy
+----------------------------------------
+[2027-01-01T18:04:59+00:00] (id:15379)
+🛡 نسخه‌ی 3.0.0 UAC SNI Spoofer برای اندروید و ویندوز منتشر شد
+
+مهم‌ترین تغییرات این نسخه:
+
+💻 نسخه‌ی ویندوز
+🔹 همان برنامه‌ی اندروید، با هر چهار موتور و تونل کامل سیستم
+
+🛰 روش‌های اتصال جدید (موتورهای PoW و Direct)
+🔹 روش WireGuard C6
+🔹 روش MASQUE H3 Express
+
+⚡️ پایداری بیشتر
+🔹 پس از اختلال‌های کوتاه شبکه، اتصال در بیشتر موارد بدون قطع شدن ادامه پیدا می‌کند
+
+🌐 سایت‌های ایرانی
+🔹 با خروجی‌های Riseup و VPN Gate نیز مستقیم و بدون عبور از VPN باز می‌شوند
+
+🔧 رفع اشکال
+🔹 اصلاح اسکنر SNI و دکمه‌ی توقف موقت
+🔹 انتخاب بهتر پل‌های Tor
+
+🎨 ظاهر برنامه
+🔹 یک تغییر بسیار جزئی
+
+📥 دانلود نسخه 3.0.0 
+💻 گیت‌هاب پروژه
+----------------------------------------
+[2027-01-01T18:11:11+00:00] (id:15380)
+Android
 ----------------------------------------
