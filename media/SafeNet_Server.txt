@@ -1,15 +1,7 @@
-آخرین آپدیت: 2027-01-02 08:02:08 UTC
+آخرین آپدیت: 2027-01-02 15:16:17 UTC
 کانال: @SafeNet_Server
 ========================================
 
-[2026-07-17T09:06:16+00:00] (id:9402)
-پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-
-🎟️ @SafeNet_Server
-----------------------------------------
 [2026-08-03T18:01:00+00:00] (id:9410)
 🚨 تخفیف ویژه سرور های چند ماهه! 
 
@@ -88,4 +80,38 @@ https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
 https://t.me/proxy?server=62.60.184.192&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+----------------------------------------
+[2027-01-02T10:15:36+00:00] (id:9420)
+🔵پروکسی
+
+https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+tg://proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%253D%253D%0Ahttps://t.me/proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add%0A%0Ahttps://t.me/proxy?server=213.207.241.2&port=8443&secret=1603010200010001fc030386e24c3add
+
+🎟️ @SafeNetIR 
+🎟️ @SafeNet_Server
+----------------------------------------
+[2027-01-02T11:58:14+00:00] (id:9421)
+🔵متصل
+
+https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add
+
+tg://proxy?server=62.60.190.103&port=2020&secret=00000000000000000000000000000000
+
+tg://proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add
+
+tg://proxy?server=62.60.190.105&port=2020&secret=00000000000000000000000000000000
+
+🎟️ @SafeNet_Server
+----------------------------------------
+[2027-01-02T12:55:22+00:00] (id:9422)
+پروکسی   پروکسی   پروکسی
+پروکسی   پروکسی   پروکسی
+----------------------------------------
+[2027-01-02T13:27:45+00:00] (id:9423)
+tg://proxy?server=62.60.190.104&port=2020&secret=00000000000000000000000000000000
 ----------------------------------------

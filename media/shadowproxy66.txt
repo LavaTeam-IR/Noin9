@@ -1,17 +1,7 @@
-آخرین آپدیت: 2027-01-02 08:01:54 UTC
+آخرین آپدیت: 2027-01-02 15:16:06 UTC
 کانال: @shadowproxy66
 ========================================
 
-[2027-01-01T13:30:52+00:00] (id:18380)
-📄 WhiteDNS-Desktop-1.4.11-windows-x64.zip
-💾 Size: 35.7 MB
-----------------------------------------
-[2027-01-01T14:04:01+00:00] (id:18382)
-(بدون متن)
-----------------------------------------
-[2027-01-01T14:04:08+00:00] (id:18383)
-۱۲۷۱ ریزالور WhiteDNS
-----------------------------------------
 [2027-01-01T14:22:52+00:00] (id:18384)
 ‏۱۴ کانفیگ WhiteDNS
 ----------------------------------------
@@ -164,4 +154,26 @@ MasterDNS ، StormDNS ، WhiteDNS
 📍فایل برنامه
 📍کانفیگهای برنامه
 📍ریزالورها مورد نیاز
+----------------------------------------
+[2027-01-02T12:28:24+00:00] (id:18402)
+15 WhiteDNS Configs 20-34
+۱۵ کانفیگ WhiteDNS
+🫆@ShadowProxy66
+----------------------------------------
+[2027-01-02T12:28:37+00:00] (id:18403)
+۷۶۲۹ ریزالور انواع تانل‌های dns
+🫆@ShadowProxy66
+----------------------------------------
+[2027-01-02T12:35:59+00:00] (id:18404)
+slipnet-enc://AcOeIBR8FyqzKM0N4pzboUFtPPqmuui7icFN8jJp/E7YBdWV3xtkhUylIk8m03H4r1NS7+vBdkOMVJ26hIN+42UoNEiaiVWwZX3GPlbkLp+I2eG+W464KWM7rb79CgLPSomQBeK2lg6xxTBXyVvX5Tw4l6RD16+VUgCU4z5Pj/ygNLcl2mracYbtAMBQxLaT3jm0v32GBvuMncqNtRmvuRfFNqUrFkouUeR3wrmX26CGEWit+cNpcKTtvEY6B/1ryFpcnUH0M76Me3JiTLCQPpoxsNjJIWdxLAX5sfnMs4tnzFf+d5x+4jEYk8yiYf0hpWDDDJCaYVGOUkLfcQnU3R7Jh1l3cx4ycQmcr6JiA0v1uUvWJCGq2Ucv/G26NW2zJf255xtjeQDI5nDQTBWq5cwJ1KzVkLh9vpFTKR9r33B/5wkskAgVi78VgWoA1cDTqC/6sdgmRYBbG9pcWBEIIrrLexAjZ8Rnm4eb0rh1ZRkADzwh8JDOVxN4c7NxAf28HU4nexozaZLq9TX1fQzbr55rdeX7NosAVtWFhQn81vv2x3quHbqOTLbZUtq6sz3Kctc6RU84jlcjZv8m6HLUdTqrr4hhRoEZ/9p+w6svWtwdwMaF9LzNJxpivChK2DVKlJtCiUwAyx6MHO152SJYAEx7juu/SGkm/VKvlJKJZnp53Dn24eeZaA==
+
+slipnet-enc://AVEEEH8EfaMAzoLlkKINU/92/EZGVeo7CmC+PQxOfFbjO6cLu0s5tFj/XfWYXHQoHibYFp1Q75lPizIgtl7cmA9VbPpXA8zXsCnaha753PF8P/9saOWUA7ragGNJ894mZtjKPTU+nFmQ/HIvZTfv21yzPqy50D5yYkW2P2dRRUYTfJ3bAvpLzaZdfXHda1PgKO2Y5CgauHGLGMgar9DKVHO5Nl8tjAygEZYBfSem0IKCKkxz+wgK/ep5gwW5XRRHh9vS0SOkYrMyMXXfZGqjsxi7+erZhfrCPWG1znSiEeeTQSWjAXNBDR/pA+bDPEQJJtu6AvuyvqQ07Xkf7o3ZietMhuQmTi6N0w257D3gPynDrV7ZIokew1D/snCw3ihSG11/TvICt8H1emm3Gu3qQ/FgJDBSpLpAQVq13nVyKrjE3f88gcHek0u9I4TqvOz0e2uIM7FuIWjAsjLijjzk+/GIuaW/oEWoWr1/P+HEQcnWAk1XlbCTF5gjXiB1qFJdpeHX3sxmvKoo9vpBadqdNciCr3KKdnomzcg4Bm3ywE+D8Wy2YQkbOoQtefpjL/g/HiwWPi9naZEVz+Wx/hOqAF68E3DepKCqz3HU/1Bs8BQABTwgH92daETzOwLhCksmWzLW26ByH5nhEwVvP1UKookZ9azf+Mso/kudMEUuChhZNsRpDxVBDT4=
+
+slipnet-enc://Ac3sm99eI02WGms3CWXAlXucuylMjRr7OmxD2vUzFMhIElY6xbOWQFgByU8zC9TaH/q+0PHJG0T2uAOaUAFDXsim9PxfnpwqKjPVDOKhRpu5khD+kkV37zqdB2DGxw1dWC2lviE4j/6h/hf13GH59kbFR1V1Iiz4iU52E1o4sNg6pveAzGQHCU7flKmgT0dUmm2TbwGYU90KMhEoe4+qNWURniHWSOoCoavAC/5/T0H7pHcDMHIzxhF4Q3Cy7t9HfNejhfQ9fus9f06OooMo/zE0qN/loTPdAnQPnf+uk9BEoXC6FdVdI+qKrZL5+a3g9AVvlG9SaTBB/eZfSyfB5yGnZzBMEDY0AykCwLBeeGuuJ/RPcP1HZ2IvxO2JTndu9yulUshQwIregImIlaDL+5dYnCyO2ZCF6+jtxwvsOBtgxT1xaYpiFKp7hg9bblQ1ywhVnocddc3O66vP5cRwxq23Efueccr4SndR2XobD1xbdXtme2TwcUG88Ja2jLuUL7ccMpar9Ts+ZCQo3NDWpf9hRN6cTfkmdMlIs1MDsxaoWK6C2sCwrWbhT5/ZxlQ=
+
+slipnet-enc://AWbfom0sOSc3rMAe719f+5domODGNGhIOwBheIFzs3uOC62zDrDcCucA2Y3j26Z39kulcQJ7eJ5TCZ7zV0PI480sf/c72kdeYzbiJ3PJshqyYQX6r33kOs4ydfPCOhbfepfJxyDMBW6edmASXuJJgUvy1/TqxYV04OHh0+9306q0PxJvD/zvBZypDZOWtW/GxYo7kWMTWNoiuwqc3sydaQ1HaxoX/TEBHxxTOmfN7Audb46DGuA0O3UQ+frUdFQeuSSbz5oy95ilmDSHgqr0Z/5YRjirl8kco8BI5WMzqYej/MVeS8ofk4wHHoHfg4IaE01TuTyVU3dU0cONc3t20aykOavAACeOFzXiQo22s1LWNYMSzv9YXxQZmrZjRf+zxXfxLTBV77mNjDpIa2f5YIvomxlReeC0KEdb8soep5KoEUDXid+DUqLDlv+fh0jahSEA3cW3IJ80fmW5XBHQoUHml+CJMvWC1q/wF8BEPhIwYZC1WkjemAZa1z8Z78yuPwc1uJEx1rVZIHUyoee0hFBqFhL4Jsb61UitUR/CpYjravLhyGZsQtRJRM2UNuY3KgfL54XHX4/qAIKqNH3msdLmKNtpFr9VJGIPo8C1KCdtLbnOaOvG+PIynWT6EFfuG93u55Cywt0iPprgffQx3wrBgij+21et0nS3Hn1070dpxLaVIYSWqw==
+
+slipnet-enc://AXpQJAhKswOKBQLToUmy78cRxGbr4WvAbqWTTUyze+oL58DBHoczWONaTfWKezo8FVHNipLnPjAY+X5gpZdqqj59UdZGKlgNMfiPiBjmJj6WetIBGM3x2aqNDQe4xwaJ0cLJfaTURmdv7Uxt3qf7h/Ot1y5kUbrg+B9wUvmSGO5m2iZQHtzO2hY5kPJ65pfPPl6P34eDExaRerjTZxPGuI6T9rLBO5fLCpulOrKxm5Nfzr2jwCSnQ0+x04yFPKj5cN+aj7qzHTWMFsE9+/oc//5Ir2zoCYI1RulE0BdL7u+A10g8/uz0nh0D/8A65HKY0V81quaJCTb5MWDK+3qBOxbMIVy9ORcVUeEa16YrxFLz79HVXPcoDxje1aWih8UnZxrzYUTlVgjsJ511iBQE7KvI5MQ3M7MF+7PJn3huRqN0VuaXkmI4t8HFoMGOe2APDW42wvCN7BnsyAZcF+9TIUQdPYcUXjpB+T/3ij7szwidNS0KifA7exdpTlGg+OhVxxPOL7cTALNsKlsUMfSYN/xCmCztXj85ARz3/Mv6lK6g1OxmIr60ycn406QVQA9nYKFEmlDCxsvjDyrjb1APzv+IPUjcryT2tjpVj2xVML0Y2ald8LV9wJHfszdgr6YsfcfnDCTEkymPE20xzUJlbw1zuNnOv3j3GSNCsEYkyYzKp0hq3L6iMTqo
+ 5 کانفیگ SlipNet
+🫆@ShadowProxy66
 ----------------------------------------

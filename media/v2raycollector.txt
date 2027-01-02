@@ -1,491 +1,7 @@
-آخرین آپدیت: 2027-01-02 08:01:31 UTC
+آخرین آپدیت: 2027-01-02 15:15:49 UTC
 کانال: @v2raycollector
 ========================================
 
-[2027-01-02T06:01:23+00:00] (id:7537)
-لینک‌های دانلود داخلی اپلیکیشن‌ها 🤩
-
-PART 1
-
- 🤖 WhiteDNS Android
-📦 دانلود فایل برنامه:
-https://www.picofile.com/f/2LJZO3gnW5/Dns.zip
-📹 دانلود ویدیوی آموزشی:
-https://www.picofile.com/f/QuxPH2fb0Q/4563663481122262702.mp4
-━━━━━━━━━━━━━━━━━━
- 🤖 TheFeed
-📦 دانلود فایل برنامه:
-https://www.picofile.com/f/iyG9CRvt1b/Feed.zip
-📹 دانلود ویدیوی آموزشی:
-https://www.picofile.com/f/uZhMzHHS16/3495780280986220305.mp4
-━━━━━━━━━━━━━━━━━━
-💙 تمامی لینک‌ها روی هاست داخلی پیکوفایل قرار دارند.
-
-·:¨༺ @BlueKnight_Net ༻¨:· 🥳
-----------------------------------------
-[2027-01-02T06:02:52+00:00] (id:7538)
-🔥WhiteDNS Public 2 | @WhiteDNS
-
-سرور های جدید WhiteDNS
-لطفا بدون منشن کردن ما به اسم خودتون شیر نکنید. 
-
-Soar Serverr
-
-soar://eyJwcm9maWxlIjp7ImlkIjoiYjg0ZTEyZjIyYjFlY2M5OTkwNzE0MjA2MjVkMTRmZWEiLCJuYW1lIjoiUHVibGljIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJ4YmhiZjRybGQzZ2p0ZWRyaWlkY2x1a3A1aS5zb2FyLndoaXRlZG5zLm1lbiIsInB1YmxpY19rZXkiOiJnS3hUWmNlcG4xMUg1TlpSTHZEVWd3elgxcVRITFlCWkhDNDN3RFhjdXdRPSJ9LCJzb2FyU2V0dGluZ3MiOnsidHJhbnNwb3J0IjoiYXV0byIsImRpc2NvdmVyeSI6dHJ1ZSwiZGlzY292ZXJ5V2FudCI6MiwiZGlzY292ZXJ5Q29uY3VycmVuY3kiOjIsImRpc2NvdmVyeVBhY2VNcyI6MTAwMCwic2FmZVFOYW1lIjoxMDEsIm1heFFOYW1lIjoyNTMsIm1heEFuc3dlciI6MTIzMiwiaG9sZE1zIjo1MDAsIm1heEluZmxpZ2h0IjoxMjgsIm1heFBhdGhXaW5kb3ciOjMyLCJtYXhTdHJlYW1zIjoxMjgsInN0cmVhbVdpbmRvd0tpQiI6MjU2LCJzZW5kQnVmZmVyS2lCIjo2NCwic2Vzc2lvbklkbGVTZWNvbmRzIjo5MCwiZGlhbFRpbWVvdXRTZWNvbmRzIjo5MCwiY291bnRyeSI6IklSIn19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
-
-Cotton 
-
-cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiYjg0ZTEyZjIyYjFlY2M5OTkwNzE0MjA2MjVkMTRmZWE6Y290dGVuIiwibmFtZSI6IlB1YmxpYyDCtyBDb3R0ZW4iLCJyZXNvbHZlcnMiOlsiMS4xLjEuMSIsIjguOC44LjgiXSwic2VydmVyIjp7ImRvbWFpbiI6ImNvdC54YmhiZjRybGQzZ2p0ZWRyaWlkY2x1a3A1aS5zb2FyLndoaXRlZG5zLm1lbiIsImVuY3J5cHRpb25fa2V5IjoiYTFlNGViYThlMTU1YjhmZmQzYzBhN2E4ZjNlMzM1MjIzMzk5MzdjMjIwMjY1MDk3OTk3YTM3MjliM2FmMTU4OCIsImVuY3J5cHRpb25fbWV0aG9kIjo1fX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-
-MasterDNS 
-
-masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiYjg0ZTEyZjIyYjFlY2M5OTkwNzE0MjA2MjVkMTRmZWE6bWFzdGVyZG5zIiwibmFtZSI6IlB1YmxpYyDCtyBNYXN0ZXJETlMiLCJzZXJ2ZXIiOnsiZG9tYWluIjoibWRucy0xLnhiaGJmNHJsZDNnanRlZHJpaWRjbHVrcDVpLnNvYXIud2hpdGVkbnMubWVuIiwiZW5jcnlwdGlvbl9rZXkiOiI4MjlhMGQzZTFhNTM4ZmEwYTM1NTk5YmI2MjAzYWNlMzdlOTczNjVlMjI5M2M5NzU0NzJhNjNhMjU5ZjZkOGZkIiwiZW5jcnlwdGlvbl9tZXRob2QiOjV9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
-
-آموزش اتصال
-----------------------------------------
-[2027-01-02T06:02:53+00:00] (id:7539)
-#سرور شماره 2 
-
-# whitedns 4
-
-soar://eyJwcm9maWxlIjp7ImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2YiLCJuYW1lIjoid2hpdGVkbnMgNCIsInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdLCJzZXJ2ZXIiOnsiZG9tYWluIjoiY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJwdWJsaWNfa2V5IjoiSi9CSFNyTUZaaS9zQjlXRFVVSTUzRUk3cElRMmVBWnZQQmR6WkpobWhBTT0ifSwic29hclNldHRpbmdzIjp7InRyYW5zcG9ydCI6ImF1dG8iLCJkaXNjb3ZlcnkiOnRydWUsImRpc2NvdmVyeVdhbnQiOjIsImRpc2NvdmVyeUNvbmN1cnJlbmN5IjoyLCJkaXNjb3ZlcnlQYWNlTXMiOjEwMDAsInNhZmVRTmFtZSI6MTAxLCJtYXhRTmFtZSI6MjUzLCJtYXhBbnN3ZXIiOjEyMzIsImhvbGRNcyI6NTAwLCJtYXhJbmZsaWdodCI6MTI4LCJtYXhQYXRoV2luZG93IjozMiwibWF4U3RyZWFtcyI6MTI4LCJzdHJlYW1XaW5kb3dLaUIiOjI1Niwic2VuZEJ1ZmZlcktpQiI6NjQsInNlc3Npb25JZGxlU2Vjb25kcyI6OTAsImRpYWxUaW1lb3V0U2Vjb25kcyI6OTAsImNvdW50cnkiOiJJUiJ9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
-
-cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6Y290dGVuIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgQ290dGVuIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjb3QuY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJlbmNyeXB0aW9uX2tleSI6IjY0NDgwMzVlYzE0ZTAwZWNlNTQyZDZhYmU2YmJjMjkxMGFiODI4YzIwZTllOGMxMzY1NmNiZjZjMWQ3MjkzZWYiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
-
-masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6bWFzdGVyZG5zIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgTWFzdGVyRE5TIiwic2VydmVyIjp7ImRvbWFpbiI6Im1kbnMtMS5jdzNmdDZxYng2N3liYmVoenp1a2oyZ3J6NC5zb2FyLndoaXRlZG5zLm1lbiIsImVuY3J5cHRpb25fa2V5IjoiY2JkZWU4NDJmNWU5NjM5YjM5ZjdmMWJiZTNjMTdlYzc4OWRjM2I2M2MyZTg5NjQwYWE1ZDlhNDY0ZWFkYmVkZiIsImVuY3J5cHRpb25fbWV0aG9kIjo1fX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-
-@whitedns
-
-آموزش 
-https://t.me/whitedns/2497?single
-
-----------
-#کانفیگ #WhiteDNS #Soar #CottenDNS #MasterDNS
-----------------------------------------
-[2027-01-02T06:03:45+00:00] (id:7540)
-این Whitedns نصبش کنید از لینک داخلی زیرشم کانفیکاشو بزنید
-----------------------------------------
-[2027-01-02T06:06:18+00:00] (id:7541)
-لینک دوم زاپاس دفید
-
-thefeed://f.khiartofilterchi.shop/7a80c6b38dfc9cbeb63b1a240fac082b?sk=IdISW-FiN66wbX9IEEFnDNVZi0Nf6l9na3JlqxG4vCo&d=v.0x0.guru&r=8.8.8.8%2C212.16.70.4%2C62.60.202.240%2C1.1.1.1%2C194.60.231.62%2C87.248.157.95%2C8.8.4.4%2C185.83.114.191%2C185.135.47.163%2C1.0.0.1%2C31.25.90.112%2C31.25.91.91%2C9.9.9.9%2C78.157.51.50%2C87.107.146.117%2C208.67.222.222%2C178.21.163.54%2C195.110.38.246%2C94.140.14.14%2C185.55.224.170%2C45.135.243.206%2C77.88.8.8%2C185.130.50.91%2C87.248.139.234%2C76.76.10.0%2C195.110.39.220%2C188.121.105.4%2C1.0.0.3%2C212.33.197.85%2C62.60.207.70%2C149.112.112.11%2C87.248.156.172%2C130.185.73.230%2C195.46.39.39%2C185.53.143.146%2C185.116.160.25%2C4.2.2.1%2C185.165.119.136%2C31.7.70.5%2C1.0.0.2%2C178.21.164.247%2C62.60.206.235%2C149.112.112.112%2C212.33.205.8%2C87.248.152.53%2C185.228.168.9%2C5.56.135.15%2C94.232.173.52%2C64.6.64.6%2C185.8.172.18%2C87.236.211.219%2C209.244.0.4%2C130.185.78.182%2C87.107.165.74%2C185.228.168.168%2C130.185.76.144%2C91.223.116.152%2C1.1.1.2%2C46.245.86.242%2C185.112.33.107%2C1.1.1.3%2C178.21.162.49%2C212.23.216.99%2C149.112.122.10%2C45.159.149.217%2C87.236.210.134%2C208.67.220.220%2C185.208.174.85%2C146.19.212.189%2C4.2.2.2%2C94.182.172.204%2C185.88.177.120%2C8.26.56.26%2C87.107.55.10%2C185.231.112.188%2C9.9.9.10%2C37.156.146.46%2C185.164.72.230%2C4.2.2.5%2C45.156.187.38%2C130.185.74.96%2C94.140.15.15%2C91.247.171.146%2C94.232.175.175%2C4.2.2.3%2C194.5.175.186%2C45.92.95.138%2C4.2.2.4%2C31.7.71.197%2C212.33.202.192%2C195.46.39.40%2C89.44.240.93%2C185.88.155.174%2C156.154.70.5%2C87.248.145.188%2C87.107.105.29%2C209.244.0.3%2C185.51.201.58%2C185.228.169.9%2C4.2.2.6
-
-روح جنگلی
-----------------------------------------
-[2027-01-02T06:06:31+00:00] (id:7542)
-اینم برای thefeed
-----------------------------------------
-[2027-01-02T06:14:08+00:00] (id:7543)
-📢 مخزن داخلی اف-دروید
-
-یه مخزن داخلی برای اف-دروید آماده کردیم که باهاش میتونید برنامه‌های کاربردی اندروید رو راحت نصب و به‌روز کنید، حتی وقتی اینترنت بین‌الملل قطع یا مختل باشه
-
-چه برنامه‌هایی داریم؟
-
-🔸 پیام‌رسان‌ها مثل دلتاچت، سیگنال، المنت، برایر و سیمپلکس
-
-🔸 ابزارهای عبور از فیلترینگ مثل سایفون، لنترن، اوربات و مولواد
-
-🔸 مرورگرهایی مثل تور، سنو و بریو
-
-🔸 ابزارهای دیگه مثل توشه، دووتا و ماستودون
-
-برنامه‌ها از منبع رسمی سازنده یا اف-دروید گرفته شدن و امضای فایل‌هاشون بررسی شده. 
-
-برنامه‌های بیشتری هم به مرور اضافه میشن
-
-📲 روش استفاده 👇
-
-۱- اگه اف-دروید ندارید، فایل نصبش رو از سایت مخزن بگیرید
-
-۲- از منوی سه‌نقطه بالای اف-دروید برید توی Repositories
-
-۳- دکمه + پایین صفحه رو بزنید و Enter repository URL manually رو انتخاب کنید
-
-۴- این آدرس رو وارد کنید و Fetch و بعد Add رو بزنید
-
-https://fdroid.fsfp.ir/fdroid/repo?fingerprint=21834338409924C8B52BF366FD99FB4CEF8414AB8F040C94BAE55966D596BFE1
-
-میتونید به جاش کد QR سایت رو با Scan QR code اسکن کنید
-
-🌐 https://fdroid.fsfp.ir
-----------------------------------------
-[2027-01-02T06:15:51+00:00] (id:7544)
-اینو حتما نصب کنید اپدیت تمام برنامه خارو دارید داخل لینک
-۲. اونجا که نوشته از منوی سه نقطه اونجا بخش discover بالا یه ایکون جعبه باز هست اونو بزنید
-----------------------------------------
-[2027-01-02T06:29:31+00:00] (id:7545)
-IP شیروخورشید 
-
-قسمت  OPTIONS
- بزنید More Options
- تیک   Beast Mode روشن
-برید Connection Protocol گزینه Cdn fronting روشن
-برگردید عقب بخش CDN edge IPs رو بزنید
-ای پی های زیر رو بزنید داخلش 
-
-104.103.244.52
-104.103.244.129
-104.103.247.68
-104.103.248.22
-104.103.104.194
-104.103.246.52
-104.103.255.28
-104.103.64.91
-104.103.90.156
-104.103.64.197
-104.103.65.123
-104.103.248.45
-104.103.246.168
-104.103.244.128
-104.103.76.143
-104.103.246.79
-104.103.255.199
-104.103.226.185
-104.103.126.204
-104.103.251.194
-104.103.254.4
-104.103.157.160
-104.103.245.42
-104.103.238.187
-104.103.88.218
-104.103.227.165
-104.103.89.124
-104.103.227.144
-104.103.240.224
-104.103.251.71
-104.103.212.13
-104.103.238.12
-104.103.239.134
-104.103.239.224
-104.103.238.64
-104.103.197.168
-104.103.123.155
-104.103.126.93
-104.103.247.79
-104.103.238.19
-104.103.239.131
-104.103.239.64
-104.103.238.40
-----------------------------------------
-[2027-01-02T06:30:54+00:00] (id:7546)
-66.163.116.182
-179.237.108.163
-146.70.71.157
-82.21.4.172
-151.241.254.22
-146.70.233.51
-83.228.242.220
-107.189.30.77
-199.68.196.32
-45.59.117.171
-152.67.85.239
-141.227.149.145
-45.59.124.103
-171.22.16.201
-199.68.196.28
-83.228.222.61
-87.120.222.125
-152.67.64.55
-194.154.29.72
-83.228.199.3
-45.91.92.104
-89.125.95.85
-179.237.105.131
-185.167.234.192
-31.7.56.138
-185.218.204.205
-146.70.233.25
-83.228.217.38
-83.228.207.11
-141.227.151.68
-45.59.125.61
-83.228.207.179
-103.63.30.163
-193.108.55.90
-141.227.139.175
-45.59.123.132
-45.154.145.13
-179.237.64.55
-171.22.16.237
-179.237.82.177
-141.227.149.108
-83.228.193.162
-146.70.233.11
-185.189.151.111
-79.132.141.219
-83.228.193.188
-152.67.74.247
-84.234.17.132
-45.90.59.15
-83.228.193.229
-87.120.222.168
-103.63.30.230
-83.228.240.71
-213.176.18.108
-179.43.156.121
-185.195.69.72
-45.59.125.242
-199.68.196.203
-179.237.111.118
-194.154.29.151
-179.237.83.141
-83.228.198.53
-91.92.143.196
-152.67.70.113
-185.195.69.158
-140.238.209.8
-45.90.59.18
-2.59.219.90
-185.237.225.95
-87.120.222.207
-185.195.69.200
-151.243.190.222
-179.237.99.57
-﻿
-----------------------------------------
-[2027-01-02T06:32:46+00:00] (id:7547)
-همراه | همراه | همراه | همراه
-پروکسی اختصاصی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی
-پروکسی | پروکسی |‌ پروکسی
-----------------------------------------
-[2027-01-02T06:38:43+00:00] (id:7548)
-شیروخورشید سامانتل
-2.16.0.202
-2.16.0.209
-2.16.0.210
-2.16.0.211
-2.16.1.45
-2.16.1.46
-2.16.2.193
-2.16.2.4
-2.16.1.246
-2.16.1.252
-2.16.1.254
-2.16.2.8
-2.16.2.14
-2.16.2.190
-2.16.2.92
-2.16.2.93
-2.16.0.133
-2.16.6.83
-2.16.6.89
-2.16.6.85
-2.16.6.81
-2.16.6.80
-2.16.2.103
-2.16.6.78
-2.16.2.253
-2.16.0.142
-2.16.6.98
-2.16.2.39
-2.16.2.31
-2.16.6.32
-2.16.6.20
-2.16.6.17
-2.16.6.18
-2.16.6.6
-2.16.6.9
-2.16.6.10
-2.16.0.239
-2.16.1.172
-2.16.1.180
-2.16.1.165
-2.16.1.151
-2.16.2.150
-2.16.1.21
-2.16.1.8
-2.16.1.126
-2.16.1.41
-2.16.1.43
-2.16.1.133
-2.16.1.135
-2.16.1.69
-2.16.1.81
-2.16.1.99
-2.16.1.98
-2.16.1.59
-2.16.1.62
-2.16.1.100
-2.16.1.106
-2.16.1.96
-2.16.1.114
-2.16.1.121
-2.16.1.28
-2.16.1.38
-2.16.2.67
-2.16.2.54
-2.16.2.60
-2.16.2.51
-2.16.2.187
-2.16.1.168
-2.16.1.171
-2.16.1.192
-2.16.1.161
-2.16.1.145
-2.16.1.209
-2.16.6.134
-2.16.1.193
-2.16.1.210
-2.16.1.155
-2.16.1.154
-2.16.1.147
-2.16.1.195
-2.16.1.217
-2.16.1.203
-2.16.6.16
-2.16.6.8
-2.16.6.26
-2.16.6.27
-2.16.6.29
-2.16.6.28
-2.16.1.219
-2.16.6.133
-2.16.6.132
-2.16.1.136
-2.16.2.42
-2.16.2.43
-2.16.6.158
-2.16.6.160
-2.16.1.234
-2.16.6.151
-2.16.1.240
-2.16.1.241
-----------------------------------------
-[2027-01-02T06:43:48+00:00] (id:7549)
-پروکسی | پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی | پروکسی
-----------------------------------------
-[2027-01-02T06:56:41+00:00] (id:7550)
-ارتباطات دچار اختلال داره میشه... 
-
-این ابزارهای ارتباطی در دوران سخت هست که همگی از سمت خودمون میزبانی میشه.
-
-پیام‌رسان دلتاچت: 
-delta.sudoshz.ir
-
-پروتکل پیام‌رسان ماتریکس:
-matrix.fsfp.ir
-
-جلسه‌های آنلاین (جیتسی میت)
-meet.sudoshz.ir
-
-ورژن کنترل 
-git.fsfp.ir
-
-ارسال کلیپ بورد (نادان‌بان)
-nadan.sudoshz.ir 
-
-آموزش دلتاچت:
-chatmaill.ir
-
-ذخیرسازی پسورد (بیت‌واردن)
-bit.fsfp.ir
-
-همچنین بروی دلتاچت بیش از ۴۰۰ مینی‌اپ آماده برای شرایط‌های مختلف طراحی شده از سرگرمی تا بازی و شرایط بحرانی و خیلی موارد دیگه....
-https://delta.sudoshz.ir/apps/index.html
-----------------------------------------
-[2027-01-02T06:57:13+00:00] (id:7551)
-این دلتا چتا داشته باشید لینکاشو
-----------------------------------------
-[2027-01-02T07:31:50+00:00] (id:7552)
-📥 منابع مورد نیازتون در زمان قطع اینترنت :
-
-📥 سایت برای آپلود ( کلیپ‌بورد : برای انتقال متن ها مثل کانفیگ و پروکسی – برنامه و فایل ) :
-🌐 pastehub.ir
-🌐 m.ulni.ir
-🌐 uploadkon.ir
-🌐 picofile.com
-🌐 uupload.ir
-🌐 linklick.ir
-🌐 uploadboy.com
-🌐 my.files.ir
-🌐 nixfile.com
-🌐 guardnet.ir
-
-🎬 سایت برای دانلود فیلم و سریال ( بدون سانسور ) :
-🌐 myf2m.info
-🌐 serialblog.blog.ir
-🌐 filmaz.ir
-🌐 movie-chi.ir (اشتراکی)
-🌐 filmjoo.xyz
-🌐 filmkio.run (اشتراکی)
-🌐 dls2.iran-gamecenter-host.com/DonyayeSerial
-🌐 simbaapp.ir (نیمه‌اشتراکی)
-🌐 movielix.ir (اشتراکی)
-🌐 Kiamovie.ir (نیمه‌اشتراکی)
-🌐 f2mc.top
-🌐 serialblog.net
-🌐 movieyaab.ir
-
-🎬 سایت برای زیرنویس فیلم و سریال :
-🌐 subkade.ir
-🌐 subzone.ir
-🌐 3fa.ir
-
-🎧 سایت برای دانلود اهنگ :
-🌐 radio.9craft.ir
-🌐 melovaz.ir
-🌐 behmelody.in
-📖 سایت برای کتاب :
-🌐 fidibo.com
-🌐 taaghche.com
-🌐 navaar.ir
-🌐 libra-books.com
-🌐 ebooksworld.ir
-
-🎮 سایت برای نرم افزار و بازی :
-🌐 bazion.ir
-🌐 soft98.ir
-🌐 yasdl.com
-🌐 farsroid.com
-🌐 vgdl.ir
-🌐 par30games.net
-🌐 gameq.ir
-🌐 cafebazaar.ir
-🌐 myket.ir
-🌐 downloadha.com
-🌐 download.ir
-🌐 patoghu.com
-🌐 gold-team.org
-🌐 bosgame.ir
-🌐 pirategames.ir
-🌐 sarzamindownload.com
-🌐 dlfox.com
-
- ☁ سایت برای هواشناسی :
-🌐 irimo.ir
-
-🔍 جستجوگر های داخلی :
-🌐 zarebin.ir
-🌐 gerdoo.me
-🌐 shaadbin.ir
-🌐 2059.ir
-
-💬 هوش مصنوعی :
-🌐 chat.boofai.com
-🌐 hooshyar.golrang.ai
-🌐 hooshang.ai
-🌐 chat.smartbytes.ir
-
-🗺 نقشه انلاین و مسیریابی :
-🌐 neshan.org
-🌐 balad.ir
-
-🔄ترجمه متن و دیکشنری :
-🌐 faraazin.ir
-🌐 abadis.ir
-🌐 fastdic.com
-🌐 dic.b-amooz.com
-
-- Darlis
-----------------------------------------
 [2027-01-02T07:40:00+00:00] (id:7553)
 🧭 راهنمای شروع سریع و فهرست کامل WhiteDNS اگر تازه وارد کانال شده‌اید، به ترتیب مراحل زیر پیش بروید 👇
 
@@ -567,4 +83,436 @@ https://delta.sudoshz.ir/apps/index.html
 ----------------------------------------
 [2027-01-02T08:00:28+00:00] (id:7556)
 (بدون متن)
+----------------------------------------
+[2027-01-02T08:00:51+00:00] (id:7557)
+🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
+❏❏❏❏❏❏❏❏❏❏❏❏❏❏
+🇮🇷 1405/10/12
+🇬🇧 2027/01/02
+🕒 11:30:48
+
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇵🇱 ᴘʀᴏxʏ
+🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+
+🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
+----------------------------------------
+[2027-01-02T08:05:29+00:00] (id:7558)
+⚪️ WhiteDNS | تنظیمات پیشنهادی DNS Tunnel
+با توجه به اختلالات اخیر اینترنت و تشدید محدودیت‌ها، چهار مجموعه تنظیمات مختلف برای تست اتصال تانل DNS در اختیار شما قرار می‌دیم.
+در صورت کندی سرعت، قطعی مکرر یا ناپایداری اتصال، کانفیگ‌های زیر رو روی اپراتور خودتون امتحان کنید.
+🟢 کانفیگ شماره ۱
+LISTEN_IP = "0.0.0.0"
+LISTEN_PORT = 10886
+HTTP_PROXY_ENABLED = true
+HTTP_PROXY_PORT = 10887
+SOCKS5_AUTH = false
+SOCKS5_USER = "master_dns_vpn"
+SOCKS5_PASS = "master_dns_vpn"
+LOCAL_DNS_ENABLED = false
+LOCAL_DNS_PORT = 53
+RESOLVER_BALANCING_STRATEGY = 3
+UPLOAD_PACKET_DUPLICATION_COUNT = 2
+DOWNLOAD_PACKET_DUPLICATION_COUNT = 4
+UPLOAD_COMPRESSION_TYPE = 2
+DOWNLOAD_COMPRESSION_TYPE = 2
+BASE_ENCODE_DATA = false
+MIN_UPLOAD_MTU = 64
+MIN_DOWNLOAD_MTU = 756
+MAX_UPLOAD_MTU = 64
+MAX_DOWNLOAD_MTU = 756
+MTU_TEST_RETRIES_RESOLVERS = 3
+MTU_TEST_TIMEOUT_RESOLVERS = 0.7
+MTU_TEST_PARALLELISM_RESOLVERS = 100
+MTU_TEST_RETRIES_LOGS = 5
+MTU_TEST_TIMEOUT_LOGS = 2.0
+MTU_TEST_PARALLELISM_LOGS = 100
+RX_TX_WORKERS = 4
+TUNNEL_PROCESS_WORKERS = 4
+TUNNEL_PACKET_TIMEOUT_SECONDS = 8.0
+DISPATCHER_IDLE_POLL_INTERVAL_SECONDS = 0.02
+TX_CHANNEL_SIZE = 2048
+RX_CHANNEL_SIZE = 2048
+RESOLVER_UDP_CONNECTION_POOL_SIZE = 64
+STREAM_QUEUE_INITIAL_CAPACITY = 128
+ORPHAN_QUEUE_INITIAL_CAPACITY = 32
+DNS_RESPONSE_FRAGMENT_STORE_CAPACITY = 256
+MAX_ACTIVE_STREAMS = 2048
+LOCAL_HANDSHAKE_TIMEOUT_SECONDS = 5.0
+SOCKS_UDP_ASSOCIATE_READ_TIMEOUT_SECONDS = 30.0
+CLIENT_TERMINAL_STREAM_RETENTION_SECONDS = 45.0
+CLIENT_CANCELLED_SETUP_RETENTION_SECONDS = 120.0
+SESSION_INIT_RETRY_BASE_SECONDS = 1.0
+SESSION_INIT_RETRY_STEP_SECONDS = 1.0
+SESSION_INIT_RETRY_LINEAR_AFTER = 5
+SESSION_INIT_RETRY_MAX_SECONDS = 60.0
+SESSION_INIT_BUSY_RETRY_INTERVAL_SECONDS = 60.0
+STARTUP_MODE = "resolvers"
+PING_WATCHDOG_TIMEOUT_SECONDS = 300
+TRAFFIC_WARMUP_ENABLED = true
+TRAFFIC_WARMUP_PROBE_COUNT = 4
+TRAFFIC_KEEPALIVE_INTERVAL_SECONDS = 5
+AUTO_TUNE_ENABLED = false
+LOG_LEVEL = "WARN"
+🔵 کانفیگ شماره ۲
+LISTEN_IP = "0.0.0.0"
+LISTEN_PORT = 10886
+HTTP_PROXY_ENABLED = true
+HTTP_PROXY_PORT = 10887
+SOCKS5_AUTH = false
+SOCKS5_USER = "master_dns_vpn"
+SOCKS5_PASS = "master_dns_vpn"
+LOCAL_DNS_ENABLED = false
+LOCAL_DNS_PORT = 53
+RESOLVER_BALANCING_STRATEGY = 3
+UPLOAD_PACKET_DUPLICATION_COUNT = 8
+DOWNLOAD_PACKET_DUPLICATION_COUNT = 8
+UPLOAD_COMPRESSION_TYPE = 3
+DOWNLOAD_COMPRESSION_TYPE = 3
+BASE_ENCODE_DATA = false
+MIN_UPLOAD_MTU = 112
+MIN_DOWNLOAD_MTU = 320
+MAX_UPLOAD_MTU = 112
+MAX_DOWNLOAD_MTU = 320
+MTU_TEST_RETRIES_RESOLVERS = 3
+MTU_TEST_TIMEOUT_RESOLVERS = 1.5
+MTU_TEST_PARALLELISM_RESOLVERS = 100
+MTU_TEST_RETRIES_LOGS = 3
+MTU_TEST_TIMEOUT_LOGS = 1.5
+MTU_TEST_PARALLELISM_LOGS = 32
+RX_TX_WORKERS = 4
+TUNNEL_PROCESS_WORKERS = 4
+TUNNEL_PACKET_TIMEOUT_SECONDS = 3.0
+DISPATCHER_IDLE_POLL_INTERVAL_SECONDS = 0.03
+TX_CHANNEL_SIZE = 1024
+RX_CHANNEL_SIZE = 1024
+RESOLVER_UDP_CONNECTION_POOL_SIZE = 128
+STREAM_QUEUE_INITIAL_CAPACITY = 256
+ORPHAN_QUEUE_INITIAL_CAPACITY = 128
+DNS_RESPONSE_FRAGMENT_STORE_CAPACITY = 512
+MAX_ACTIVE_STREAMS = 2048
+LOCAL_HANDSHAKE_TIMEOUT_SECONDS = 5.0
+SOCKS_UDP_ASSOCIATE_READ_TIMEOUT_SECONDS = 30.0
+CLIENT_TERMINAL_STREAM_RETENTION_SECONDS = 45.0
+CLIENT_CANCELLED_SETUP_RETENTION_SECONDS = 120.0
+SESSION_INIT_RETRY_BASE_SECONDS = 1.0
+SESSION_INIT_RETRY_STEP_SECONDS = 1.0
+SESSION_INIT_RETRY_LINEAR_AFTER = 5
+SESSION_INIT_RETRY_MAX_SECONDS = 60.0
+SESSION_INIT_BUSY_RETRY_INTERVAL_SECONDS = 60.0
+STARTUP_MODE = "resolvers"
+PING_WATCHDOG_TIMEOUT_SECONDS = 60
+TRAFFIC_WARMUP_ENABLED = true
+TRAFFIC_WARMUP_PROBE_COUNT = 4
+TRAFFIC_KEEPALIVE_INTERVAL_SECONDS = 2
+AUTO_TUNE_ENABLED = false
+LOG_LEVEL = "WARN"
+
+----------
+#تنظیمات #WhiteDNS #DNS
+----------------------------------------
+[2027-01-02T08:05:30+00:00] (id:7559)
+LISTEN_IP = "0.0.0.0"
+LISTEN_PORT = 10886
+HTTP_PROXY_ENABLED = true
+HTTP_PROXY_PORT = 10887
+SOCKS5_AUTH = false
+SOCKS5_USER = "master_dns_vpn"
+SOCKS5_PASS = "master_dns_vpn"
+LOCAL_DNS_ENABLED = false
+LOCAL_DNS_PORT = 53
+RESOLVER_BALANCING_STRATEGY = 3
+UPLOAD_PACKET_DUPLICATION_COUNT = 8
+DOWNLOAD_PACKET_DUPLICATION_COUNT = 8
+UPLOAD_COMPRESSION_TYPE = 2
+DOWNLOAD_COMPRESSION_TYPE = 2
+BASE_ENCODE_DATA = false
+MIN_UPLOAD_MTU = 112
+MIN_DOWNLOAD_MTU = 756
+MAX_UPLOAD_MTU = 112
+MAX_DOWNLOAD_MTU = 756
+MTU_TEST_RETRIES_RESOLVERS = 3
+MTU_TEST_TIMEOUT_RESOLVERS = 1.5
+MTU_TEST_PARALLELISM_RESOLVERS = 100
+MTU_TEST_RETRIES_LOGS = 3
+MTU_TEST_TIMEOUT_LOGS = 1.5
+MTU_TEST_PARALLELISM_LOGS = 32
+RX_TX_WORKERS = 4
+TUNNEL_PROCESS_WORKERS = 4
+TUNNEL_PACKET_TIMEOUT_SECONDS = 3.0
+DISPATCHER_IDLE_POLL_INTERVAL_SECONDS = 0.03
+TX_CHANNEL_SIZE = 1024
+RX_CHANNEL_SIZE = 1024
+RESOLVER_UDP_CONNECTION_POOL_SIZE = 128
+STREAM_QUEUE_INITIAL_CAPACITY = 256
+ORPHAN_QUEUE_INITIAL_CAPACITY = 128
+DNS_RESPONSE_FRAGMENT_STORE_CAPACITY = 512
+MAX_ACTIVE_STREAMS = 2048
+LOCAL_HANDSHAKE_TIMEOUT_SECONDS = 5.0
+SOCKS_UDP_ASSOCIATE_READ_TIMEOUT_SECONDS = 30.0
+CLIENT_TERMINAL_STREAM_RETENTION_SECONDS = 45.0
+CLIENT_CANCELLED_SETUP_RETENTION_SECONDS = 120.0
+SESSION_INIT_RETRY_BASE_SECONDS = 1.0
+SESSION_INIT_RETRY_STEP_SECONDS = 1.0
+SESSION_INIT_RETRY_LINEAR_AFTER = 5
+SESSION_INIT_RETRY_MAX_SECONDS = 60.0
+SESSION_INIT_BUSY_RETRY_INTERVAL_SECONDS = 60.0
+STARTUP_MODE = "resolvers"
+PING_WATCHDOG_TIMEOUT_SECONDS = 60
+TRAFFIC_WARMUP_ENABLED = true
+TRAFFIC_WARMUP_PROBE_COUNT = 4
+TRAFFIC_KEEPALIVE_INTERVAL_SECONDS = 2
+AUTO_TUNE_ENABLED = false
+LOG_LEVEL = "WARN"
+🔴 کانفیگ شماره ۴
+LISTEN_IP = "0.0.0.0"
+LISTEN_PORT = 10886
+HTTP_PROXY_ENABLED = true
+HTTP_PROXY_PORT = 10887
+SOCKS5_AUTH = false
+SOCKS5_USER = "master_dns_vpn"
+SOCKS5_PASS = "master_dns_vpn"
+LOCAL_DNS_ENABLED = false
+LOCAL_DNS_PORT = 53
+RESOLVER_BALANCING_STRATEGY = 3
+UPLOAD_PACKET_DUPLICATION_COUNT = 8
+DOWNLOAD_PACKET_DUPLICATION_COUNT = 8
+UPLOAD_COMPRESSION_TYPE = 3
+DOWNLOAD_COMPRESSION_TYPE = 3
+BASE_ENCODE_DATA = false
+MIN_UPLOAD_MTU = 112
+MIN_DOWNLOAD_MTU = 756
+MAX_UPLOAD_MTU = 112
+MAX_DOWNLOAD_MTU = 756
+MTU_TEST_RETRIES_RESOLVERS = 3
+MTU_TEST_TIMEOUT_RESOLVERS = 1.5
+MTU_TEST_PARALLELISM_RESOLVERS = 100
+MTU_TEST_RETRIES_LOGS = 3
+MTU_TEST_TIMEOUT_LOGS = 1.5
+MTU_TEST_PARALLELISM_LOGS = 32
+RX_TX_WORKERS = 4
+TUNNEL_PROCESS_WORKERS = 4
+TUNNEL_PACKET_TIMEOUT_SECONDS = 3.0
+DISPATCHER_IDLE_POLL_INTERVAL_SECONDS = 0.03
+TX_CHANNEL_SIZE = 1024
+RX_CHANNEL_SIZE = 1024
+RESOLVER_UDP_CONNECTION_POOL_SIZE = 128
+STREAM_QUEUE_INITIAL_CAPACITY = 256
+ORPHAN_QUEUE_INITIAL_CAPACITY = 128
+DNS_RESPONSE_FRAGMENT_STORE_CAPACITY = 512
+MAX_ACTIVE_STREAMS = 2048
+LOCAL_HANDSHAKE_TIMEOUT_SECONDS = 5.0
+SOCKS_UDP_ASSOCIATE_READ_TIMEOUT_SECONDS = 30.0
+CLIENT_TERMINAL_STREAM_RETENTION_SECONDS = 45.0
+CLIENT_CANCELLED_SETUP_RETENTION_SECONDS = 120.0
+SESSION_INIT_RETRY_BASE_SECONDS = 1.0
+SESSION_INIT_RETRY_STEP_SECONDS = 1.0
+SESSION_INIT_RETRY_LINEAR_AFTER = 5
+SESSION_INIT_RETRY_MAX_SECONDS = 60.0
+SESSION_INIT_BUSY_RETRY_INTERVAL_SECONDS = 60.0
+STARTUP_MODE = "resolvers"
+PING_WATCHDOG_TIMEOUT_SECONDS = 60
+TRAFFIC_WARMUP_ENABLED = true
+TRAFFIC_WARMUP_PROBE_COUNT = 4
+TRAFFIC_KEEPALIVE_INTERVAL_SECONDS = 2
+AUTO_TUNE_ENABLED = false
+LOG_LEVEL = "WARN"
+⚠️ توجه داشته باشید که عملکرد این تنظیمات روی اپراتورهای مختلف یکسان نیست. هر چهار کانفیگ رو تست کنید و مناسب‌ترین گزینه رو با توجه به سرعت و پایداری اتصال انتخاب کنید.
+برای استفاده صرفاً روی دستگاه خودتون، بهتره LISTEN_IP رو روی 127.0.0.1 قرار بدید تا پروکسی بدون احراز هویت در معرض شبکه نباشه.
+📢 لطفاً نتایج تست رو به همراه نام اپراتور و شماره کانفیگ با بقیه به اشتراک بذارید.
+🌐 به امید اینترنت آزاد برای همه.
+#WhiteDNS #whitedns #CottenDNS #cottendns #DNS #DNSTunnel #VPN #InternetFreedom #اینترنت #اینترنت_آزاد #فیلترینگ #فیلترشکن
+----------------------------------------
+[2027-01-02T08:07:11+00:00] (id:7560)
+184.86.82.224
+184.86.224.195
+184.86.82.42
+184.86.227.43
+184.86.224.134
+184.86.82.99
+184.86.165.154
+184.86.162.26
+184.86.82.112
+184.86.166.124
+184.86.167.40
+184.86.146.91
+184.86.151.32
+184.86.167.77
+184.86.166.80
+184.86.144.117
+184.86.100.163
+184.86.162.167
+184.86.144.83
+184.86.101.77
+184.86.165.217
+184.86.144.98
+184.86.100.158
+184.86.167.130
+184.86.144.131
+184.86.164.29
+184.86.167.195
+184.86.166.99
+184.86.146.97
+184.86.250.19
+184.86.250.12
+184.86.103.94
+184.86.250.13
+184.86.250.24
+184.86.82.245
+184.86.82.212
+184.86.82.236
+184.86.102.79
+184.86.158.214
+184.86.157.67
+184.86.156.47
+184.86.112.204
+----------------------------------------
+[2027-01-02T08:10:32+00:00] (id:7561)
+کانفیگ Thefeed
+
+thefeed://f.kmfilterchi.shop/9JwaQAzLc6zVVVEU?sk=1Ve_4QLxhssIFJ5fPVB24aKDjUtyARbRtpm2UbW1MJ0&r=1.1.1.1%2C8.8.8.8
+----------------------------------------
+[2027-01-02T08:12:53+00:00] (id:7562)
+پروکسی | پروکسی | پروکسی | پروکسی
+پروکسی‌ | پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی | پروکسی | پروکسی
+پروکسی | پروکسی |
+----------------------------------------
+[2027-01-02T08:24:54+00:00] (id:7563)
+یه ماهی هست که برا کار رفته بودم برا کار شهر دیگه دسترسی به سیستم نداشتم نتونستم فعال باشم
+الان دیدم که اینترنت رو باز قطع کردن ولی به طرز عجیبی فعلا بعضی پروکسی ها کار میکنه
+پس هر چی فک کنم بدرد میخوره تو این پست براتون میزارم و بازم جدید ببینم ادیت میکنم
+شما هم اگه چیزی داشتین تا کامل قطع نشدیم به اشتراک بزارین
+مثلا سرور المنت یا دلتا چت یا هر چی که تو این شرایط کاربردی بود
+
+پیام رسان بام
+
+http://baamapp.org
+https://zarinfox.sbs
+https://zarinx.sbs
+https://t.me/irdevs_dns/3163
+
+شبکه اجتماعی وصل انگار به مشکل خورده ولی شاید فعال شه
+https://vasl.social/
+
+سرور تیم اسپیک
+46.38.138.252:2918
+شبیه دیسکورد قدیمی میمونه ویسکال و چت داره
+
+برای ویندوز 64 بیتی
+https://dl2.soft98.ir/soft/t/TeamSpeak.Client.3.6.2.x64.rar?1798869238
+
+برای اندروید هم GreenTeaSpeak اومده بود که بعد شد VoySpeak که اون نسخه رو الان تو سایت های ایرانی پیدا نکردم
+https://mobile.greenteamspeak.ir
+https://teamspeakiran.ir/downloadteamspeak
+
+مجموعه کانال تلگرام برای اخبار
+https://t.me/addlist/kY1EL98Zo-w1YTI0
+----------------------------------------
+[2027-01-02T09:43:47+00:00] (id:7564)
+(بدون متن)
+----------------------------------------
+[2027-01-02T09:56:22+00:00] (id:7565)
+متصل 
+https://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=manager.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.190.103&port=2020&secret
+----------------------------------------
+[2027-01-02T10:00:51+00:00] (id:7566)
+🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
+❏❏❏❏❏❏❏❏❏❏❏❏❏❏
+🇮🇷 1405/10/12
+🇬🇧 2027/01/02
+🕒 13:30:48
+
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+
+🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
+----------------------------------------
+[2027-01-02T12:00:28+00:00] (id:7568)
+(بدون متن)
+----------------------------------------
+[2027-01-02T12:00:51+00:00] (id:7569)
+🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
+❏❏❏❏❏❏❏❏❏❏❏❏❏❏
+🇮🇷 1405/10/12
+🇬🇧 2027/01/02
+🕒 15:30:48
+
+🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🇩🇪 ᴘʀᴏxʏ
+🇩🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+
+🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
+----------------------------------------
+[2027-01-02T13:55:53+00:00] (id:7570)
+آپلودرهای فعال بدون نیاز به ثبت نام 
+
+https://up.zaringo.sbs/
+
+https://rozup.ir/
+
+https://uploadgirl.ir/
+
+https://seup.shop/
+
+http://uplod.ir
+
+https://up.20script.ir
+
+https://punkpaste.ir
+
+https://my.files.ir
+
+https://toolschi.com/tools/upload-center
+
+http://nixfile.com
+
+https://guardts.ir
+
+http://m.ulni.ir
+----------------------------------------
+[2027-01-02T14:00:51+00:00] (id:7571)
+🇳⁮🇪⁮🇼   🇵 🇷⁮⁮🇴 🇽⁮🇾
+❏❏❏❏❏❏❏❏❏❏❏❏❏❏
+🇮🇷 1405/10/12
+🇬🇧 2027/01/02
+🕒 17:30:48
+
+🇳🇱 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🇮🇩 ᴘʀᴏxʏ | 🇮🇩 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🇫🇮 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+🏳️ ᴘʀᴏxʏ | 🇮🇪 ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ | 🏳️ ᴘʀᴏxʏ
+
+🆔 @ZPrxy | 🌐 ᴡᴇʙ ᴘʀᴏxʏ
+----------------------------------------
+[2027-01-02T14:33:05+00:00] (id:7572)
+۱۰ سرور WhiteDNS
+
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiZGMwMDI2OTU3MDc2YTY0YzA4MDNlNWI3Yzg4OGE1ODE6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDEpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJhLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjY4YmYxZGI1MjU1ODdjOWZjMWQ5NWZhYmI2ZjI3MTExIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMDYxMTYwY2UzOTIzZDdiZTYxZDA5NGI5Y2I3MzVjMjc6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDIpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJiLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6Ijk0YjhiZTMwNGZhNjIwMzQ4OTc5MzJkOGQyOTZjNzIzIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMDI4YTcyZTM0NDgxYTBkMmI0MmRjYTg5MDkxZDExYzM6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDMpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6ImEyOWZjZTcyNDI0ODU0OTFlNmNjZmI0YjEyYTJiNDNmIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiNjMxNTViYTg0MTU1OThjZTQzNThkZWY2MzViNTUyNWQ6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDQpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJkLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjRjN2I3NDU0NTU5MmQzYWM3ODM3NzU3N2JkNjQ2ODkyIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiODEyMjZiYjk1Y2FmYmQ1MDhmNDQ1OGVjMDUzNjZjMzU6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDUpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJlLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjYyODliY2Q0Y2I4MmM0OGQwYTgwMjBlZDAzMDU5NzU0IiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiNGY4YWYyNThhNDA1OWJjMGIyZTQ4OTVhM2U3OWQ0Njk6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDYpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJmLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjdlMmJhOTM5NTEyMjg3OWFiMjQyYjljYWZiNGViZDFiIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiM2RhOTA5MTEwYWE2NWRiMzFlM2M4ZTYyNTYxYTNlYTA6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDcpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJnLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjUxMDU2NjZiNzcyZjgyZDVmMDNlNmZmOWM4YmFhY2I3IiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiZTlmZTc3YjYwYjI1ZjNlMDAyYzM5OTMzMzY1ZDg1ZWQ6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDgpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJoLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6IjQyMWU1OGQ4MzU5YjU5YmMxODU1YzE3NTQ0Y2QyYTUwIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiNDRiNTNlYTRjZjdhNDlkMWNhYWIwMjI1MzM5NTYyNTM6bWFzdGVyZG5zIiwibmFtZSI6IkB2cG5iYXogKDkpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJpLmthbGJvZC5uZXQiLCJlbmNyeXB0aW9uX2tleSI6ImUxN2M4ZGQzNDMwYjBkNjU1YTIxODVmNDhmMGZjNTAyIiwiZW5jcnlwdGlvbl9tZXRob2QiOjF9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+soar://eyJwcm9maWxlIjp7ImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2YiLCJuYW1lIjoiQHZwbmJheiAoMTApIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjdzNmdDZxYng2N3liYmVoenp1a2oyZ3J6NC5zb2FyLndoaXRlZG5zLm1lbiIsInB1YmxpY19rZXkiOiJKL0JIU3JNRlppL3NCOVdEVVVJNTNFSTdwSVEyZUFadlBCZHpaSmhtaEFNPSJ9LCJzb2FyU2V0dGluZ3MiOnsidHJhbnNwb3J0IjoiYXV0byIsImRpc2NvdmVyeSI6dHJ1ZSwiZGlzY292ZXJ5V2FudCI6MiwiZGlzY292ZXJ5Q29uY3VycmVuY3kiOjIsImRpc2NvdmVyeVBhY2VNcyI6MTAwMCwic2FmZVFOYW1lIjoxMDEsIm1heFFOYW1lIjoyNTMsIm1heEFuc3dlciI6MTIzMiwiaG9sZE1zIjo1MDAsIm1heEluZmxpZ2h0IjoxMjgsIm1heFBhdGhXaW5kb3ciOjMyLCJtYXhTdHJlYW1zIjoxMjgsInN0cmVhbVdpbmRvd0tpQiI6MjU2LCJzZW5kQnVmZmVyS2lCIjo2NCwic2Vzc2lvbklkbGVTZWNvbmRzIjo5MCwiZGlhbFRpbWVvdXRTZWNvbmRzIjo5MCwiY291bnRyeSI6IklSIn19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
+← فایل برنامه 
+← آموزش استفاده 
+@vpnbaz
 ----------------------------------------
