@@ -1,97 +1,143 @@
-آخرین آپدیت: 2027-01-01 20:24:30 UTC
+آخرین آپدیت: 2027-01-02 01:24:43 UTC
 کانال: @configV2rayNG
 ========================================
 
-[2026-06-08T00:27:50+00:00] (id:18689)
-نسخه جدید TheFeed منتشر شد (نسخه 0.24.0)
-
-اپ دفید خبرخوان چنل های تلگرام در زمان قطعی نت هست
-
-در نسخه جدید نیاز به اضافه کردن کانفیگ هم ندارید و توی خود برنامه به صورت آماده وجود داره
-
-از قسمت «دیدن کانال های دلخواه» هم میتونید چنل مورد نظرتونو اضافه کنید و پستاشو ببینید
+[2027-01-01T23:17:06+00:00] (id:23277)
+#پروکسی_تلگرام 👇👇👇👇
 ----------------------------------------
-[2026-06-08T00:31:13+00:00] (id:18692)
-توی برنامش یه قسمت داره (Browse Channels) میتونید چنلای دلخواهتون رو اضافه کنید و پستای اون چنلارو ببینید
+[2027-01-01T23:17:16+00:00] (id:23278)
+https://t.me/proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.196&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=ir.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=round.fekr.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=tech.gooodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=scofield.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=mangoseason8.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09
+
+https://t.me/proxy?server=good.cipservice.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.197&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/webproxy?server=mamajan.lolzgram.ru&secret=64465540fa3539914fe5a8cc8a3929a8
+
+https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.219.20&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=math-test.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09
 ----------------------------------------
-[2026-06-24T14:26:22+00:00] (id:18935)
-📱 WG Tunnel 5.14.0 بروزرسانی جدید منتشر شد
-
-https://github.com/wgtunnel/android/releases/tag/5.14.0
-
-نسخه مخصوص گوشی های جدید
-👇👇👇👇👇👇
-https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-arm64.apk
-
-نسخه مخصوص گوشی های قدیمی
-👇👇👇👇👇👇
-
-https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-armv7.apk
-
-کانفیگ های رایگان برنامه WG Tunnel
-👇👇👇👇👇👇
-
-https://t.me/ConfigV2rayNG/18657
-
-https://t.me/ConfigV2rayNG/18227
+[2027-01-02T00:29:46+00:00] (id:23292)
+#پروکسی_تلگرام 👇👇👇👇
 ----------------------------------------
-[2026-07-31T02:29:26+00:00] (id:19226)
-🚀 بروزرسانی v2rayN نسخه  8.0.6   منتشر شد
+[2027-01-02T00:29:55+00:00] (id:23293)
+https://t.me/proxy?server=62.60.184.143&port=8880&secret=104462821249bd7ac519130220c25d09
 
-نسخه جدید v2rayN 7.8.0.6 نتشر شد و علاوه بر رفع چندین باگ، یک آپدیت امنیتی بسیار مهم هم دریافت کرده که پیشنهاد می‌کنیم همه کاربران هرچه سریع‌تر به این نسخه مهاجرت کنند.
+https://t.me/proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09
 
-مهم‌ترین تغییرات:
+https://t.me/proxy?server=ir.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-⚠️ آپدیت امنیتی فوری
-یک آسیب‌پذیری جدی در دانلودر داخلی نسخه‌های قدیمی برطرف شده که می‌توانست زمینه حمله MITM (مرد میانی) را فراهم کند و باعث دانلود فایل‌های مخرب شود. اگر از نسخه‌های قدیمی استفاده می‌کنید، حتماً همین حالا بروزرسانی کنید.
+https://t.me/proxy?server=round.fekr.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-🔹 گزینه "allowInsecure" که برای رد کردن بررسی گواهی SSL/TLS استفاده می‌شد، به‌طور کامل حذف شده است.
+https://t.me/proxy?server=tech.gooodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-🔹 نسخه دسکتاپ به Avalonia 12 ارتقا پیدا کرده.
+https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
-🔹 تغییرات جدید هسته Xray همگام‌سازی شده و امکان استراتژی انتخاب پروکسی برای DNS اضافه شده است.
+https://t.me/proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-📥 دانلود نسخه جدید:
-https://github.com/2dust/v2rayN/releases/tag/8.0.6
+https://t.me/proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.234&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.184&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=mangoseason8.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.187&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=good.cipservice.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.172&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.233&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/webproxy?server=mamajan.lolzgram.ru&secret=64465540fa3539914fe5a8cc8a3929a8
+
+https://t.me/proxy?server=62.60.184.173&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.97&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.200.197&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=85.133.224.135&port=8443&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/webproxy?server=lale.golebanafshe.co.uk&secret=dd4209f1175ead7519cd6128668cceadd2
+
+https://t.me/proxy?server=62.60.184.144&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.200.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.190.41&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=62.60.184.191&port=2053&secret=79e344818749bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 ----------------------------------------
-[2026-08-25T02:01:12+00:00] (id:19599)
-اگر حس میکنید اینترنتتون داره زود تموم میشه باید خدمتتون بگم که رومینگ رو خودکار فعال کردن واستون که میتونید از طریق کدهای دستوری زیر غیرفعالش کنید.
+[2027-01-02T00:43:58+00:00] (id:23294)
+✅بروزترین نسخه‌ی V2RayNG اندروید
+نسخه 2.4.9
 
-همراه اول:
-*10*29#
-
-ایرانسل:
-*1111*2#
-
-رایتل:
-*200*6#
-
-سامانتل:
-*9*3*5#
-----------------------------------------
-[2026-11-12T01:09:47+00:00] (id:21477)
-📱 WG Tunnel 5.14.0 بروزرسانی جدید منتشر شد   https://github.com/wgtunnel/android/releases/tag/5.14.0    نسخه مخصوص گوشی های جدید 👇👇👇👇👇👇 https://github.com/wgtunnel/android/releases/download/5.14.0/wgtunnel-standalone-v5.14.0-arm64.apk  نسخه مخصوص گوشی های…
-----------------------------------------
-[2026-11-17T13:43:15+00:00] (id:21641)
-✍️اپدیت جدید 
-
-V2RayNG 2.4.9
-
-بروزرسانی کلاینت V2RayNG اندروید هم اکنون در دسترس است
-
-https://github.com/2dust/v2rayNG/releases/tag/2.4.9
-
-نسخه مخصوص گوشی های جدید
-👇👇👇👇👇👇
-https://github.com/2dust/v2rayNG/releases/download/2.4.9/v2rayNG_2.4.9_arm64-v8a.apk
-
-نسخه مخصوص گوشی های قدیمی
-👇👇👇👇👇👇
-https://github.com/2dust/v2rayNG/releases/download/2.4.9/v2rayNG_2.4.9_armeabi-v7a.apk
-----------------------------------------
-[2026-12-18T15:19:40+00:00] (id:23039)
-https://play.google.com/store/apps/details?id=it.colucciweb.vpnclientpro
-----------------------------------------
-[2026-12-26T04:03:39+00:00] (id:23182)
-VPN Client Pro v2.20.02 Mod.apk
+📣مهم‌ترین تغییرات نسخه:
+● اضافه شدن پشتیبانی از پروتکل MASQUE و امکان اتصال به WARP کلودفلر
+● امکان وارد کردن تنظیمات اختصاصی Outbound از طریق فایل JSON
+● امکان وارد کردن قوانین مسیریابی (Routing Rules) از طریق لینک و QR Code
+● اضافه شدن پشتیبانی از پروتکل xdrive
+● اضافه شدن تنظیمات جدید برای تغییر پورت در پروتکل Hysteria2
+● نمایش اطلاعات مصرف حجم و امکان به‌روزرسانی تکی اشتراک‌ها
+● بهبود و بازطراحی رابط کاربری، به‌خصوص در نسخه Android TV
+● انتقال تنظیمات Mux به بخش تنظیمات اختصاصی هر کانفیگ
+● به‌روزرسانی هسته Xray به نسخه v26.12.22
+﻿
+🔗لینک دریافت آخرین نسخه
 ----------------------------------------
