@@ -1,4 +1,4 @@
-آخرین آپدیت: 2027-01-02 01:25:37 UTC
+آخرین آپدیت: 2027-01-02 08:01:57 UTC
 کانال: @v2ray_configs_pools
 ========================================
 
@@ -85,4 +85,33 @@ https://t.me/proxy?server=85.133.219.129&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
 Vaslin?
+----------------------------------------
+[2027-01-02T02:08:50+00:00] (id:3913)
+https://t.me/proxy?server=62.60.184.233&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.224.135&port=8443&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/webproxy?server=lale.golebanafshe.co.uk&secret=dd4209f1175ead7519cd6128668cceadd2
+
+https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.233&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.224.135&port=8443&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/webproxy?server=lale.golebanafshe.co.uk&secret=dd4209f1175ead7519cd6128668cceadd2
+
+https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.233&port=8880&secret=104462821249bd7ac519130220c25d09
+
+Vasl shodin reaction bedid ❤️
 ----------------------------------------

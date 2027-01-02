@@ -1,235 +1,256 @@
-آخرین آپدیت: 2027-01-02 01:25:41 UTC
+آخرین آپدیت: 2027-01-02 08:02:03 UTC
 کانال: @proxy_kafee
 ========================================
 
-[2027-01-02T00:55:28+00:00] (id:51225)
+[2027-01-02T07:06:27+00:00] (id:51292)
+✅پروکسی های فعال
+
+پروکسی
+پروکسی
+پروکسی
+
+پروکسی
+پروکسی
+پروکسی
+پروکسی
+پروکسی
+
+❗️تبلیغات شیشه‌ای زیر آخرین پست چنل کلاهبرداری و فاقد اعتبار می‌باشند.
+----------------------------------------
+[2027-01-02T07:07:00+00:00] (id:51293)
+🛑🇮🇱 سخنگوی فارسی زبان ارتش اسرائیل:
+
+دلخوش به این مقدار نباشید! انگار ترورها بازم ادامه داره...
+----------------------------------------
+[2027-01-02T07:13:19+00:00] (id:51294)
+🛑تصاویری که تخریب پل “شهید کلانتری” را نشان می‌دهد، این پلی که دو شهر ارومیه و تبریز را به هم متصل می‌کند.
+----------------------------------------
+[2027-01-02T07:15:11+00:00] (id:51296)
+آموزش سریع WhiteDNS
+
+📱 آموزش سریع WhiteDNS (اندروید)
+
+۱. ورود لینک کانفیگ
+لینک کانفیگ (مثل soar://... یا cottendns://...) را کپی کنید.
+در برنامه وارد تب Profiles ← بخش Connection شوید.
+روی Add + و سپس Import بزنید، لینک را جای‌گذاری (Paste) کرده و Import را بزنید.
+۲. افزودن دستی ریزالور
+در تب Profiles وارد بخش Resolver شوید.
+روی Add + ← Create بزنید.
+یک نام وارد کنید، روی Clear بزنید، آدرس ریزالورها را (هر آدرس در یک خط) وارد کرده و Save را بزنید.
+۳. ورود ریزالور از فایل
+در بخش Resolver روی Add + ← Create بزنید و یک نام انتخاب کنید.
+روی Import file بزنید، فایل ریزالور (مثلاً part_3.txt) را انتخاب کنید و Save را بزنید.
+در پایان به تب Connect برگردید و دکمه اتصال را بزنید.
+
+💻 آموزش سریع WhiteDNS (ویندوز)
+
+۱. ورود لینک کانفیگ
+از منوی سمت چپ وارد Connections شوید.
+روی Import بزنید، لینک کانفیگ را جای‌گذاری کرده و روی Import کلیک کنید.
+۲. افزودن دستی ریزالور
+از منوی سمت چپ وارد Resolvers شوید.
+روی New + کلیک کنید، نام پروفایل و آدرس ریزالورها (هر آدرس در یک خط) را وارد کرده و Save را بزنید.
+۳. ورود ریزالور از فایل
+در بخش Resolvers روی Import file کلیک کنید و فایل ریزالور (مثلاً part_3.txt) را انتخاب کنید.
+پس از بارگذاری لیست، روی Save کلیک کنید.
+در پایان وارد Dashboard شوید و روی Connect کلیک کنید.
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:16:09+00:00] (id:51297)
+📱 آموزش صفر تا ۱۰۰ WhiteDNS (اندروید)
+
+۱️⃣ ورود لینک کانفیگ
+لینک کانفیگ را کپی کنید ← تب Profiles ← بخش Connection ← دکمه Add + ← گزینه Import ← لینک را Paste و Import بزنید.
+
+۲️⃣ افزودن دستی ریزالور
+در Profiles ← بخش Resolver ← دکمه Add + ← گزینه Create ← نام بگذارید ← Clear ← آدرس‌ها را (هر خط یک IP) وارد و Save بزنید.
+
+۳️⃣ ورود ریزالور از فایل
+در Resolver ← دکمه Add + ← گزینه Create ← نام بگذارید ← Import file ← فایل ریزالور (مثل part_3.txt) را انتخاب و Save بزنید.
+
+۴️⃣ ⚠️ مهم: انتخاب ریزالور فعال
+فقط اضافه کردن کافی نیست! در لیست Resolver روی پروفایل خود بزنید تا سبز شود و عبارت Selected نمایش داده شود.
+
+۵️⃣ بررسی در صفحه Connect
+به تب Connect برگردید ← پایین صفحه روی RESOLVER بزنید و مطمئن شوید تیک سبز (✓) کنار پروفایل شماست.
+
+۶️⃣ حالت اتصال و شروع
+حالت Full VPN (کل گوشی) یا Proxy Mode را انتخاب کرده و روی Connect بزنید.
+کانال:@proxy_kafee
+----------------------------------------
+[2027-01-02T07:18:08+00:00] (id:51299)
+soar://eyJwcm9maWxlIjp7ImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2YiLCJuYW1lIjoid2hpdGVkbnMgNCIsInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdLCJzZXJ2ZXIiOnsiZG9tYWluIjoiY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJwdWJsaWNfa2V5IjoiSi9CSFNyTUZaaS9zQjlXRFVVSTUzRUk3cElRMmVBWnZQQmR6WkpobWhBTT0ifSwic29hclNldHRpbmdzIjp7InRyYW5zcG9ydCI6ImF1dG8iLCJkaXNjb3ZlcnkiOnRydWUsImRpc2NvdmVyeVdhbnQiOjIsImRpc2NvdmVyeUNvbmN1cnJlbmN5IjoyLCJkaXNjb3ZlcnlQYWNlTXMiOjEwMDAsInNhZmVRTmFtZSI6MTAxLCJtYXhRTmFtZSI6MjUzLCJtYXhBbnN3ZXIiOjEyMzIsImhvbGRNcyI6NTAwLCJtYXhJbmZsaWdodCI6MTI4LCJtYXhQYXRoV2luZG93IjozMiwibWF4U3RyZWFtcyI6MTI4LCJzdHJlYW1XaW5kb3dLaUIiOjI1Niwic2VuZEJ1ZmZlcktpQiI6NjQsInNlc3Npb25JZGxlU2Vjb25kcyI6OTAsImRpYWxUaW1lb3V0U2Vjb25kcyI6OTAsImNvdW50cnkiOiJJUiJ9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+
+cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6Y290dGVuIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgQ290dGVuIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjb3QuY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJlbmNyeXB0aW9uX2tleSI6IjY0NDgwMzVlYzE0ZTAwZWNlNTQyZDZhYmU2YmJjMjkxMGFiODI4YzIwZTllOGMxMzY1NmNiZjZjMWQ3MjkzZWYiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
+
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6bWFzdGVyZG5zIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgTWFzdGVyRE5TIiwic2VydmVyIjp7ImRvbWFpbiI6Im1kbnMtMS5jdzNmdDZxYng2N3liYmVoenp1a2oyZ3J6NC5zb2FyLndoaXRlZG5zLm1lbiIsImVuY3J5cHRpb25fa2V5IjoiY2JkZWU4NDJmNWU5NjM5YjM5ZjdmMWJiZTNjMTdlYzc4OWRjM2I2M2MyZTg5NjQwYWE1ZDlhNDY0ZWFkYmVkZiIsImVuY3J5cHRpb25fbWV0aG9kIjo1fX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
+وایت دی ان اس 
+
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:19:11+00:00] (id:51300)
+https://t.me/proxy_kafee/48636?single
+
+ فایل هارو نصب کنید
+----------------------------------------
+[2027-01-02T07:22:34+00:00] (id:51301)
+slipnet-enc://AXVxV7vVcQoCwkY2ZyZlkYzKD7dFoUg9bEsILAN3HzVVXJziVx7eIjfcDjst4qIfP3Luxohc0Qr2E4LJAM1Wm1nmlq12FQiccYXBLCkmfUJawhsu/uS/WKNufgVXIhpc0Wgshoy1RG8xku3aD6icq03khpQW9q0O7IoGJjA4uVhQSBaLkZ00Rhmucf8kx54ecnPbu0Yfih3P59mnzlsNaL9kZmql1QzAwDG8nGnTFOxdxpD6TvVz7ZSeGWjpg/556JPpLSC6ew78BDCSX9CtxDARi7YefPH2TjTGkqKBGHlbTDxRB67COhVWRoilM/o6yuCv/p2zrPy/4ElDN4fKciK8jwQtG3NwvPRTN32ovpA9dWKsUmTg/kBs9h/g48vBoa/tZzq87fAxb7KysEHTcSmgJE9samU41tMIKFGDtZrGbJWKU7tALkMmjeikEfkbz1z/5/bIzzJo/GJpZs3YOdPrt6HLrzpcrlyexUItCQQ7vCSg5lwgPwun14w3q7Fug154DXOi25E0R8xJc8qxx5Vbgum+eFe+5ey6TXjxiBFaiyu9GOzOB/cLkQ6chRMS+RhJ5OsaKo1MRDXMWpJiwhW52ieAyLGK8Jkfh9kcFlE+oTrMG+rz85D+e0ybRUFXY+U7It2QtLrFdq05SCTsw7M=
+
+کانفیگ اسلیپ نت برای شرایط قطعی نت 
+
+دانلود برنامه اسلیپ نت💥💥💥 
+
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:24:44+00:00] (id:51302)
 ✅ آیپی شیروخورشید🕯️🖤18.19
 
-66.163.116.182
-179.237.108.163
-146.70.71.157
-82.21.4.172
-151.241.254.22
-146.70.233.51
-83.228.242.220
-107.189.30.77
-199.68.196.32
-45.59.117.171
-152.67.85.239
-141.227.149.145
-45.59.124.103
-171.22.16.201
-199.68.196.28
-83.228.222.61
-87.120.222.125
-152.67.64.55
-194.154.29.72
-83.228.199.3
-45.91.92.104
-89.125.95.85
-179.237.105.131
-185.167.234.192
-31.7.56.138
-185.218.204.205
-146.70.233.25
-83.228.217.38
-83.228.207.11
-141.227.151.68
-45.59.125.61
-83.228.207.179
-103.63.30.163
-193.108.55.90
-141.227.139.175
-45.59.123.132
-45.154.145.13
-179.237.64.55
-171.22.16.237
-179.237.82.177
-141.227.149.108
-83.228.193.162
-146.70.233.11
-185.189.151.111
-79.132.141.219
-83.228.193.188
-152.67.74.247
-84.234.17.132
-45.90.59.15
-83.228.193.229
-87.120.222.168
-103.63.30.230
-83.228.240.71
-213.176.18.108
-179.43.156.121
-185.195.69.72
-45.59.125.242
-199.68.196.203
-179.237.111.118
-194.154.29.151
-179.237.83.141
-83.228.198.53
-91.92.143.196
-152.67.70.113
-185.195.69.158
-140.238.209.8
-45.90.59.18
-2.59.219.90
-185.237.225.95
-87.120.222.207
-185.195.69.200
-151.243.190.222
-179.237.99.57
+184.86.82.224
+184.86.224.195
+184.86.82.42
+184.86.227.43
+184.86.224.134
+184.86.82.99
+184.86.165.154
+184.86.162.26
+184.86.82.112
+184.86.166.124
+184.86.167.40
+184.86.146.91
+184.86.151.32
+184.86.167.77
+184.86.166.80
+184.86.144.117
+184.86.100.163
+184.86.162.167
+184.86.144.83
+184.86.101.77
+184.86.165.217
+184.86.144.98
+184.86.100.158
+184.86.167.130
+184.86.144.131
+184.86.164.29
+184.86.167.195
+184.86.166.99
+184.86.146.97
+184.86.250.19
+184.86.250.12
+184.86.103.94
+184.86.250.13
+184.86.250.24
+184.86.82.245
+184.86.82.212
+184.86.82.236
+184.86.102.79
+184.86.158.214
+184.86.157.67
+184.86.156.47
+184.86.112.204
+﻿
 ♦️ دانلود
 🔥آموزش کار با شیرو خورشید 🔥
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:56:52+00:00] (id:51226)
-✅ لیست پروکسی‌های متصل :
-
-https://t.me/proxy?server=62.60.184.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.153&port=2053&secret=79e344818749bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.169&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.72&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.166&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=213.207.241.28&port=8443&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=85.133.219.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+[2027-01-02T07:25:28+00:00] (id:51303)
+https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:57:53+00:00] (id:51227)
-🚨🚨‼️🇮🇷سپاه تروریستی:
+[2027-01-02T07:28:32+00:00] (id:51304)
+پروکسی 
 
-جنگ را شما اغاز کردید ما به پایان میرسانیم
+https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 ----------------------------------------
-[2027-01-02T00:58:39+00:00] (id:51228)
-🚨⭕️ فرمانده پلیس راه آذربایجان شرقی اعلام کرد: بر اثر حمله هوایی دشمن آمریکایی ـ صهیونیستی، مسیر تبریز ـ ارومیه از پل شهید کلانتری قطع شده است.
+[2027-01-02T07:32:47+00:00] (id:51305)
+🛑انفجار در کربلا.
 ----------------------------------------
-[2027-01-02T00:59:08+00:00] (id:51229)
-پروکسی تایم
+[2027-01-02T07:33:14+00:00] (id:51306)
+https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=00000000000000000000000000000000
+----------------------------------------
+[2027-01-02T07:37:21+00:00] (id:51307)
+✅ آیپی شیروخورشید🕯️🖤18.19
+188.213.65.54
+185.94.96.189
+212.33.206.23
+217.170.251.3
+185.181.180.138
+46.245.79.135
+85.185.202.242
+2.186.12.156
+46.102.184.175
+164.138.19.34
+45.142.191.39
+91.216.171.4
+81.28.253.157
+217.144.106.97
+217.218.227.4
+93.115.145.237
+212.120.192.254
+5.202.182.102
+109.109.54.14
+46.209.115.30
+185.47.49.138
+194.53.122.103
+94.183.7.159
+94.183.124.187
+89.46.218.17
+185.115.169.186
+85.133.187.178
+78.38.52.74
+85.185.76.132
+95.215.161.106
+194.53.122.244
+2.183.203.74
+157.119.188.140
+89.165.1.232
+5.202.248.20
+217.219.156.146
+194.53.122.33
+78.38.110.174
+194.53.122.212
+85.185.1.125
+178.252.147.124
+5.159.50.49
+151.234.87.194
+45.9.253.46
+89.35.133.153
+5.160.171.36
+151.232.0.133
+5.235.208.203
+194.53.122.62
+185.124.114.37
+185.142.94.79
+2.180.22.81
+217.218.214.16
+78.38.52.74
+93.126.29.96
+این لیست ریزالور واسه آسیاتک + همراه اول
+
+♦️ دانلود
+🔥آموزش کار با شیرو خورشید 🔥
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:38:53+00:00] (id:51308)
+✅لیست پروکسی های متصل 
+
+https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+
+https://t.me/proxy?server=85.133.219.128&port=8443&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.219.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
 https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 
-https://t.me/proxy?server=62.60.190.40.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=
-
-https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-----------------------------------------
-[2027-01-02T01:00:00+00:00] (id:51230)
-یعنی حتی تو شایعات و گمانه زنی رسانه های داخلی و خارجی هم کسی با مسعود کاری نداره
-----------------------------------------
-[2027-01-02T01:00:47+00:00] (id:51232)
-پروکسی | پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی | پروکسی
-----------------------------------------
-[2027-01-02T01:01:52+00:00] (id:51233)
-✅ آیپی شیروخورشید🕯️🖤18.19   66.163.116.182 179.237.108.163 146.70.71.157 82.21.4.172 151.241.254.22 146.70.233.51 83.228.242.220 107.189.30.77 199.68.196.32 45.59.117.171 152.67.85.239 141.227.149.145 45.59.124.103 171.22.16.201 199.68.196.28 83.228.222.61…
-----------------------------------------
-[2027-01-02T01:02:14+00:00] (id:51234)
-🚨🚨🚨لیست پروکسی های متصل و فراوان :
-https://t.me/proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.190.41&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-
-https://t.me/proxy?server=62.60.184.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.235&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-----------------------------------------
-[2027-01-02T01:04:31+00:00] (id:51235)
-🚨🚨🔹 پولیتیکو: یک مقام آمریکایی تأیید کرد که حملات همچنان ادامه دارد و انتظار می‌رود این عملیات نظامی چند روز به طول بینجامد
-----------------------------------------
-[2027-01-02T01:06:40+00:00] (id:51236)
-🚨🚨🚨کانال 12 اسرائیل:
-
- مقام ارشد اسرائیل گفت تلاش کردیم احمد وحیدی و مجتبی خامنهای را خنثی کنیم ، در حال حاضر نتیجه مشخص نیست
-----------------------------------------
-[2027-01-02T01:15:42+00:00] (id:51240)
-ویتوری هارو تست کنید 🙏
-----------------------------------------
-[2027-01-02T01:21:38+00:00] (id:51242)
-🚨🚨🚨رسانه های داخلی : سعید جلیلی به شهادت رسید
-----------------------------------------
-[2027-01-02T01:22:10+00:00] (id:51243)
-🚨🚨ترور اژه ای رسماً تایید شد.
-----------------------------------------
-[2027-01-02T01:25:14+00:00] (id:51244)
-soar://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDEpIiwic2VydmVyIjp7ImRvbWFpbiI6InIudGhlbHVmZnlzaG9wLmtkbnMuZnIiLCJwdWJsaWNfa2V5IjoicUJWSnM1VlI5Q2ZaUzRtUUg4MzErWmZsMTFxM3dqTUJXNXloWmV0b0hsND0ifSwic29hclNldHRpbmdzIjp7InRyYW5zcG9ydCI6ImF1dG8iLCJkaXNjb3ZlcnkiOnRydWUsImNvdW50cnkiOiJJUiIsImRpc2NvdmVyeVdhbnQiOjIsImRpc2NvdmVyeUNvbmN1cnJlbmN5Ijo0LCJkaXNjb3ZlcnlQYWNlTXMiOjEwMDAsInNhZmVRTmFtZSI6MTAxLCJtYXhRTmFtZSI6MjUzLCJtYXhBbnN3ZXIiOjEyMzIsImhvbGRNcyI6NTAwLCJtYXhJbmZsaWdodCI6MTI4LCJtYXhQYXRoV2luZG93IjozMiwibWF4U3RyZWFtcyI6MTI4LCJzdHJlYW1XaW5kb3dLaUIiOjI1Niwic2VuZEJ1ZmZlcktpQiI6NjQsInNlc3Npb25JZGxlU2Vjb25kcyI6OTAsImRpYWxUaW1lb3V0U2Vjb25kcyI6OTB9LCJyZXNvbHZlcnMiOlsiMS4xLjEuMSIsIjguOC44LjgiXX19
-soar://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDIpIiwic2VydmVyIjp7ImRvbWFpbiI6InVmaWg0dng3Nm5yNXBodWViZmkzdjYuc29hci53aGl0ZWRucy5kb3dubG9hZCIsInB1YmxpY19rZXkiOiJUcFFQaTBvTitYTzRWK2FSbUxJNWxUMnVIaHk4Q3hsTklQdEdSNHBhaVdrPSJ9LCJzb2FyU2V0dGluZ3MiOnsidHJhbnNwb3J0IjoiYXV0byIsImRpc2NvdmVyeSI6dHJ1ZSwiY291bnRyeSI6IklSIiwiZGlzY292ZXJ5V2FudCI6MiwiZGlzY292ZXJ5Q29uY3VycmVuY3kiOjIsImRpc2NvdmVyeVBhY2VNcyI6MTAwMCwic2FmZVFOYW1lIjoxMDEsIm1heFFOYW1lIjoyNTMsIm1heEFuc3dlciI6MTIzMiwiaG9sZE1zIjo1MDAsIm1heEluZmxpZ2h0IjoxMjgsIm1heFBhdGhXaW5kb3ciOjMyLCJtYXhTdHJlYW1zIjoxMjgsInN0cmVhbVdpbmRvd0tpQiI6MjU2LCJzZW5kQnVmZmVyS2lCIjo2NCwic2Vzc2lvbklkbGVTZWNvbmRzIjo5MCwiZGlhbFRpbWVvdXRTZWNvbmRzIjo5MH0sInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdfX0
-cottendns://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDMpIiwic2VydmVyIjp7ImRvbWFpbiI6ImNvdC51ZmloNHZ4NzZucjVwaHVlYmZpM3Y2LnNvYXIud2hpdGVkbnMuZG93bmxvYWQiLCJlbmNyeXB0aW9uX2tleSI6ImQzZTBkOTYwY2ZhMzYxN2E3ZTIzOGUwOGQ5YzUzZTM2OGQxODc3MzZmNTEyOTY4M2RkMWNhNWY3ZWI2YzhmMmUiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19fQ
-stormdns://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDQpIiwic2VydmVyIjp7ImRvbWFpbiI6Im1kbnMtMS51ZmloNHZ4NzZucjVwaHVlYmZpM3Y2LnNvYXIud2hpdGVkbnMuZG93bmxvYWQiLCJlbmNyeXB0aW9uX2tleSI6ImRlZmViMjE2Y2U3N2VjNGFhODQ4OGY1ZmE0Y2QzOTA1OGRkZTFlY2Q0MDYyOWVhMmFhNjZlMTIxNjAwNWNjN2UiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19fQ
-stormdns://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDUpIiwic2VydmVyIjp7ImRvbWFpbiI6Im1kbnMtMS5sa2JpcXZlNDVyYW5lZ2tidnB5cGxxbGMuc29hci5wZXJzaWF0ZWFtbS5jb20iLCJlbmNyeXB0aW9uX2tleSI6IjY3MTFiM2UzMjAyMzgyMGE0OGVjMTlmM2E1N2NkMDkxNTk0ZTUxZGQwZjZiNjIzNmVkZWVmODdmZDU5Y2VkYzQiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19fQ
-cottendns://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDYpIiwic2VydmVyIjp7ImRvbWFpbiI6ImNvdC51dXpxcjU3dWF4cDc3bnJyZ2RyaXBhZGQuc29hci5wZXJzaWF0ZWFtbS5jb20iLCJlbmNyeXB0aW9uX2tleSI6ImE2ZWE0MDI3MWJiYzE1OWU5OWQ0ZDhiN2U5MmQ3OGVlNzgwYmE1ZmNjOWE4ZTkyNWJjNGFiYzQ4NDdiNzlmOTAiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19fQ
-soar://eyJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MSwicHJvZmlsZSI6eyJuYW1lIjoiV2hpdGVETlMgKDcpIiwic2VydmVyIjp7ImRvbWFpbiI6InV1enFyNTd1YXhwNzducnJnZHJpcGFkZC5zb2FyLnBlcnNpYXRlYW1tLmNvbSIsInB1YmxpY19rZXkiOiJJOTBoZkhkZnhSWTR2YXBDdTBLeittVGJxV3hTdEwxRUtVR3pMMnBjN3dZPSJ9LCJzb2FyU2V0dGluZ3MiOnsidHJhbnNwb3J0IjoiYXV0byIsImRpc2NvdmVyeSI6dHJ1ZSwiY291bnRyeSI6IklSIiwiZGlzY292ZXJ5V2FudCI6MiwiZGlzY292ZXJ5Q29uY3VycmVuY3kiOjIsImRpc2NvdmVyeVBhY2VNcyI6MTAwMCwic2FmZVFOYW1lIjoxMDEsIm1heFFOYW1lIjoyNTMsIm1heEFuc3dlciI6MTIzMiwiaG9sZE1zIjo1MDAsIm1heEluZmxpZ2h0IjoxMjgsIm1heFBhdGhXaW5kb3ciOjMyLCJtYXhTdHJlYW1zIjoxMjgsInN0cmVhbVdpbmRvd0tpQiI6MjU2LCJzZW5kQnVmZmVyS2lCIjo2NCwic2Vzc2lvbklkbGVTZWNvbmRzIjo5MCwiZGlhbFRpbWVvdXRTZWNvbmRzIjo5MH0sInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdfX0
-stormdns://eyJwcm9maWxlIjp7Im5hbWUiOiJXaGl0ZUROUyAoOCkiLCJzZXJ2ZXIiOnsiZW5jcnlwdGlvbl9tZXRob2QiOjUsImRvbWFpbiI6InN0b3JtLnBlcnNpYXRlYW1tLmNvbSIsImVuY3J5cHRpb25fa2V5IjoiZDVkMDkzZTE4ZTRiMDlmZGFhYjJiNzNiNjhjNzczNjgifSwiaWQiOiJwZXJzaWF0ZWFtbS1zdG9ybWRucyIsImVuZ2luZSI6InN0b3JtZG5zIn0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-----------------------------------------
-[2027-01-02T01:25:14+00:00] (id:51245)
-soar://eyJwcm9maWxlIjp7ImlkIjoiMjlmNjczYjY3YjNjNzcwY2E3ZjkyYzY4MDhmYmE2MDYiLCJuYW1lIjoiV2hpdGVETlMgKDkpIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJmaDNoaG50M2hyM3F6ajd6ZnJ1YXI2LnNvYXIud2hpdGVkbnMuZG93bmxvYWQiLCJwdWJsaWNfa2V5IjoiYlVLYVB4enp2WFUyaWxGNFFDSmVIblhDRDRkWGZ6cHlvUDRiMmw0KzRlMD0ifSwic29hclNldHRpbmdzIjp7InRyYW5zcG9ydCI6ImF1dG8iLCJkaXNjb3ZlcnkiOnRydWUsImRpc2NvdmVyeVdhbnQiOjIsImRpc2NvdmVyeUNvbmN1cnJlbmN5IjoyLCJkaXNjb3ZlcnlQYWNlTXMiOjEwMDAsInNhZmVRTmFtZSI6MTAxLCJtYXhRTmFtZSI6MjUzLCJtYXhBbnN3ZXIiOjEyMzIsImhvbGRNcyI6NTAwLCJtYXhJbmZsaWdodCI6MTI4LCJtYXhQYXRoV2luZG93IjozMiwibWF4U3RyZWFtcyI6MTI4LCJzdHJlYW1XaW5kb3dLaUIiOjI1Niwic2VuZEJ1ZmZlcktpQiI6NjQsInNlc3Npb25JZGxlU2Vjb25kcyI6OTAsImRpYWxUaW1lb3V0U2Vjb25kcyI6OTAsImNvdW50cnkiOiJJUiJ9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
-cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiNDRjMjc0YTMzNTM1MGZhYzljMjg0ZWNhOGVhMzkyNzY6Y290dGVuIiwibmFtZSI6IldoaXRlRE5TICgxMCkiLCJyZXNvbHZlcnMiOlsiMS4xLjEuMSIsIjguOC44LjgiXSwic2VydmVyIjp7ImRvbWFpbiI6ImNvdC5pdGJoaml6dmd1aDJ6aGJpajNmaTVpLnNvYXIud2hpdGVkbnMuZG93bmxvYWQiLCJlbmNyeXB0aW9uX2tleSI6IjllMjhlZWNhNDk2MDFhNGYwNGM0MDg2M2RkODM4NjQ3OWI2YWYzNzJiMTFiODc3MzlhYjI5YWIyYTQ3NDEyMzkiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
-masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMjlmNjczYjY3YjNjNzcwY2E3ZjkyYzY4MDhmYmE2MDY6bWFzdGVyZG5zIiwibmFtZSI6IldoaXRlRE5TICgxMSkiLCJzZXJ2ZXIiOnsiZG9tYWluIjoibWRucy0xLmZoM2hobnQzaHIzcXpqN3pmcnVhcjYuc29hci53aGl0ZWRucy5kb3dubG9hZCIsImVuY3J5cHRpb25fa2V5IjoiNTk2MTkyMjRjZGNjMjRlYjUyYTFmNTAzYjI5MWUzOWNlNmNiYTNjM2UwZjg1YTU5ZDI4MmM5YmJiYjg1NjE5YyIsImVuY3J5cHRpb25fbWV0aG9kIjo1fX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-soar://eyJwcm9maWxlIjp7ImlkIjoiZGM4MGYyMzNiZjQyNDg0MzdjZDMyZWU0N2NlOWRkYTgiLCJuYW1lIjoiV2hpdGVETlMgKDEyKSIsInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdLCJzZXJ2ZXIiOnsiZG9tYWluIjoiM3NhcGVtNTdpamVlZzdndGYzc2h6Mi5zb2FyLndoaXRlZG5zLmRvd25sb2FkIiwicHVibGljX2tleSI6InVVV2s5TjJzeVdUbWxRQU84eWxrdmlpaTFJUUdGOUlrQlpsUVJiRmw2M009In0sInNvYXJTZXR0aW5ncyI6eyJ0cmFuc3BvcnQiOiJhdXRvIiwiZGlzY292ZXJ5Ijp0cnVlLCJkaXNjb3ZlcnlXYW50IjoyLCJkaXNjb3ZlcnlDb25jdXJyZW5jeSI6MiwiZGlzY292ZXJ5UGFjZU1zIjoxMDAwLCJzYWZlUU5hbWUiOjEwMSwibWF4UU5hbWUiOjI1MywibWF4QW5zd2VyIjoxMjMyLCJob2xkTXMiOjUwMCwibWF4SW5mbGlnaHQiOjEyOCwibWF4UGF0aFdpbmRvdyI6MzIsIm1heFN0cmVhbXMiOjEyOCwic3RyZWFtV2luZG93S2lCIjoyNTYsInNlbmRCdWZmZXJLaUIiOjY0LCJzZXNzaW9uSWRsZVNlY29uZHMiOjkwLCJkaWFsVGltZW91dFNlY29uZHMiOjkwLCJjb3VudHJ5IjoiSVIifX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiZGM4MGYyMzNiZjQyNDg0MzdjZDMyZWU0N2NlOWRkYTg6Y290dGVuIiwibmFtZSI6IldoaXRlRE5TICgxMykiLCJyZXNvbHZlcnMiOlsiMS4xLjEuMSIsIjguOC44LjgiXSwic2VydmVyIjp7ImRvbWFpbiI6ImNvdC4zc2FwZW01N2lqZWVnN2d0ZjNzaHoyLnNvYXIud2hpdGVkbnMuZG93bmxvYWQiLCJlbmNyeXB0aW9uX2tleSI6Ijg1OWM2ODFmM2RlNjQxOGZlZmNmZTZmOGU2NDlmMzdlOGQ5MjBlNjMxMTcxMjlhNzIxMDZjNzY0YTQ0ZDkxZmMiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
-soar://eyJwcm9maWxlIjp7ImlkIjoiNDRjMjc0YTMzNTM1MGZhYzljMjg0ZWNhOGVhMzkyNzYiLCJuYW1lIjoiV2hpdGVETlMgKDE0KSIsInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdLCJzZXJ2ZXIiOnsiZG9tYWluIjoiaXRiaGppenZndWgyemhiaWozZmk1aS5zb2FyLndoaXRlZG5zLmRvd25sb2FkIiwicHVibGljX2tleSI6IkdXWmtjUlVRK1B4ajJxMnV0SmZZRFdnMEdnTkdwMm5rVTJjeVBPMkpNVDA9In0sInNvYXJTZXR0aW5ncyI6eyJ0cmFuc3BvcnQiOiJhdXRvIiwiZGlzY292ZXJ5Ijp0cnVlLCJkaXNjb3ZlcnlXYW50IjoyLCJkaXNjb3ZlcnlDb25jdXJyZW5jeSI6MiwiZGlzY292ZXJ5UGFjZU1zIjoxMDAwLCJzYWZlUU5hbWUiOjEwMSwibWF4UU5hbWUiOjI1MywibWF4QW5zd2VyIjoxMjMyLCJob2xkTXMiOjUwMCwibWF4SW5mbGlnaHQiOjEyOCwibWF4UGF0aFdpbmRvdyI6MzIsIm1heFN0cmVhbXMiOjEyOCwic3RyZWFtV2luZG93S2lCIjoyNTYsInNlbmRCdWZmZXJLaUIiOjY0LCJzZXNzaW9uSWRsZVNlY29uZHMiOjkwLCJkaWFsVGltZW91dFNlY29uZHMiOjkwLCJjb3VudHJ5IjoiSVIifX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
-
-نصب برنامه وایت 👉👉👉
+چهارتا متصل 100 درصدی ❤️
+•مناسب زندگی در ایران
 
 @proxy_kafee
+----------------------------------------
+[2027-01-02T07:40:34+00:00] (id:51309)
+🛑کربلا:
+----------------------------------------
+[2027-01-02T07:48:06+00:00] (id:51312)
+🚨🚨🚨حمله آمریکا و اسرائیل به پتروشیمی شازند اراک
 ----------------------------------------

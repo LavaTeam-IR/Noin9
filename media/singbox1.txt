@@ -1,64 +1,35 @@
-آخرین آپدیت: 2027-01-02 01:25:46 UTC
+آخرین آپدیت: 2027-01-02 08:02:10 UTC
 کانال: @singbox1
 ========================================
 
-[2027-01-02T00:14:07+00:00] (id:8163)
-پروکسی متصل 
+[2027-01-02T01:33:33+00:00] (id:8187)
+عالی وصله
+tg://proxy?server=62.60.184.184&port=8880&secret=104462821249bd7ac519130220c25d09
+----------------------------------------
+[2027-01-02T01:42:06+00:00] (id:8189)
+پروکسی
+https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
-https://t.me/proxy?server=85.133.219.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.184.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+
+https://t.me/webproxy?server=yas.goleyasaman.co.uk&secret=ddb3cffe2f7cd93b6b4014e6049c387666
+
+https://t.me/proxy?server=213.207.241.14&port=8443&secret=1603010200010001fc030386e24c3add
+
+https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
 
 https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
 https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
-tg://proxy?server=62.60.184.234&port=8880&secret=104462821249bd7ac519130220c25d09
-
-@proxy_kafee
+﻿
 ----------------------------------------
-[2027-01-02T00:16:59+00:00] (id:8164)
-‏۱۴ کانفیگ WhiteDNS
-
- آپدیت شد
-----------------------------------------
-[2027-01-02T00:20:34+00:00] (id:8165)
-https://t.me/webproxy?server=yas.goleyasaman.co.uk&secret=ddb3cffe2f7cd93b6b4014e6049c387666
-
-https://t.me/proxy?server=62.60.184.143&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.172&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-@proxy_kafee
-----------------------------------------
-[2027-01-02T00:24:09+00:00] (id:8166)
-https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3addtg://proxy?server=62.60.184.41&port=2053&secret=79e344818749bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-لیست پروکسی جدید
-----------------------------------------
-[2027-01-02T00:30:30+00:00] (id:8167)
-https://t.me/proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376
-
-https://t.me/proxy?server=176.117.107.18&port=443&secret=eef3a73c230e832256543853a05c3af4527777772e636c6f7564666c6172452e636f6d
-
-https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-پروکسیییی
-----------------------------------------
-[2027-01-02T00:34:39+00:00] (id:8168)
-slipnet-enc://AYDqf7IJxbWpAkvGhSBwJngNe45uLpgyiPSwg979neopu9pjthY4367PtAMxZ/OZT8rRxN3kVVRY70eyvFWsGC1QVQ05hkyb48uZY3X4b5OmTqQPgGvQgJuJloZ2tJ48G3U/ueHe0P7E/+EKNWmY2xC2Z6RC7sSGgEWg2+4eJStMJhGkkr+RSj3eKcXvMNqEXNVGsKAd+bvlTRlzATUr4tFYroqzwnBWDGlqSZx3dYKh68NpNEhqKuKWIcr3g5gFvMiXrvgzP2+LUpbNmEdQcnOBl4UdQ0vIVNBxP8xZOosB4ytpIzD1jPpYObPjsjoUM0xOIQfgDsW8TBr+MOh61AOdJqzT5sR149c4XnegqCchDrcPp/dJuh2NpUzNWazXzIpOFTpIF1dT/0AHXH90K/WpTmFK1OrVTtVSo6MwIa3FtzTkfd/iJSBZeS164kA+24OHbJcl9iIAyd4pEQj5uvEoKwDj6Vgh9Kztx5QvL8hA00eIxrwbbyq0wIBrHNxYS0/cutCr1VMebgKQ
+[2027-01-02T02:11:41+00:00] (id:8192)
+slipnet-enc://AVFl3npOSmGeAesie0I58b2it01nNWrx/MevhHp8u7LbcbBwD8XFTlhIo59Tq5+SvFTVE/HLRLvbd3YtZ7FjusygDYqc4oSYIJc9IsO2X0n1HOgBTm3ZzwgrURTnpG8fi0kZTkkEO5gVc6PQkb2HgxqgB3LoMEg9cCvHoQoS2RZZUB1jt//NBiDipUjaT6DiNqXwOyeCh1298e65TTSUkCNNGknJDMI7p2r8KkIOuqQUuDMsTwsU9PunNeI9nSDirETlHjlxDAi2oc4ZoshytxY950EYl/Y4t9Z96FP/f9IAIGc033iU0f//4gZBk1M0qhuXNUUtN2+TFZlhJKUollBbDEMhMK4jPBTbyUPP2/S1NNGqw1NDFFWNwOaTcxYA4OCEeJrLVg2zFZ0/2/lm9ImdFCYGJEgz0SS44EkTwbxNQzem9srf4b5oVlIy70tPbBBoPgtU/NeZhe3OYICSb/PGLGjrn/xlWld6xr/EjI9HaoCoERyvmXFAcVPmmyhY5FqGq6KtEt4ZVuPVa6IH/EEVN+z0QDojbyOcTZkm795+PqZ54lE/p2enxwVuDuRGQkBMimNS5SOs67NDLiSa5baea/BYGt58KC6BZhRn9Ou5ysuuOpSlgU/tZQT855V3aRP6hEuTG36A0OVpXamnLgG+NoK/xe53LEVqydJQf2nPc+BDkuwF8HOnIw==
 
 کانفیگ اسلیپ نت برای شرایط قطعی نت 
 
@@ -66,295 +37,245 @@ slipnet-enc://AYDqf7IJxbWpAkvGhSBwJngNe45uLpgyiPSwg979neopu9pjthY4367PtAMxZ/OZT8
 
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:35:27+00:00] (id:8169)
-پروکسی های جدید و متصل  :
-https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
+[2027-01-02T02:17:28+00:00] (id:8193)
+tg://proxy?server=62.60.184.184&port=8880&secret=104462821249bd7ac519130220c25d09
+
+https://t.me/proxy?server=85.133.199.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
 https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 
-https://t.me/proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+tg://proxy?server=62.60.184.241&port=8880&secret=104462821249bd7ac519130220c25d09
 
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+پروکسی ✅
 
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:45:11+00:00] (id:8170)
-پروکسی تایم
+[2027-01-02T07:02:20+00:00] (id:8195)
+متصل همه نت ها
+ tg://proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
+ tg://proxy?server=62.60.190.253.suser.ir&port=2020&secret=00000000000000000000000000000000
 
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+ https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 
-tg://proxy?server=62.60.184.238&port=8880&secret=104462821249bd7ac519130220c25d09
+ tg://proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 
-tg://proxy?server=62.60.184.238&port=8880&secret=104462821249bd7ac519130220c25d09
+@proxy_kafee
 ----------------------------------------
-[2027-01-02T00:48:16+00:00] (id:8171)
-کانفیگ پابلیک NPV 🔐  
+[2027-01-02T07:16:20+00:00] (id:8196)
+آموزش سریع WhiteDNS
 
-پرسرعت همه نتا
+📱 آموزش سریع WhiteDNS (اندروید)
 
-لینک دانلود npv-tunnel
+۱. ورود لینک کانفیگ
+لینک کانفیگ (مثل soar://... یا cottendns://...) را کپی کنید.
+در برنامه وارد تب Profiles ← بخش Connection شوید.
+روی Add + و سپس Import بزنید، لینک را جای‌گذاری (Paste) کرده و Import را بزنید.
+۲. افزودن دستی ریزالور
+در تب Profiles وارد بخش Resolver شوید.
+روی Add + ← Create بزنید.
+یک نام وارد کنید، روی Clear بزنید، آدرس ریزالورها را (هر آدرس در یک خط) وارد کرده و Save را بزنید.
+۳. ورود ریزالور از فایل
+در بخش Resolver روی Add + ← Create بزنید و یک نام انتخاب کنید.
+روی Import file بزنید، فایل ریزالور (مثلاً part_3.txt) را انتخاب کنید و Save را بزنید.
+در پایان به تب Connect برگردید و دکمه اتصال را بزنید.
+
+💻 آموزش سریع WhiteDNS (ویندوز)
+
+۱. ورود لینک کانفیگ
+از منوی سمت چپ وارد Connections شوید.
+روی Import بزنید، لینک کانفیگ را جای‌گذاری کرده و روی Import کلیک کنید.
+۲. افزودن دستی ریزالور
+از منوی سمت چپ وارد Resolvers شوید.
+روی New + کلیک کنید، نام پروفایل و آدرس ریزالورها (هر آدرس در یک خط) را وارد کرده و Save را بزنید.
+۳. ورود ریزالور از فایل
+در بخش Resolvers روی Import file کلیک کنید و فایل ریزالور (مثلاً part_3.txt) را انتخاب کنید.
+پس از بارگذاری لیست، روی Save کلیک کنید.
+در پایان وارد Dashboard شوید و روی Connect کلیک کنید.
+@proxy_kafee
 ----------------------------------------
-[2027-01-02T00:53:55+00:00] (id:8172)
+[2027-01-02T07:16:28+00:00] (id:8197)
+📱 آموزش صفر تا ۱۰۰ WhiteDNS (اندروید)
+
+۱️⃣ ورود لینک کانفیگ
+لینک کانفیگ را کپی کنید ← تب Profiles ← بخش Connection ← دکمه Add + ← گزینه Import ← لینک را Paste و Import بزنید.
+
+۲️⃣ افزودن دستی ریزالور
+در Profiles ← بخش Resolver ← دکمه Add + ← گزینه Create ← نام بگذارید ← Clear ← آدرس‌ها را (هر خط یک IP) وارد و Save بزنید.
+
+۳️⃣ ورود ریزالور از فایل
+در Resolver ← دکمه Add + ← گزینه Create ← نام بگذارید ← Import file ← فایل ریزالور (مثل part_3.txt) را انتخاب و Save بزنید.
+
+۴️⃣ ⚠️ مهم: انتخاب ریزالور فعال
+فقط اضافه کردن کافی نیست! در لیست Resolver روی پروفایل خود بزنید تا سبز شود و عبارت Selected نمایش داده شود.
+
+۵️⃣ بررسی در صفحه Connect
+به تب Connect برگردید ← پایین صفحه روی RESOLVER بزنید و مطمئن شوید تیک سبز (✓) کنار پروفایل شماست.
+
+۶️⃣ حالت اتصال و شروع
+حالت Full VPN (کل گوشی) یا Proxy Mode را انتخاب کرده و روی Connect بزنید.
+کانال:@proxy_kafee
+----------------------------------------
+[2027-01-02T07:18:20+00:00] (id:8198)
+soar://eyJwcm9maWxlIjp7ImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2YiLCJuYW1lIjoid2hpdGVkbnMgNCIsInJlc29sdmVycyI6WyIxLjEuMS4xIiwiOC44LjguOCJdLCJzZXJ2ZXIiOnsiZG9tYWluIjoiY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJwdWJsaWNfa2V5IjoiSi9CSFNyTUZaaS9zQjlXRFVVSTUzRUk3cElRMmVBWnZQQmR6WkpobWhBTT0ifSwic29hclNldHRpbmdzIjp7InRyYW5zcG9ydCI6ImF1dG8iLCJkaXNjb3ZlcnkiOnRydWUsImRpc2NvdmVyeVdhbnQiOjIsImRpc2NvdmVyeUNvbmN1cnJlbmN5IjoyLCJkaXNjb3ZlcnlQYWNlTXMiOjEwMDAsInNhZmVRTmFtZSI6MTAxLCJtYXhRTmFtZSI6MjUzLCJtYXhBbnN3ZXIiOjEyMzIsImhvbGRNcyI6NTAwLCJtYXhJbmZsaWdodCI6MTI4LCJtYXhQYXRoV2luZG93IjozMiwibWF4U3RyZWFtcyI6MTI4LCJzdHJlYW1XaW5kb3dLaUIiOjI1Niwic2VuZEJ1ZmZlcktpQiI6NjQsInNlc3Npb25JZGxlU2Vjb25kcyI6OTAsImRpYWxUaW1lb3V0U2Vjb25kcyI6OTAsImNvdW50cnkiOiJJUiJ9fSwic2NoZW1hIjoid2hpdGVkbnMucHJvZmlsZSIsInZlcnNpb24iOjF9
+
+cottendns://eyJwcm9maWxlIjp7ImVuZ2luZSI6ImNvdHRlbmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6Y290dGVuIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgQ290dGVuIiwicmVzb2x2ZXJzIjpbIjEuMS4xLjEiLCI4LjguOC44Il0sInNlcnZlciI6eyJkb21haW4iOiJjb3QuY3czZnQ2cWJ4Njd5YmJlaHp6dWtqMmdyejQuc29hci53aGl0ZWRucy5tZW4iLCJlbmNyeXB0aW9uX2tleSI6IjY0NDgwMzVlYzE0ZTAwZWNlNTQyZDZhYmU2YmJjMjkxMGFiODI4YzIwZTllOGMxMzY1NmNiZjZjMWQ3MjkzZWYiLCJlbmNyeXB0aW9uX21ldGhvZCI6NX19LCJzY2hlbWEiOiJ3aGl0ZWRucy5wcm9maWxlIiwidmVyc2lvbiI6MX0
+
+masterdns://eyJwcm9maWxlIjp7ImVuZ2luZSI6Im1hc3RlcmRucyIsImlkIjoiMTViNjU5ZmEwMWJmYmY4MDg0ODdjZTY4YTRlOGQxY2Y6bWFzdGVyZG5zIiwibmFtZSI6IndoaXRlZG5zIDQgwrcgTWFzdGVyRE5TIiwic2VydmVyIjp7ImRvbWFpbiI6Im1kbnMtMS5jdzNmdDZxYng2N3liYmVoenp1a2oyZ3J6NC5zb2FyLndoaXRlZG5zLm1lbiIsImVuY3J5cHRpb25fa2V5IjoiY2JkZWU4NDJmNWU5NjM5YjM5ZjdmMWJiZTNjMTdlYzc4OWRjM2I2M2MyZTg5NjQwYWE1ZDlhNDY0ZWFkYmVkZiIsImVuY3J5cHRpb25fbWV0aG9kIjo1fX0sInNjaGVtYSI6IndoaXRlZG5zLnByb2ZpbGUiLCJ2ZXJzaW9uIjoxfQ
+وایت دی ان اس 
+
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:19:38+00:00] (id:8199)
+https://t.me/proxy_kafee/48636?single
+
+فایل هارو نصب کنید
+----------------------------------------
+[2027-01-02T07:22:44+00:00] (id:8200)
+slipnet-enc://AXVxV7vVcQoCwkY2ZyZlkYzKD7dFoUg9bEsILAN3HzVVXJziVx7eIjfcDjst4qIfP3Luxohc0Qr2E4LJAM1Wm1nmlq12FQiccYXBLCkmfUJawhsu/uS/WKNufgVXIhpc0Wgshoy1RG8xku3aD6icq03khpQW9q0O7IoGJjA4uVhQSBaLkZ00Rhmucf8kx54ecnPbu0Yfih3P59mnzlsNaL9kZmql1QzAwDG8nGnTFOxdxpD6TvVz7ZSeGWjpg/556JPpLSC6ew78BDCSX9CtxDARi7YefPH2TjTGkqKBGHlbTDxRB67COhVWRoilM/o6yuCv/p2zrPy/4ElDN4fKciK8jwQtG3NwvPRTN32ovpA9dWKsUmTg/kBs9h/g48vBoa/tZzq87fAxb7KysEHTcSmgJE9samU41tMIKFGDtZrGbJWKU7tALkMmjeikEfkbz1z/5/bIzzJo/GJpZs3YOdPrt6HLrzpcrlyexUItCQQ7vCSg5lwgPwun14w3q7Fug154DXOi25E0R8xJc8qxx5Vbgum+eFe+5ey6TXjxiBFaiyu9GOzOB/cLkQ6chRMS+RhJ5OsaKo1MRDXMWpJiwhW52ieAyLGK8Jkfh9kcFlE+oTrMG+rz85D+e0ybRUFXY+U7It2QtLrFdq05SCTsw7M=
+
+کانفیگ اسلیپ نت برای شرایط قطعی نت 
+
+دانلود برنامه اسلیپ نت💥💥💥 
+
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:25:07+00:00] (id:8201)
 ✅ آیپی شیروخورشید🕯️🖤18.19
-.163.116.182
-179.237.108.163
-146.70.71.157
-82.21.4.172
-151.241.254.22
-146.70.233.51
-83.228.242.220
-107.189.30.77
-199.68.196.32
-45.59.117.171
-152.67.85.239
-141.227.149.145
-45.59.124.103
-171.22.16.201
-199.68.196.28
-83.228.222.61
-87.120.222.125
-152.67.64.55
-194.154.29.72
-83.228.199.3
-45.91.92.104
-89.125.95.85
-179.237.105.131
-185.167.234.192
-31.7.56.138
-185.218.204.205
-146.70.233.25
-83.228.217.38
-83.228.207.11
-141.227.151.68
-45.59.125.61
-83.228.207.179
-103.63.30.163
-193.108.55.90
-141.227.139.175
-45.59.123.132
-45.154.145.13
-179.237.64.55
-171.22.16.237
-179.237.82.177
-141.227.149.108
-83.228.193.162
-146.70.233.11
-185.189.151.111
-79.132.141.219
-83.228.193.188
-152.67.74.247
-84.234.17.132
-45.90.59.15
-83.228.193.229
-87.120.222.168
-103.63.30.230
-83.228.240.71
-213.176.18.108
-179.43.156.121
-185.195.69.72
-45.59.125.242
-199.68.196.203
-179.237.111.118
-194.154.29.151
-179.237.83.141
-83.228.198.53
-91.92.143.196
-152.67.70.113
-185.195.69.158
-140.238.209.8
-45.90.59.18
-2.59.219.90
-185.237.225.95
-87.120.222.207
-185.195.69.200
-151.243.190.222
-179.237.99.57
+
+184.86.82.224
+184.86.224.195
+184.86.82.42
+184.86.227.43
+184.86.224.134
+184.86.82.99
+184.86.165.154
+184.86.162.26
+184.86.82.112
+184.86.166.124
+184.86.167.40
+184.86.146.91
+184.86.151.32
+184.86.167.77
+184.86.166.80
+184.86.144.117
+184.86.100.163
+184.86.162.167
+184.86.144.83
+184.86.101.77
+184.86.165.217
+184.86.144.98
+184.86.100.158
+184.86.167.130
+184.86.144.131
+184.86.164.29
+184.86.167.195
+184.86.166.99
+184.86.146.97
+184.86.250.19
+184.86.250.12
+184.86.103.94
+184.86.250.13
+184.86.250.24
+184.86.82.245
+184.86.82.212
+184.86.82.236
+184.86.102.79
+184.86.158.214
+184.86.157.67
+184.86.156.47
+184.86.112.204
+﻿
 ♦️ دانلود
 🔥آموزش کار با شیرو خورشید 🔥
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:55:46+00:00] (id:8173)
-✅ آیپی شیروخورشید🕯️🖤18.19
+[2027-01-02T07:25:36+00:00] (id:8202)
+https://t.me/proxy?server=213.207.241.25&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ
 
-66.163.116.182
-179.237.108.163
-146.70.71.157
-82.21.4.172
-151.241.254.22
-146.70.233.51
-83.228.242.220
-107.189.30.77
-199.68.196.32
-45.59.117.171
-152.67.85.239
-141.227.149.145
-45.59.124.103
-171.22.16.201
-199.68.196.28
-83.228.222.61
-87.120.222.125
-152.67.64.55
-194.154.29.72
-83.228.199.3
-45.91.92.104
-89.125.95.85
-179.237.105.131
-185.167.234.192
-31.7.56.138
-185.218.204.205
-146.70.233.25
-83.228.217.38
-83.228.207.11
-141.227.151.68
-45.59.125.61
-83.228.207.179
-103.63.30.163
-193.108.55.90
-141.227.139.175
-45.59.123.132
-45.154.145.13
-179.237.64.55
-171.22.16.237
-179.237.82.177
-141.227.149.108
-83.228.193.162
-146.70.233.11
-185.189.151.111
-79.132.141.219
-83.228.193.188
-152.67.74.247
-84.234.17.132
-45.90.59.15
-83.228.193.229
-87.120.222.168
-103.63.30.230
-83.228.240.71
-213.176.18.108
-179.43.156.121
-185.195.69.72
-45.59.125.242
-199.68.196.203
-179.237.111.118
-194.154.29.151
-179.237.83.141
-83.228.198.53
-91.92.143.196
-152.67.70.113
-185.195.69.158
-140.238.209.8
-45.90.59.18
-2.59.219.90
-185.237.225.95
-87.120.222.207
-185.195.69.200
-151.243.190.222
-179.237.99.57
+@proxy_kafee
+----------------------------------------
+[2027-01-02T07:28:43+00:00] (id:8203)
+پروکسی 
+
+https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+----------------------------------------
+[2027-01-02T07:38:03+00:00] (id:8204)
+✅ آیپی شیروخورشید🕯️🖤18.19
+188.213.65.54
+185.94.96.189
+212.33.206.23
+217.170.251.3
+185.181.180.138
+46.245.79.135
+85.185.202.242
+2.186.12.156
+46.102.184.175
+164.138.19.34
+45.142.191.39
+91.216.171.4
+81.28.253.157
+217.144.106.97
+217.218.227.4
+93.115.145.237
+212.120.192.254
+5.202.182.102
+109.109.54.14
+46.209.115.30
+185.47.49.138
+194.53.122.103
+94.183.7.159
+94.183.124.187
+89.46.218.17
+185.115.169.186
+85.133.187.178
+78.38.52.74
+85.185.76.132
+95.215.161.106
+194.53.122.244
+2.183.203.74
+157.119.188.140
+89.165.1.232
+5.202.248.20
+217.219.156.146
+194.53.122.33
+78.38.110.174
+194.53.122.212
+85.185.1.125
+178.252.147.124
+5.159.50.49
+151.234.87.194
+45.9.253.46
+89.35.133.153
+5.160.171.36
+151.232.0.133
+5.235.208.203
+194.53.122.62
+185.124.114.37
+185.142.94.79
+2.180.22.81
+217.218.214.16
+78.38.52.74
+93.126.29.96
+این لیست ریزالور واسه آسیاتک + همراه اول
+
 ♦️ دانلود
 🔥آموزش کار با شیرو خورشید 🔥
 @proxy_kafee
 ----------------------------------------
-[2027-01-02T00:57:01+00:00] (id:8174)
-✅ لیست پروکسی‌های متصل :
+[2027-01-02T07:39:15+00:00] (id:8205)
+✅لیست پروکسی های متصل 
 
-https://t.me/proxy?server=62.60.184.207&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=62.60.190.253&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 
-https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09
+https://t.me/proxy?server=85.133.219.128&port=8443&secret=104462821249bd7ac519130220c25d09
 
-https://t.me/proxy?server=62.60.184.153&port=2053&secret=79e344818749bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.169&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.72&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.166&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=213.207.241.28&port=8443&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=85.133.219.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-@proxy_kafee
-----------------------------------------
-[2027-01-02T00:59:17+00:00] (id:8175)
-پروکسی تایم
+https://t.me/proxy?server=85.133.219.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 
 https://t.me/proxy?server=62.60.190.252.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
 
-https://t.me/proxy?server=62.60.190.40.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
+چهارتا متصل 100 درصدی ❤️
+•مناسب زندگی در ایران
 
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=
-
-https://t.me/proxy?server=62.60.190.253.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-----------------------------------------
-[2027-01-02T01:01:00+00:00] (id:8176)
-پروکسی | پروکسی | پروکسی | پروکسی
-پروکسی | پروکسی | پروکسی | پروکسی
-----------------------------------------
-[2027-01-02T01:02:42+00:00] (id:8177)
-🚨🚨🚨لیست پروکسی های متصل و فراوان :
-https://t.me/proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.46&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.190.41&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D
-
-https://t.me/proxy?server=62.60.184.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.235&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-----------------------------------------
-[2027-01-02T01:16:09+00:00] (id:8181)
-ویتور تست کنید
+@proxy_kafee
 ----------------------------------------

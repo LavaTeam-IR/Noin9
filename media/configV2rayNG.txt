@@ -1,53 +1,7 @@
-آخرین آپدیت: 2027-01-02 01:24:43 UTC
+آخرین آپدیت: 2027-01-02 08:00:44 UTC
 کانال: @configV2rayNG
 ========================================
 
-[2027-01-01T23:17:06+00:00] (id:23277)
-#پروکسی_تلگرام 👇👇👇👇
-----------------------------------------
-[2027-01-01T23:17:16+00:00] (id:23278)
-https://t.me/proxy?server=85.133.224.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.196&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=ir.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=round.fekr.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=tech.gooodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=scofield.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add
-
-https://t.me/proxy?server=mangoseason8.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09
-
-https://t.me/proxy?server=good.cipservice.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.197&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add
-
-https://t.me/proxy?server=213.207.241.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/webproxy?server=mamajan.lolzgram.ru&secret=64465540fa3539914fe5a8cc8a3929a8
-
-https://t.me/proxy?server=85.133.200.200&port=8880&secret=104462821249bd7ac519130220c25d09
-
-https://t.me/proxy?server=85.133.219.20&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=85.133.200.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=194.60.228.51&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=math-test.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add
-
-https://t.me/proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-
-https://t.me/proxy?server=62.60.223.55&port=8080&secret=104462821249bd7ac519130220c25d09
-----------------------------------------
 [2027-01-02T00:29:46+00:00] (id:23292)
 #پروکسی_تلگرام 👇👇👇👇
 ----------------------------------------
@@ -140,4 +94,28 @@ https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 ● به‌روزرسانی هسته Xray به نسخه v26.12.22
 ﻿
 🔗لینک دریافت آخرین نسخه
+----------------------------------------
+[2027-01-02T04:09:15+00:00] (id:23295)
+#کانفیگ_ایرانسل👇👇👇
+----------------------------------------
+[2027-01-02T06:31:26+00:00] (id:23298)
+(بدون متن)
+----------------------------------------
+[2027-01-02T06:35:01+00:00] (id:23299)
+(بدون متن)
+----------------------------------------
+[2027-01-02T06:40:14+00:00] (id:23300)
+#آموزش 
+
+آموزش اتصال از طریق  v2rayng  و proxy
+
+یه روش برای اینکه بفهمین کدوم کانفیگ وی تو ری مناسب استفاده ترکیبی با پروکسی هست:
+
+توی برنامه وی تو ری، سه نقطه بالا سمت راستو بزنید و گزینه tcping current group رو بزنید
+
+هر سروری که پینگ داد یعنی میتونید ازش  استفاده کنید✅
+
+بعد از اتصال به v2rayng، بیاید و به پروکسی  وصل شید تا تلگرام کار کنه
+
+یکم طول میکشه لود کنه ولی وصل میشه
 ----------------------------------------
